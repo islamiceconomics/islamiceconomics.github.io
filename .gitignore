@@ -44,3 +44,6 @@ tools/
 *.pdf
 DOCUMENT_SUMMARY.txt
 generate_plan.js
+
+# Video files used only to preview pages locally; the published pages embed YouTube instead
+Website/media/videos/
