@@ -82,8 +82,12 @@ def get_project_root() -> Path:
     return Path(__file__).resolve().parent.parent
 
 
-def search_tweets(query: str, max_results: int = 10) -> List[Dict[str, Any]]:
-    """Search recent tweets using X API v2."""
+def search_tweets(query: str, max_results: int = 10) -> Optional[List[Dict[str, Any]]]:
+    """Search recent tweets using X API v2.
+
+    Returns None when X rejects the request or it cannot be sent, so the caller
+    can tell an unusable token or plan apart from a day with no matching posts.
+    """
     if not X_BEARER_TOKEN:
         logger.warning("X_BEARER_TOKEN not set. Cannot search tweets.")
         return []
@@ -105,7 +109,7 @@ def search_tweets(query: str, max_results: int = 10) -> List[Dict[str, Any]]:
             return []
         if not response.ok:
             logger.warning("X API error %s: %s", response.status_code, response.text[:200])
-            return []
+            return None
 
         data = response.json()
         tweets = data.get("data", [])
@@ -148,7 +152,7 @@ def search_tweets(query: str, max_results: int = 10) -> List[Dict[str, Any]]:
 
     except Exception as exc:
         logger.warning("X API request failed for query '%s': %s", query[:40], exc)
-        return []
+        return None
 
 
 def deduplicate_tweets(tweets: List[Dict[str, Any]]) -> List[Dict[str, Any]]:
@@ -262,11 +266,24 @@ def main() -> int:
 
     # Search across all queries
     all_tweets: List[Dict[str, Any]] = []
+    failed_queries = 0
     for query in SEARCH_QUERIES:
         logger.info("Searching: %s", query[:50])
         results = search_tweets(query, max_results=MAX_RESULTS_PER_QUERY)
+        if results is None:
+            failed_queries += 1
+            continue
         all_tweets.extend(results)
         logger.info("  Found %d qualifying tweets", len(results))
+
+    if failed_queries == len(SEARCH_QUERIES):
+        logger.error(
+            "All %d X API searches failed (see the warnings above). Check that "
+            "X_BEARER_TOKEN is current and that the X developer account has "
+            "recent-search access and API credit.",
+            failed_queries,
+        )
+        return 1
 
     # Deduplicate and rank
     unique_tweets = deduplicate_tweets(all_tweets)

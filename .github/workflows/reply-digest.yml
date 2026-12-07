@@ -45,7 +45,8 @@ jobs:
       - name: Check for changes
         id: check_changes
         run: |
-          if git diff --quiet; then
+          # git diff ignores untracked files, and each day's digest is a new file.
+          if [ -z "$(git status --porcelain -- social/reply-digests)" ]; then
             echo "has_changes=false" >> "$GITHUB_OUTPUT"
           else
             echo "has_changes=true" >> "$GITHUB_OUTPUT"
