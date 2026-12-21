@@ -1,0 +1,90 @@
+project:
+  type: book
+  output-dir: ../Website/foundations
+
+book:
+  title: "Principles of Islamic Economics"
+  author: "Islamic Economics"
+  date: last-modified
+  search: true
+  reader-mode: false
+
+  navbar:
+    title: "Islamic Economics"
+    background: light
+    left:
+      - text: "Home"
+        href: ../index.html
+      - text: "Foundations"
+        href: ../foundations.html
+      - text: "Theory"
+        href: ../theory.html
+      - text: "Scriptures"
+        href: ../scriptures.html
+      - text: "Al-Tijarah"
+        href: ../blog.html
+      - text: "About"
+        href: ../about.html
+
+  sidebar:
+    style: docked
+    background: light
+
+  page-navigation: true
+
+  chapters:
+    - index.qmd
+    - part: "Part I: Introduction"
+      chapters:
+        - part-1-introduction/01-what-is-islamic-economics.qmd
+        - part-1-introduction/02-thinking-like-economist.qmd
+    - part: "Part II: Microeconomics"
+      chapters:
+        - part-2-microeconomics/03-supply-demand.qmd
+        - part-2-microeconomics/04-islamic-consumer.qmd
+        - part-2-microeconomics/05-islamic-firm.qmd
+        - part-2-microeconomics/06-market-structure.qmd
+        - part-2-microeconomics/07-market-failures.qmd
+    - part: "Part III: Money & Finance"
+      chapters:
+        - part-3-money-finance/08-money-in-islam.qmd
+        - part-3-money-finance/09-riba.qmd
+        - part-3-money-finance/10-financial-instruments.qmd
+        - part-3-money-finance/11-banking-capital-markets.qmd
+    - part: "Part IV: Macroeconomics"
+      chapters:
+        - part-4-macroeconomics/12-measuring-economy.qmd
+        - part-4-macroeconomics/13-zakat-fiscal-policy.qmd
+        - part-4-macroeconomics/14-monetary-policy.qmd
+        - part-4-macroeconomics/15-growth-trade.qmd
+    - part: "Part V: Social Economics & Redistribution"
+      chapters:
+        - part-5-social-economics/16-waqf.qmd
+        - part-5-social-economics/17-poverty-inequality.qmd
+        - part-5-social-economics/18-takaful.qmd
+    - part: "Part VI: The Modern Landscape"
+      chapters:
+        - part-6-modern-landscape/19-islamic-finance-today.qmd
+        - part-6-modern-landscape/20-critiques-debates.qmd
+
+  appendices:
+    - appendices/glossary.qmd
+    - appendices/quranic-references.qmd
+    - appendices/reading-list.qmd
+
+format:
+  html:
+    theme:
+      - cosmo
+      - custom-theme.scss
+    css: custom-overrides.css
+    toc: true
+    number-sections: true
+    code-tools: false
+    mermaid-format: js
+
+execute:
+  freeze: auto
+  echo: false
+
+bibliography: references.bib

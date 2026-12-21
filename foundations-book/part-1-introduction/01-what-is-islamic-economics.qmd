@@ -1,0 +1,16 @@
+---
+title: "What Is Islamic Economics?"
+subtitle: "This page is being revised"
+format:
+  html:
+    include-in-header:
+      text: '<meta name="robots" content="noindex">'
+---
+
+::: {.callout-note}
+## This page is being revised
+
+A review found errors in some of the citations on this page. It will return once they are corrected.
+
+[Back to the home page](../../index.html)
+:::
