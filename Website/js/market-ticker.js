@@ -9,12 +9,12 @@
   const CACHE_KEY = 'tj_reference_quotes_v1';
   const DAY = 86400000;
   const ORDER = ['BRENT', 'MYR', 'PKR', 'SAR', 'TRY', 'IDR', 'BDT', 'EGP', 'GOLD'];
-  const BRIEF_ORDER = ['PKR', 'MYR', 'TRY', 'BRENT'];
+  const BRIEF_ORDER = ['PKR', 'MYR', 'TRY', 'BRENT', 'GOLD'];
   const BRIEF_TEXT = {
-    en: { title: 'Daily market brief', note: 'Latest published reference figures. Exchange rates are local currency per US$1; oil is US dollars per barrel. Sources publish on their own schedules, including market holidays.', checked: 'Daily snapshot checked', overdue: 'The daily snapshot is overdue. Check the observation dates below.', source: 'Source', saved: 'Some sources are unavailable. Last valid figures keep their original dates.' },
-    ar: { title: 'موجز السوق اليومي', note: 'أحدث الأرقام المرجعية المنشورة. أسعار الصرف بالعملة المحلية لكل دولار أمريكي؛ النفط بالدولار للبرميل. تختلف مواعيد النشر بحسب المصدر والعطلات.', checked: 'آخر فحص للبيانات اليومية', overdue: 'تأخر تحديث البيانات اليومية. يرجى مراجعة تواريخ المشاهدات أدناه.', source: 'المصدر', saved: 'بعض المصادر غير متاحة. تحتفظ الأرقام السابقة بتواريخها الأصلية.' },
-    ur: { title: 'روزانہ مارکیٹ کا خلاصہ', note: 'تازہ ترین شائع شدہ حوالہ جاتی اعداد۔ شرحِ مبادلہ ایک امریکی ڈالر کے بدلے مقامی کرنسی میں ہے؛ تیل کی قیمت ڈالر فی بیرل ہے۔ اشاعت کے اوقات اور تعطیلات ہر ذریعے کے مطابق ہیں۔', checked: 'روزانہ اعداد کی آخری جانچ', overdue: 'روزانہ اعداد کی تازہ کاری میں تاخیر ہے۔ نیچے مشاہدات کی تاریخیں دیکھیں۔', source: 'ذریعہ', saved: 'بعض ذرائع دستیاب نہیں۔ سابقہ درست اعداد کی اصل تاریخیں برقرار ہیں۔' },
-    tr: { title: 'Günlük piyasa özeti', note: 'Yayımlanan en son referans veriler. Döviz, 1 ABD doları başına yerel para; petrol, varil başına ABD dolarıdır. Yayın takvimleri ve tatiller kaynağa göre değişir.', checked: 'Günlük verilerin son kontrolü', overdue: 'Günlük veri kontrolü gecikti. Aşağıdaki gözlem tarihlerini kontrol edin.', source: 'Kaynak', saved: 'Bazı kaynaklara ulaşılamıyor. Son geçerli veriler özgün tarihleriyle gösteriliyor.' }
+    en: { title: 'Daily market brief', note: 'Latest published reference figures. Exchange rates are local currency per US$1. Brent is priced per barrel. Gold is converted from the Polish central bank’s reference price to US dollars per troy ounce. Sources publish on their own schedules, including market holidays.', checked: 'Daily snapshot checked', overdue: 'The daily snapshot is overdue. Check the observation dates below.', source: 'Source', saved: 'Some sources are unavailable. Last valid figures keep their original dates.' },
+    ar: { title: 'موجز السوق اليومي', note: 'أحدث الأرقام المرجعية المنشورة. أسعار الصرف بالعملة المحلية لكل دولار أمريكي؛ النفط بالدولار للبرميل، والذهب بسعر البنك المركزي البولندي محوّلًا إلى الدولار للأونصة الترويسية. تختلف مواعيد النشر بحسب المصدر والعطلات.', checked: 'آخر فحص للبيانات اليومية', overdue: 'تأخر تحديث البيانات اليومية. يرجى مراجعة تواريخ المشاهدات أدناه.', source: 'المصدر', saved: 'بعض المصادر غير متاحة. تحتفظ الأرقام السابقة بتواريخها الأصلية.' },
+    ur: { title: 'روزانہ مارکیٹ کا خلاصہ', note: 'تازہ ترین شائع شدہ حوالہ جاتی اعداد۔ شرحِ مبادلہ ایک امریکی ڈالر کے بدلے مقامی کرنسی میں ہے؛ تیل کی قیمت ڈالر فی بیرل ہے۔ سونے کی قیمت پولینڈ کے مرکزی بینک کے نرخ سے ڈالر فی ٹرائے اونس میں نکالی گئی ہے۔ اشاعت کے اوقات اور تعطیلات ہر ذریعے کے مطابق ہیں۔', checked: 'روزانہ اعداد کی آخری جانچ', overdue: 'روزانہ اعداد کی تازہ کاری میں تاخیر ہے۔ نیچے مشاہدات کی تاریخیں دیکھیں۔', source: 'ذریعہ', saved: 'بعض ذرائع دستیاب نہیں۔ سابقہ درست اعداد کی اصل تاریخیں برقرار ہیں۔' },
+    tr: { title: 'Günlük piyasa özeti', note: 'Yayımlanan en son referans veriler. Döviz, 1 ABD doları başına yerel para; petrol, varil başına ABD dolarıdır. Altın, Polonya Merkez Bankası verileriyle ons (troy) başına ABD dolarına çevrilir. Yayın takvimleri ve tatiller kaynağa göre değişir.', checked: 'Günlük verilerin son kontrolü', overdue: 'Günlük veri kontrolü gecikti. Aşağıdaki gözlem tarihlerini kontrol edin.', source: 'Kaynak', saved: 'Bazı kaynaklara ulaşılamıyor. Son geçerli veriler özgün tarihleriyle gösteriliyor.' }
   };
   const PROVIDERS = {
     ECB: { quotes: ['MYR', 'TRY', 'IDR'], name: 'European Central Bank', url: 'https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html' },
@@ -64,6 +64,7 @@
   function formatValue(item, locale = 'en') {
     const decimals = item.id === 'IDR' ? 0 : item.kind === 'fx' ? 3 : 2;
     const number = item.value.toLocaleString(locale, { minimumFractionDigits: item.kind === 'commodity' ? 2 : 0, maximumFractionDigits: decimals });
+    if (item.id === 'GOLD') return 'US$' + number + '/oz';
     return item.id === 'BRENT' ? 'US$' + number + '/bbl' : number;
   }
   function briefItems(items, now = Date.now()) {
@@ -119,7 +120,7 @@
         card.href = item.sourceUrl;
         card.target = '_blank';
         card.rel = 'noopener noreferrer';
-        card.appendChild(element('span', 'tj-market-fact-label', item.id === 'BRENT' ? words.brent : 'USD/' + item.id));
+        card.appendChild(element('span', 'tj-market-fact-label', item.id === 'BRENT' ? words.brent : item.id === 'GOLD' ? words.gold : 'USD/' + item.id));
         card.appendChild(element('strong', 'tj-market-fact-value', formatValue(item, language)));
         const observed = element('time', 'tj-market-fact-date', dateLabel(item.observedAt));
         observed.dateTime = item.observedAt;
@@ -135,30 +136,26 @@
     }
     function render() {
       renderBrief();
-      if (!items.length) {
+      const visible = items.filter(item => item.status === 'available');
+      if (!visible.length) {
         if (loading) loading.textContent = words.noData;
         return;
       }
       const inner = element('div', 'tj-ticker-inner');
       inner.appendChild(element('span', 'tj-ticker-status', words.reference));
-      items.forEach(item => {
-        const available = item.status === 'available';
-        const quote = element(available ? 'a' : 'span', 'tj-ticker-item');
-        if (available) {
-          quote.href = item.sourceUrl;
-          quote.target = '_blank';
-          quote.rel = 'noopener noreferrer';
-          quote.title = item.source + ' · ' + item.unit + ' · ' + item.observedAt + (item.retrievedAt ? ' · Retrieved ' + item.retrievedAt : '');
-        }
+      visible.forEach(item => {
+        const quote = element('a', 'tj-ticker-item');
+        quote.href = item.sourceUrl;
+        quote.target = '_blank';
+        quote.rel = 'noopener noreferrer';
+        quote.title = item.source + ' · ' + item.unit + ' · ' + item.observedAt;
         const label = item.id === 'BRENT' ? words.brent : item.id === 'GOLD' ? words.gold : 'USD/' + item.id;
         quote.appendChild(element('span', 'tj-ticker-label', label));
-        quote.appendChild(element('span', 'tj-ticker-value', available ? formatValue(item, language) : words.unavailable));
-        if (available) {
-          let metadata = dateLabel(item.observedAt) + ' · ' + item.sourceCode;
-          if (item.publishedAt) metadata += ' · ' + words.released + ' ' + dateLabel(item.publishedAt);
-          quote.appendChild(element('span', 'tj-ticker-meta', metadata));
-          if (isStale(item)) quote.appendChild(element('span', 'tj-ticker-stale', words.stale));
-        }
+        quote.appendChild(element('span', 'tj-ticker-value', formatValue(item, language)));
+        let metadata = dateLabel(item.observedAt) + ' · ' + item.sourceCode;
+        if (item.publishedAt) metadata += ' · ' + words.released + ' ' + dateLabel(item.publishedAt);
+        quote.appendChild(element('span', 'tj-ticker-meta', metadata));
+        if (isStale(item)) quote.appendChild(element('span', 'tj-ticker-stale', words.stale));
         inner.appendChild(quote);
       });
       const clone = inner.cloneNode(true);
@@ -173,7 +170,7 @@
         ticker.appendChild(note);
       }
       note.replaceChildren(element('span', '', words.note + (failed || snapshotErrors ? ' ' + words.failed : '')));
-      const sources = element('a', '', words.sources + ': ECB · BDI · EIA');
+      const sources = element('a', '', words.sources + ': ECB · BDI · EIA · NBP');
       sources.href = snapshotUrl.href;
       note.appendChild(sources);
       const toggle = element('button', 'tj-ticker-toggle', ticker.dataset.paused === 'true' ? words.resume : words.pause);

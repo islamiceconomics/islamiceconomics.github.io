@@ -106,7 +106,7 @@ OUTPUT_DIR = PROJECT_ROOT / "social" / "cards"
 # Cards also saved to Website dir for GitHub Pages, but we use
 # raw.githubusercontent.com for immediate availability (no deploy wait).
 WEBSITE_CARDS_DIR = PROJECT_ROOT / "Website" / "social" / "cards"
-CARDS_BASE_URL = "https://raw.githubusercontent.com/islamiceconomics/islamiceconomics.github.io/main/social/cards"
+CARDS_BASE_URL = "https://raw.githubusercontent.com/islamiceconomics/islamiceconomics.github.io/main/Website/social/cards"
 
 HANDLE = "@theislamicecon"
 BRAND = "Islamic Economics"

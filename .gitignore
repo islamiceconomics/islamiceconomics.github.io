@@ -56,3 +56,12 @@ x_account_recovery_request.md
 *.HEIC
 *.heic
 /voice-reference/
+
+# Working material belongs in the private archive. Website/social is public.
+/social/
+/theology/
+/Literature/
+/scripture-audit/
+/HANDOFF.md
+/.claude/
+/.market-data-cache/

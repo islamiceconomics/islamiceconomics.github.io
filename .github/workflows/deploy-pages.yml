@@ -80,5 +80,4 @@ jobs:
       - name: Report unavailable market sources
         if: always() && steps.market.outcome == 'failure'
         run: |
-          echo '::error::Some market sources could not be refreshed. Last valid figures were retained with their observation dates. See the refresh step and market-snapshot.json.'
-          exit 1
+          echo '::warning::Some market sources could not be refreshed. Last valid figures were retained with their observation dates. See the refresh step and market-snapshot.json.'

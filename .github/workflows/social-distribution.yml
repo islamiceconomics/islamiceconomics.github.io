@@ -1,8 +1,6 @@
 name: Social Distribution
 
 on:
-  schedule:
-    - cron: '0 14 * * *'
   workflow_dispatch:
     inputs:
       source:
@@ -101,6 +99,13 @@ jobs:
             echo "limit=$limit" >> "$GITHUB_OUTPUT"
           fi
 
+      - name: Remember past selections without committing campaign files
+        uses: actions/cache@v4
+        with:
+          path: social/state
+          key: social-state-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: social-state-
+
       - name: Generate social campaign packs (without Buffer)
         id: generate
         env:
@@ -121,20 +126,19 @@ jobs:
 
           "${cmd[@]}"
 
-      - name: Commit quote cards and state (pre-Buffer)
+      - name: Publish only website quote cards (pre-Buffer)
         id: commit_cards
         if: steps.generate.outcome == 'success'
         run: |
           git config user.name "Social Distribution Bot"
-          git config user.email "bot@islamiceconomics.local"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           mkdir -p Website/social/cards
           cp -f social/cards/*.png Website/social/cards/ 2>/dev/null || true
-          git add -f social/cards/ social/state/ social/campaigns/
-          git add -f Website/social/cards/ 2>/dev/null || true
+          git add -- Website/social/cards/
           if git diff --cached --quiet; then
             echo "no_card_changes=true" >> "$GITHUB_OUTPUT"
           else
-            git commit -m "Add quote cards and campaigns - $(date -u +'%Y-%m-%d')"
+            git commit -m "Add website quote cards - $(date -u +'%Y-%m-%d')"
             git push
             echo "no_card_changes=false" >> "$GITHUB_OUTPUT"
           fi
@@ -244,25 +248,6 @@ jobs:
           name: social-short-videos
           path: social/shorts/rendered
           if-no-files-found: warn
-
-      - name: Check for changes
-        id: check_changes
-        run: |
-          if git diff --quiet; then
-            echo "has_changes=false" >> "$GITHUB_OUTPUT"
-          else
-            echo "has_changes=true" >> "$GITHUB_OUTPUT"
-          fi
-
-      - name: Commit and push remaining changes
-        if: steps.check_changes.outputs.has_changes == 'true'
-        run: |
-          git config user.name "Social Distribution Bot"
-          git config user.email "bot@islamiceconomics.local"
-          git add social/README.md social/state social/campaigns social/cards social/shorts/.gitignore social/shorts/.gitkeep social/shorts/rendered/.gitkeep
-          git add Website/social/cards/ 2>/dev/null || true
-          git commit -m "Social campaign update - $(date -u +'%Y-%m-%d')"
-          git push
 
       - name: Create issue on failure
         if: steps.generate.outcome == 'failure' || steps.render.outcome == 'failure'

@@ -3,10 +3,13 @@
 
 Run: python3 scripts/refresh_market_data.py
 FX: named central-bank providers via Frankfurter v2 (not blended rates).
-Brent: EIA daily spot observations, released weekly; not futures or live quotes.
+Brent: EIA daily spot observations via DataHub, released weekly.
+Gold: NBP reference converted from PLN/gram to USD/troy oz on a matching date.
 """
 
 import argparse
+import csv
+import io
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
 from html import unescape
@@ -21,6 +24,10 @@ from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 EIA_URL = "https://www.eia.gov/dnav/pet/hist/rbrted.htm"
+BRENT_CSV = "https://raw.githubusercontent.com/datasets/oil-prices/main/data/brent-daily.csv"
+NBP_GOLD = "https://api.nbp.pl/api/cenyzlota/last/15/?format=json"
+NBP_USD = "https://api.nbp.pl/api/exchangerates/rates/a/usd/last/15/?format=json"
+GRAMS_PER_TROY_OUNCE = 31.1034768
 PROVIDERS = {
     "ECB": {
         "quotes": ["MYR", "TRY", "IDR"],
@@ -86,7 +93,7 @@ def restore_cached_items(items, cache):
     """A runner cache may fill gaps, but cannot replace newer repository data."""
     if cache.get("schemaVersion") != 1 or not isinstance(cache.get("items"), list):
         raise ValueError("Invalid market cache")
-    allowed = {"BRENT"} | {code for spec in PROVIDERS.values() for code in spec["quotes"]}
+    allowed = {"BRENT", "GOLD"} | {code for spec in PROVIDERS.values() for code in spec["quotes"]}
     for item in cache["items"]:
         if not isinstance(item, dict) or item.get("id") not in allowed or item.get("status") != "available":
             continue
@@ -141,6 +148,84 @@ def parse_brent(html, retrieved_at, today=None):
     }]
 
 
+def parse_brent_csv(body, retrieved_at, today=None):
+    """The daily Europe Brent CSV mirrors EIA's dollars-per-barrel spot series."""
+    rows = csv.DictReader(io.StringIO(body.lstrip("\ufeff")))
+    if rows.fieldnames != ["Date", "Price"]:
+        raise ValueError("Unexpected Brent CSV columns")
+    latest = None
+    for row in rows:
+        if row["Price"] in ("", "."):
+            continue
+        day = valid_date(row["Date"], today)
+        value = float(row["Price"])
+        if not math.isfinite(value) or value <= 0:
+            raise ValueError("Invalid Brent price")
+        if latest is None or day > latest[0]:
+            latest = day, value
+    if latest is None:
+        raise ValueError("No dated Brent prices")
+    return [{
+        "id": "BRENT", "kind": "commodity", "value": latest[1], "unit": "USD per barrel",
+        "observedAt": latest[0].isoformat(), "retrievedAt": retrieved_at, "status": "available",
+        "source": "U.S. Energy Information Administration via DataHub", "sourceCode": "EIA",
+        "sourceUrl": "https://github.com/datasets/oil-prices#readme",
+        "dataUrl": BRENT_CSV, "frequency": "daily spot; weekly release",
+    }]
+
+
+def fetch_brent(retrieved_at):
+    # EIA's HTML sometimes blocks automated requests. Use a dated mirror of
+    # that same series, never a different contract or a futures price.
+    try:
+        return parse_brent_csv(download(BRENT_CSV), retrieved_at)
+    except (OSError, ValueError, TypeError, KeyError, csv.Error) as exc:
+        print(f"Brent mirror unavailable ({exc}), trying EIA", file=sys.stderr)
+        return parse_brent(download(EIA_URL), retrieved_at)
+
+
+def parse_gold(gold, rates, retrieved_at, today=None):
+    """NBP publishes PLN per gram of fine gold and PLN per USD separately."""
+    if rates.get("code") != "USD" or rates.get("table") != "A":
+        raise ValueError("Unexpected NBP currency or rate table")
+
+    def dated(rows, date_key, value_key):
+        result = {}
+        for row in rows:
+            day = valid_date(row[date_key], today)
+            v = row[value_key]
+            if (day in result or isinstance(v, bool) or not isinstance(v, (float, int))
+                    or not math.isfinite(v) or v <= 0):
+                raise ValueError("Invalid or duplicate NBP observation")
+            result[day] = v
+        return result
+
+    prices = dated(gold, "data", "cena")
+    usd = dated(rates["rates"], "effectiveDate", "mid")
+    common = prices.keys() & usd.keys()
+    if not common:
+        raise ValueError("No matching NBP gold and USD date")
+    day = max(common)
+    value = round(prices[day] * GRAMS_PER_TROY_OUNCE / usd[day], 2)
+    if not math.isfinite(value) or value <= 0:
+        raise ValueError("Invalid converted gold price")
+    return [{
+        "id": "GOLD", "kind": "commodity", "value": value, "unit": "USD per troy ounce",
+        "observedAt": day.isoformat(), "retrievedAt": retrieved_at, "status": "available",
+        "source": "Narodowy Bank Polski (same-day USD conversion)", "sourceCode": "NBP",
+        "sourceUrl": "https://api.nbp.pl/en.html", "dataUrl": NBP_GOLD, "fxDataUrl": NBP_USD,
+        "plnPerGram": prices[day], "plnPerUsd": usd[day], "frequency": "daily reference",
+    }]
+
+
+def fetch_gold(retrieved_at):
+    return parse_gold(json.loads(download(NBP_GOLD)), json.loads(download(NBP_USD)), retrieved_at)
+
+
+def fetch_fx(provider, retrieved_at):
+    return parse_fx(json.loads(download(fx_url(provider))), provider, retrieved_at)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=ROOT / "Website/data/market-snapshot.json")
@@ -157,28 +242,27 @@ def main():
         except (OSError, ValueError, AttributeError) as error:
             print("Ignoring unusable saved market cache: " + str(error), file=sys.stderr)
     errors = []
-    tasks = {key: fx_url(key) for key in PROVIDERS}
-    tasks["EIA"] = EIA_URL
-    with ThreadPoolExecutor(max_workers=3) as pool:
-        futures = {key: pool.submit(download, url) for key, url in tasks.items()}
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        futures = {key: pool.submit(fetch_fx, key, now) for key in PROVIDERS}
+        futures["EIA"] = pool.submit(fetch_brent, now)
+        futures["NBP"] = pool.submit(fetch_gold, now)
         for key, future in futures.items():
             try:
-                body = future.result()
-                values = parse_brent(body, now) if key == "EIA" else parse_fx(json.loads(body), key, now)
+                values = future.result()
                 for item in values:
                     old = items.get(item["id"])
                     if old and old.get("observedAt", "") > item["observedAt"]:
                         raise ValueError("Source would roll back a newer observation")
                     items[item["id"]] = item
             except Exception as error:
-                errors.append({"source": key, "message": str(error)})
+                errors.append({"source": key, "message": "Refresh failed, see workflow log."})
                 print(key + ": " + str(error), file=sys.stderr)
-    # No free, verified gold feed is configured. A missing quote is not a price.
-    items["GOLD"] = {"id": "GOLD", "kind": "commodity", "value": None,
-                     "status": "unavailable", "reason": "No verified gold feed configured"}
+    for quote in ("BRENT", "GOLD"):
+        if not items.get(quote, {}).get("observedAt"):
+            items[quote] = {"id": quote, "kind": "commodity", "value": None, "status": "unavailable"}
     output = {
         "schemaVersion": 1, "lastAttemptAt": now,
-        "description": "Dated reference data, not live trading quotes. FX in local currency per 1 USD; provider cross-rates delivered by Frankfurter. Brent is EIA daily spot, published weekly.",
+        "description": "Dated reference prices. FX in local currency per USD via Frankfurter. Brent is EIA spot in USD per barrel. Gold is NBP PLN per fine gram times 31.1034768 divided by the same date’s PLN per USD.",
         "items": list(items.values()), "refreshErrors": errors,
     }
     args.output.parent.mkdir(parents=True, exist_ok=True)

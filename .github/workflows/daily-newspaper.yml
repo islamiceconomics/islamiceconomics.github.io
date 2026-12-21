@@ -68,8 +68,8 @@ jobs:
         if: steps.check_changes.outputs.has_changes == 'true'
         run: |
           git config user.name "Al-Tijarah Bot"
-          git config user.email "bot@al-tijarah.local"
-          git add .
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- Website/
           git commit -m "📰 Daily Al-Tijarah update - $(date +'%Y-%m-%d')"
           git push
 

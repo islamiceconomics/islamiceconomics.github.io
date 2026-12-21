@@ -53,6 +53,39 @@ class MarketDataTests(unittest.TestCase):
         self.assertEqual(quote["value"], 88.24)
         self.assertEqual(quote["unit"], "USD per barrel")
 
+    def test_brent_mirror_uses_dates_and_rejects_invalid_or_future_prices(self):
+        header = "Date,Price\n"
+        def parse(rows):
+            return refresh_market_data.parse_brent_csv(header + rows, "2026-08-28T21:00:00Z", date(2026, 8, 28))[0]
+        quote = parse("2026-08-27,82.45\n2026-08-26,83.25\n2026-08-28,.\n")
+        self.assertEqual((quote["observedAt"], quote["value"]), ("2026-08-27", 82.45))
+        for invalid in ["2026-08-29,85", "2026-08-27,nan", "2026-08-26,-42", ""]:
+            with self.assertRaises(ValueError):
+                parse(invalid)
+
+    def test_gold_uses_only_matching_publication_dates_and_converts_to_troy_ounces(self):
+        prices = [{"data": "2026-08-27", "cena": 400}, {"data": "2026-08-28", "cena": 450}]
+        rates = {"table": "A", "code": "USD", "rates": [{"effectiveDate": "2026-08-27", "mid": 4}]}
+        def parse(gold=prices, fx=rates):
+            return refresh_market_data.parse_gold(gold, fx, "2026-08-28T21:00:00Z", date(2026, 8, 28))[0]
+        item = parse()
+        self.assertEqual((item["value"], item["observedAt"]), (3110.35, "2026-08-27"))
+        self.assertEqual(item["unit"], "USD per troy ounce")
+        for gold in [prices[1:], prices * 2, [{"data": "2026-08-29", "cena": 400}]]:
+            with self.assertRaises(ValueError):
+                parse(gold)
+        with self.assertRaises(ValueError):
+            parse(fx={**rates, "code": "EUR"})
+        for mid in [0, -1, True, float("inf")]:
+            with self.assertRaises(ValueError):
+                parse(fx={**rates, "rates": [{"effectiveDate": "2026-08-27", "mid": mid}]})
+
+    def test_cached_gold_keeps_original_date_if_feeds_fail(self):
+        items = {"GOLD": {"id": "GOLD", "status": "unavailable", "value": None}}
+        gold = {"id": "GOLD", "value": 3000, "status": "available", "observedAt": "2025-03-20"}
+        refresh_market_data.restore_cached_items(items, {"schemaVersion": 1, "items": [gold]})
+        self.assertEqual(items["GOLD"], gold)
+
     def test_future_and_missing_data_rejected(self):
         with self.assertRaises(ValueError):
             parse_brent("no data", "2026-08-30T10:00:00Z")
@@ -75,7 +108,7 @@ class MarketDataTests(unittest.TestCase):
             result = json.loads(output.read_text())
             quote = next(item for item in result["items"] if item["id"] == "MYR")
             self.assertEqual(quote, old)
-            self.assertEqual(len(result["refreshErrors"]), 3)
+            self.assertEqual(len(result["refreshErrors"]), 4)
 
 
 if __name__ == "__main__":

@@ -67,5 +67,17 @@ test('checked-in snapshot contains only dated, sourced quotes or explicit unavai
   assert.equal(data.schemaVersion, 1);
   assert.equal(data.items.length, 9);
   data.items.forEach(item => assert.equal(ticker.validItem(item, asOf), true, item.id));
-  assert.equal(data.items.find(item => item.id === 'GOLD').value, null);
+  const gold = data.items.find(item => item.id === 'GOLD');
+  if (gold.status === 'available') {
+    assert.equal(gold.sourceCode, 'NBP');
+    assert.equal(gold.unit, 'USD per troy ounce');
+    assert.equal(gold.value, Number((gold.plnPerGram * 31.1034768 / gold.plnPerUsd).toFixed(2)));
+  } else assert.equal(gold.value, null);
+});
+
+test('dated gold is shown per ounce and can be omitted on failure', () => {
+  const gold = { ...fx, kind: 'commodity', id: 'GOLD', sourceCode: 'NBP', value: 3010.5 };
+  assert.equal(ticker.formatValue(gold), 'US$3,010.50/oz');
+  assert.equal(ticker.briefItems([gold], now)[0].observedAt, gold.observedAt);
+  assert.equal(ticker.briefItems([{ ...gold, value: null, status: 'unavailable' }], now).length, 0);
 });

@@ -942,7 +942,7 @@ def build_fallback_channels(item: ContentItem, voice_pattern: Optional[Dict[str,
         truncate_words(points[0], 14),
         truncate_words(points[1], 14),
         truncate_words(points[2], 14),
-        "Read more at IslamicEconomics.org",
+        "Read more at islamiceconomics.github.io",
     ]
     instagram_caption = combine_with_tail(
         (
@@ -973,7 +973,7 @@ def build_fallback_channels(item: ContentItem, voice_pattern: Optional[Dict[str,
         (
             f"{item.title}. {first_sentence(item.summary)} "
             f"Here are the key points: {points[0]} {points[1]} {points[2]} "
-            f"{cta_title} in full at IslamicEconomics.org."
+            f"{cta_title} in full at islamiceconomics.github.io."
         ),
         SHORT_VIDEO_WORD_LIMIT,
     )
@@ -1001,7 +1001,7 @@ def build_fallback_channels(item: ContentItem, voice_pattern: Optional[Dict[str,
         {
             "time": "34-45s",
             "visual": "End card with brand, URL, and call to follow for more Islamic economics content.",
-            "on_screen_text": "Read more at IslamicEconomics.org",
+            "on_screen_text": "Read more at islamiceconomics.github.io",
         },
     ]
 

@@ -162,7 +162,7 @@ def build_text_assets(temp_dir: Path, campaign: Dict[str, Any], clip_duration: i
     short_video = channels["short_video"]
     shots = short_video.get("shot_list") or []
     title = wrap_text(short_video.get("title") or campaign["source"]["title"], 26)
-    footer = "IslamicEconomics.org"
+    footer = "islamiceconomics.github.io"
     hook = wrap_text(short_video.get("hook") or campaign["source"]["summary"], 28)
 
     text_files: Dict[str, Any] = {}
@@ -182,7 +182,7 @@ def build_text_assets(temp_dir: Path, campaign: Dict[str, Any], clip_duration: i
             {"time": "0-6s", "on_screen_text": hook},
             {"time": "6-18s", "on_screen_text": campaign["source"]["summary"]},
             {"time": "18-32s", "on_screen_text": "Islamic economics, history, and institutions in one clip."},
-            {"time": "32-45s", "on_screen_text": "Watch more at IslamicEconomics.org"},
+            {"time": "32-45s", "on_screen_text": "Watch more at islamiceconomics.github.io"},
         ]
 
     for index, shot in enumerate(shots[:5]):
