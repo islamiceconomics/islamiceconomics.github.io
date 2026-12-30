@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 from __future__ import annotations
 
+raise SystemExit("Switched off on 30 December 2026: this script would write old machine translations over corrected pages. The Arabic and Turkish parts are now three short pages each, edited by hand.")
+
 import json
 import re
 import subprocess

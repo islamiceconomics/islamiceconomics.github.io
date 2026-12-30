@@ -15,32 +15,20 @@ This book presents Islamic economics as a **coherent alternative framework** for
 - **Professionals in Islamic finance** seeking deeper theoretical grounding
 - **Anyone curious** about how Islamic principles address contemporary economic challenges
 
-## How to Use This Book
+## What Is Online
 
-The book follows a deliberate structure. **Part I** establishes the worldview and methodology. **Parts II–IV** mirror a standard economics curriculum (micro, money & finance, macro) but rebuild each topic from Islamic foundations. **Part V** covers the distinctive social institutions of Islamic economics. **Part VI** examines the contemporary landscape.
-
-Each chapter includes:
-
-- **Key Concepts** highlighted in green callout boxes
-- **Quranic Foundations** in gold callout boxes with relevant verses
-- **Hadith References** in blue callout boxes
-- **Diagrams and figures** illustrating economic relationships
-- **Cross-references** to the [formal Theory section](../theory.html) for advanced mathematical treatment
+One chapter of this textbook is complete: [Thinking Like an Islamic Economist](part-1-introduction/02-thinking-like-economist.qmd). Chapter 1 is being revised. A glossary and a reading list belong to the book. The other chapters planned earlier will not be written in this form. A [course of lectures in Urdu](../videos.html#lectures) now covers the subject step by step.
 
 ::: {.callout-tip title="Key Concept"}
 You don't need any prior background in Islamic studies *or* economics to follow this book. Each concept is built from first principles.
 :::
 
-## Companion Resources
+## Elsewhere on This Site
 
-This textbook is part of the larger [Islamic Economics](../index.html) platform, which includes:
-
-- **[Formal Theory](../theory.html)** — PhD-level mathematical models (for readers who want the rigorous treatment)
-- **[Scriptures Database](../scriptures.html)** — In progress
-- **[Historical Timeline](../history.html)** — The evolution of Islamic economic institutions from 7th century Medina to today
-- **[Research Hub](../research.html)** — Contemporary academic papers and data
-- **[Podcast](../podcast.html)** — Audio discussions of key topics (available in English and Urdu)
+- **[Videos](../videos.html)**: films, short films and the lecture course
+- **[Al-Tijarah](../blog.html)**: a weekly newspaper on the economies of the Muslim world
+- **[Formal Theory](../theory.html)**: working papers in mathematical economics, not reviewed yet
 
 ---
 
-*This is a living textbook. Content is regularly updated and expanded. Corrections and suggestions are welcome via [GitHub](https://github.com/IslamicEconomics/IslamicEconomics.github.io/issues).*
+*Corrections and suggestions are welcome via [GitHub](https://github.com/IslamicEconomics/IslamicEconomics.github.io/issues).*

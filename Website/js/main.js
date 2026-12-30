@@ -20,28 +20,24 @@ const getLocaleStrings = () => {
 
   const strings = {
     en: {
-      newsletterThanks: 'Thank you for subscribing!',
       invalidEmail: 'Please enter a valid email address',
       genericError: 'Something went wrong. Please try again.',
       sending: 'Sending...',
       contactSuccess: 'Thank you! Your message has been sent successfully.',
     },
     ur: {
-      newsletterThanks: 'سبسکرائب کرنے کا شکریہ!',
       invalidEmail: 'براہ کرم درست ای میل درج کریں',
       genericError: 'کچھ غلط ہو گیا۔ براہ کرم دوبارہ کوشش کریں۔',
       sending: 'بھیجا جا رہا ہے...',
       contactSuccess: 'شکریہ! آپ کا پیغام کامیابی سے بھیج دیا گیا ہے۔',
     },
     ar: {
-      newsletterThanks: 'شكرا لاشتراكك!',
       invalidEmail: 'يرجى إدخال بريد إلكتروني صحيح',
       genericError: 'حدث خطأ ما. يرجى المحاولة مرة أخرى.',
       sending: 'جارٍ الإرسال...',
       contactSuccess: 'شكرا لك! تم إرسال رسالتك بنجاح.',
     },
     tr: {
-      newsletterThanks: 'Abone oldugunuz icin tesekkurler!',
       invalidEmail: 'Lutfen gecerli bir e-posta adresi girin',
       genericError: 'Bir sorun olustu. Lutfen tekrar deneyin.',
       sending: 'Gonderiliyor...',
@@ -170,67 +166,6 @@ const activeNavigation = () => {
     } else {
       link.classList.remove('active');
       link.removeAttribute('aria-current');
-    }
-  });
-};
-
-// ============================================================================
-// 6. NEWSLETTER FORM HANDLER
-// ============================================================================
-
-const newsletterFormHandler = () => {
-  const form = document.querySelector('[data-newsletter-form]');
-  if (!form) return;
-
-  const localeStrings = getLocaleStrings();
-  const emailInput = form.querySelector('[type="email"]');
-  const successMessage = document.createElement('div');
-  successMessage.className = 'newsletter-success-message';
-  successMessage.setAttribute('role', 'alert');
-  successMessage.innerHTML = `<p>${localeStrings.newsletterThanks}</p>`;
-  successMessage.style.display = 'none';
-
-  form.parentElement.appendChild(successMessage);
-
-  form.addEventListener('submit', async (e) => {
-    e.preventDefault();
-
-    const email = emailInput?.value || '';
-
-    if (!email || !isValidEmail(email)) {
-      showFormError(form, localeStrings.invalidEmail);
-      return;
-    }
-
-    const submitBtn = form.querySelector('button[type="submit"]');
-    const originalText = submitBtn.textContent;
-    submitBtn.textContent = '...';
-    submitBtn.disabled = true;
-
-    try {
-      const response = await fetch(FORMSPREE_ENDPOINT, {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-        body: JSON.stringify({ email, _formtype: 'newsletter' })
-      });
-
-      if (response.ok) {
-        form.style.display = 'none';
-        successMessage.style.display = 'block';
-        setTimeout(() => {
-          form.reset();
-          form.style.display = 'block';
-          successMessage.style.display = 'none';
-          submitBtn.textContent = originalText;
-          submitBtn.disabled = false;
-        }, 3000);
-      } else {
-        throw new Error('Submission failed');
-      }
-    } catch (err) {
-      submitBtn.textContent = originalText;
-      submitBtn.disabled = false;
-      showFormError(form, localeStrings.genericError);
     }
   });
 };
@@ -642,7 +577,6 @@ const initModules = () => {
   smoothScroll();
   fadeInOnScroll();
   activeNavigation();
-  newsletterFormHandler();
   contactFormHandler();
   counterAnimation();
   searchFilter();

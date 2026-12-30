@@ -12,14 +12,14 @@ This glossary provides definitions of key terms and concepts in Islamic economic
 **Adl** (عدل)
 : Justice and equity; a fundamental principle in Islamic economics emphasizing fair treatment, equitable distribution, and the protection of human dignity in all economic transactions and relations.
 
-**Gharar** (غرار)
+**Gharar** (غرر)
 : Excessive uncertainty or ambiguity in a contract; prohibited in Islamic law because it undermines informed consent and creates opportunities for exploitation. Covers uncertainty about subject matter, price, or delivery terms.
 
 **Hisbah** (حسبة)
 : Market supervision and regulation; the Islamic institution responsible for ensuring fair dealing in markets, preventing fraud, ensuring product quality, and protecting consumers from exploitation.
 
 **Ihtikar** (احتكار)
-: Hoarding or artificial monopoly; the prohibition against accumulating goods to create artificial scarcity and inflate prices, designed to prevent exploitation of consumers and maintain market stability.
+: Withholding goods from the market in order to raise their price; forbidden in the hadith (Sahih Muslim 1605). The schools differ on whether the rule covers foodstuffs only or other goods as well.
 
 **Ijara** (إجارة)
 : Islamic leasing; a contract where the lessor retains ownership of an asset while the lessee uses it in return for periodic payments, providing an alternative to interest-based financing.
@@ -40,13 +40,13 @@ This glossary provides definitions of key terms and concepts in Islamic economic
 : Cost-plus sale; an Islamic financing technique where the bank purchases goods and resells them to a client at cost plus a disclosed profit margin, typically with deferred payment.
 
 **Musharakah** (مشاركة)
-: Partnership or equity participation; an Islamic financing arrangement where two or more parties contribute capital and management to a business venture and share profits and losses according to agreed proportions.
+: Partnership or equity participation; an Islamic financing arrangement where two or more parties contribute capital and management to a business venture. Profits are shared in agreed proportions; losses are borne in proportion to the capital each partner has contributed.
 
 **Nisab** (نصاب)
 : Minimum threshold; the minimum amount of wealth that triggers the obligation to pay zakat, below which no zakat is due. The nisab is calculated for various types of assets.
 
 **Riba** (ربا)
-: Usury or interest; the increase in amount when exchanging one thing for another of the same kind, or the time-based charge on loans. Prohibited in Islamic law due to its exploitation and injustice.
+: Usury or interest; the stipulated increase on a loan or debt; also the unequal exchange of certain goods for their own kind, or their delayed exchange (the hadith names gold, silver, wheat, barley, dates and salt, and the schools class other goods with them). The Quran forbids the first and calls it an injustice (2:275–279); the second rests on hadith (Sahih Muslim 1587).
 
 **Salam** (السلم)
 : Forward sale; a contract where a buyer pays in advance for goods that will be delivered at a future date, commonly used for agricultural products and providing working capital to producers.
@@ -55,7 +55,7 @@ This glossary provides definitions of key terms and concepts in Islamic economic
 : Voluntary charity; any voluntary act of giving to those in need, distinct from zakat as an obligation. Includes regular charitable giving and forms of social welfare beyond the zakat obligation.
 
 **Shari'ah** (الشريعة)
-: Islamic law; the body of Islamic jurisprudence derived from the Quran, Sunnah (Prophet's traditions), ijma (consensus), and qiyas (analogical reasoning), governing all aspects of Muslim life including economic conduct.
+: Islamic law in the wide sense; the way of life laid down in the Quran and the Sunnah of the Prophet ﷺ. Its detailed rules, as jurists have worked them out with the help of ijma (consensus) and qiyas (analogical reasoning), are called fiqh.
 
 **Sukuk** (صكوك)
 : Islamic bonds; financial instruments representing ownership shares in real assets or project revenues, providing an alternative to interest-bearing bonds and ensuring creditors share in both risks and returns.
@@ -76,11 +76,11 @@ This glossary provides definitions of key terms and concepts in Islamic economic
 : Agency; a contract where one party (wakil) acts on behalf of another party (muwakkil) for agreed compensation, used in various Islamic financial instruments for management and administration.
 
 **Waqf** (وقف)
-: Endowment; a permanent, irrevocable dedication of property for charitable or religious purposes, with returns used to benefit specified beneficiaries. A key institution for long-term social investment.
+: Endowment; a dedication of property for charitable or religious purposes, with returns used to benefit specified beneficiaries. In the majority view it is permanent and irrevocable; the Maliki school also allows a temporary waqf. A key institution for long-term social investment.
 
 **Wasatiyyah** (الوسطية)
 : Moderation or balance; the Islamic principle of maintaining equilibrium and avoiding extremes in consumption, spending, and economic behavior—a cornerstone of Islamic economic ethics.
 
 **Zakat** (الزكاة)
-: Obligatory alms or wealth tax; a mandatory transfer of wealth to specified categories of poor and needy persons, calculated as a small percentage of eligible assets held above the nisab threshold.
+: Obligatory alms or wealth tax; an obligatory transfer from wealth that has reached the nisab threshold to the eight categories of recipients named in the Quran (9:60). The rate is 2.5 per cent on money and trade goods; other rates apply to crops and livestock.
 

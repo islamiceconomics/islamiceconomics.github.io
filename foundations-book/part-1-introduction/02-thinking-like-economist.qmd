@@ -65,18 +65,18 @@ graph TB
 
 Notice several key features absent from the standard circular flow:
 
-**The Zakat Flow**: Zakat is not merely taxation—it has theological and social significance. The Qur'an places zakat among the pillars of faith alongside belief and prayer. It flows from the wealthy to the poor as a *right* of the poor, not a charity granted by the generous.
+**The Zakat Flow**: Zakat is not merely taxation—it has theological and social significance. The Qur'an repeatedly names zakat together with prayer, and a well-known hadith counts it among the five pillars of Islam (Sahih al-Bukhari 8). It flows from the wealthy to the poor as a *right* of the poor, not a charity granted by the generous.
 
 ::: {.callout-note title="Quranic Foundation"}
 "Alms are only for the poor and the needy, and those who work to collect them, and those whose hearts have been brought together [for Islam], and for freeing slaves and those in debt, and for the cause of Allah, and for the wayfarer; this is an obligation from Allah. And Allah is all-knowing and wise." (Qur'an 9:60)
 
-"In their wealth there is a recognized right for the needy and the deprived." (Qur'an 51:19)
+"And those within whose wealth is a known right, for the petitioner and the deprived." (Qur'an 70:24–25)
 :::
 
 **The Waqf Sector**: While the standard circular flow implies two main institutional sectors (households and firms), the Islamic economy recognizes a third: the *waqf* sector. A waqf is an endowment—typically real property donated in perpetuity for a charitable or public purpose. The waqf sector creates hospitals, schools, water systems, and other public goods. Unlike taxation, waqf is voluntary; unlike firms, waqf does not distribute profits to shareholders; unlike government, waqf operates with decentralized initiative and local knowledge.
 
 ::: {.callout-important title="Hadith Reference"}
-The Prophet Muhammad (peace be upon him) said: "When a person dies, their deeds end except for three: a continuous charity [waqf], knowledge that benefits [people], or a righteous child who makes dua for them." (Hadith: Sahih Muslim)
+The Prophet Muhammad (peace be upon him) said: "When a person dies, their deeds end except for three: a continuous charity [waqf], knowledge that benefits [people], or a righteous child who makes dua for them." (Hadith: Sahih Muslim 1631)
 
 This hadith establishes the perpetual nature of waqf—unlike ordinary charity that exhausts itself when given, a waqf continues generating benefit across generations.
 :::
@@ -84,7 +84,7 @@ This hadith establishes the perpetual nature of waqf—unlike ordinary charity t
 **Hisbah and Market Supervision**: The conventional circular flow is silent on how markets function. Islamic economics recognizes an institution of *hisbah*—market supervision to prevent fraud, ensure fair dealing, and correct market failures. The muhtasib (market supervisor) has authority to inspect goods, prevent hoarding, stop harmful monopolies, and maintain standards of weights and measures.
 
 ::: {.callout-tip title="Key Concept"}
-**Hisbah** (literally "reckoning" or "accountability") is the institutional framework for ensuring that market transactions comply with Islamic principles. It prevents *gharar* (deception), *riba* (exploitation through interest), and *talaqqi al-rukban* (intercepting merchants before they reach markets to impose unfair prices).
+**Hisbah** (literally "reckoning" or "accountability") is the institutional framework for ensuring that market transactions comply with Islamic principles. It prevents *gharar* (excessive uncertainty), *riba* (exploitation through interest), and *talaqqi al-rukban* (intercepting merchants before they reach markets to impose unfair prices).
 :::
 
 **Profit-Sharing Instead of Interest**: Notice what's *absent* from our Islamic circular flow: interest-based flows between sectors. In conventional banking, firms borrow from banks at interest; households borrow for mortgages at interest. In Islamic finance, these relationships are reframed. Firms finance expansion through *mudaraba* (partnership with profit-sharing) or *musharaka* (equity partnership). Households finance homes through *ijara* (leasing-to-own) or *murabaha* (cost-plus purchase agreements). The circular flow of money continues, but the nature of the relationship changes from debtor-creditor (with interest) to partners or co-owners.
@@ -234,7 +234,7 @@ This creates a three-source methodology:
 Islamic economics synthesizes these three sources. If all three align—revelation requires it, observation shows it works, and analysis explains why—we have strong foundations for a policy. If revelation requires something that observation shows fails, Islamic economists ask deeper questions about implementation.
 
 ::: {.callout-important title="Hadith Reference"}
-The Prophet Muhammad (peace be upon him) said: "He is not of us who does not treat the young with affection and respect the old." (Hadith: Tirmidhi)
+The Prophet Muhammad (peace be upon him) said: "He is not of us who does not treat the young with affection and respect the old." (Hadith: Jami` at-Tirmidhi 1920)
 
 This hadith provides direct normative guidance (treating the young with affection and the old with respect). An Islamic economist might then ask empirically: "What economic institutions encourage such behavior?" and analytically: "How do we design policies implementing this principle?"
 :::
@@ -279,7 +279,7 @@ where:
 - $\omega_i$ = altruism toward family and community
 - $\alpha, \beta, \gamma, \delta$ = weights reflecting individual preferences within Islamic bounds
 
-Crucially, $\beta > 0$ is not optional—it's obligatory. An individual cannot set $\beta = 0$ (ignoring zakat) if she wishes to be considered Muslim. But the relative weight varies among individuals and circumstances.
+Zakat is obligatory for those who own the minimum amount of wealth, so in this model $\beta > 0$ is a condition and does not depend on taste. The weight itself varies among individuals and circumstances.
 
 Similarly, consumption itself is constrained: $c_i^{max}$ exists beyond which additional consumption provides no benefit and may violate Islamic principles of frugality and modesty.
 
@@ -326,7 +326,7 @@ The concept of *maslahah* (public interest or general welfare) provides another 
 In policy analysis, maslahah asks: "Does this policy serve the genuine public interest in a way that aligns with Islamic principles?"
 
 For example:
-- **Interest rate regulation**: While riba (interest) is forbidden on lending between individuals, Islamic economists debate whether central banks may set monetary policy rates. Some argue this is a form of modern necessity and public interest; others argue the prohibition is absolute. The maslahah framework allows this debate to proceed systematically.
+- **Interest rate regulation**: Most contemporary scholars and the international fiqh academies apply the prohibition of riba to banks and other institutions as well as to individuals. Whether a central bank may set a policy rate is debated: some argue from modern necessity and public interest, while others hold that the prohibition leaves no exception. The maslahah framework allows this debate to proceed systematically.
 
 - **Environmental protection**: While not explicitly detailed in medieval texts, Islamic economists increasingly argue that environmental protection is required by maslahah—we cannot preserve human life if we destroy the ecosystem that sustains it.
 
@@ -454,8 +454,7 @@ For deeper engagement with the methodology of Islamic economics:
 - **Al-Ghazali's Ihya Ulum al-Din**: Medieval Islamic thinker's comprehensive treatment of Islamic ethics and economics
 - **Ibn Khaldun's Muqaddimah**: Foundational text in economic history and early economic analysis from Islamic perspective
 - **Contemporary Islamic Economics Works**:
-  - Abdulazeem Abozaid, "Islamic Economics: A Comparative Study"
-  - Muhammad Anas al-Zarqa, "Islamic Economics: An Approach to Economic Problems"
+  - Muhammad Anas al-Zarqa, "Islamic Economics: An Approach to Human Welfare", in Khurshid Ahmad (ed.), *Studies in Islamic Economics* (1980)
   - Timur Kuran, "The Long Divergence: How Islamic Law Held Back the Middle East"
 
 ---
