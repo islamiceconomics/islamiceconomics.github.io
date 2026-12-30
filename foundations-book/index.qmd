@@ -26,6 +26,7 @@ You don't need any prior background in Islamic studies *or* economics to follow 
 ## Elsewhere on This Site
 
 - **[Videos](../videos.html)**: films, short films and the lecture course
+- **[Podcast](../podcast.html)**: audio series in English, twelve episodes also in Urdu
 - **[Al-Tijarah](../blog.html)**: a weekly newspaper on the economies of the Muslim world
 - **[Formal Theory](../theory.html)**: working papers in mathematical economics, not reviewed yet
 

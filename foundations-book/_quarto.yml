@@ -17,6 +17,8 @@ book:
         href: ../index.html
       - text: "Videos"
         href: ../videos.html
+      - text: "Podcast"
+        href: ../podcast.html
       - text: "Foundations"
         href: ../foundations.html
       - text: "Theory"
