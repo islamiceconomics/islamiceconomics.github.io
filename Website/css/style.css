@@ -6498,7 +6498,7 @@ html[data-theme] .deeper-work-card {
 .video-card { min-width: 0; }
 .video-link { display: block; color: inherit; text-decoration: none; }
 .video-link img { display: block; width: 100%; height: auto; border-radius: 6px; background: var(--color-bg-secondary); }
-.video-title { display: block; margin-top: 0.7rem; font-family: var(--font-serif); font-weight: 600; font-size: 1.05rem; line-height: 1.35; color: var(--color-text-primary); }
+.video-title { display: block; margin-top: 0.7rem; font-family: var(--font-serif); font-weight: 600; font-variant-numeric: lining-nums; font-size: 1.05rem; line-height: 1.35; color: var(--color-text-primary); }
 .video-title-small { display: block; margin-top: 0.3rem; font-size: 0.88rem; line-height: 1.9; color: var(--color-text-light); }
 .video-link:hover .video-title, .video-link:focus-visible .video-title { color: var(--color-primary); text-decoration: underline; text-underline-offset: 3px; }
 .video-meta { display: block; margin-top: 0.3rem; font-size: 0.82rem; color: var(--color-text-light); }
