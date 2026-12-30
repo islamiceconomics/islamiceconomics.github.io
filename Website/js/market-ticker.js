@@ -11,7 +11,7 @@
   const ORDER = ['BRENT', 'MYR', 'PKR', 'SAR', 'TRY', 'IDR', 'BDT', 'EGP', 'GOLD'];
   const BRIEF_ORDER = ['PKR', 'MYR', 'TRY', 'BRENT', 'GOLD'];
   const BRIEF_TEXT = {
-    en: { title: 'Daily market brief', note: 'Latest published reference figures. Exchange rates are local currency per US$1. Brent is priced per barrel. Gold is converted from the Polish central bank’s reference price to US dollars per troy ounce. Sources publish on their own schedules, including market holidays.', checked: 'Daily snapshot checked', overdue: 'The daily snapshot is overdue. Check the observation dates below.', source: 'Source', saved: 'Some sources are unavailable. Last valid figures keep their original dates.' },
+    en: { title: 'Daily market brief', note: 'Renewed once a day. Exchange rates are local currency per US$1, oil is per barrel. Gold is per troy ounce, converted from the Polish central bank’s price. Every figure carries its own date.', checked: 'Last renewed', overdue: 'The daily renewal is late. Please look at the date of each figure.', source: 'Source', saved: 'Some sources are unavailable. Last valid figures keep their original dates.' },
     ar: { title: 'موجز السوق اليومي', note: 'أحدث الأرقام المرجعية المنشورة. أسعار الصرف بالعملة المحلية لكل دولار أمريكي؛ النفط بالدولار للبرميل، والذهب بسعر البنك المركزي البولندي محوّلًا إلى الدولار للأونصة الترويسية. تختلف مواعيد النشر بحسب المصدر والعطلات.', checked: 'آخر فحص للبيانات اليومية', overdue: 'تأخر تحديث البيانات اليومية. يرجى مراجعة تواريخ المشاهدات أدناه.', source: 'المصدر', saved: 'بعض المصادر غير متاحة. تحتفظ الأرقام السابقة بتواريخها الأصلية.' },
     ur: { title: 'روزانہ مارکیٹ کا خلاصہ', note: 'تازہ ترین شائع شدہ حوالہ جاتی اعداد۔ شرحِ مبادلہ ایک امریکی ڈالر کے بدلے مقامی کرنسی میں ہے؛ تیل کی قیمت ڈالر فی بیرل ہے۔ سونے کی قیمت پولینڈ کے مرکزی بینک کے نرخ سے ڈالر فی ٹرائے اونس میں نکالی گئی ہے۔ اشاعت کے اوقات اور تعطیلات ہر ذریعے کے مطابق ہیں۔', checked: 'روزانہ اعداد کی آخری جانچ', overdue: 'روزانہ اعداد کی تازہ کاری میں تاخیر ہے۔ نیچے مشاہدات کی تاریخیں دیکھیں۔', source: 'ذریعہ', saved: 'بعض ذرائع دستیاب نہیں۔ سابقہ درست اعداد کی اصل تاریخیں برقرار ہیں۔' },
     tr: { title: 'Günlük piyasa özeti', note: 'Yayımlanan en son referans veriler. Döviz, 1 ABD doları başına yerel para; petrol, varil başına ABD dolarıdır. Altın, Polonya Merkez Bankası verileriyle ons (troy) başına ABD dolarına çevrilir. Yayın takvimleri ve tatiller kaynağa göre değişir.', checked: 'Günlük verilerin son kontrolü', overdue: 'Günlük veri kontrolü gecikti. Aşağıdaki gözlem tarihlerini kontrol edin.', source: 'Kaynak', saved: 'Bazı kaynaklara ulaşılamıyor. Son geçerli veriler özgün tarihleriyle gösteriliyor.' }
@@ -21,7 +21,7 @@
     BDI: { quotes: ['PKR', 'SAR', 'BDT', 'EGP'], name: "Banca d'Italia", url: 'https://tassidicambio.bancaditalia.it/' }
   };
   const TEXT = {
-    en: { reference: 'Reference data', unavailable: 'Unavailable', stale: 'Stale', gold: 'Gold', brent: 'Brent spot', released: 'released', pause: 'Pause', resume: 'Resume', note: 'FX: local currency per US$1. Dates shown are observation dates, not live prices.', failed: 'Some feeds could not be refreshed; saved quotes retain their original dates.', noData: 'Market data unavailable.', sources: 'Sources', loading: 'Loading reference data…' },
+    en: { reference: 'Reference data', unavailable: 'Unavailable', stale: 'Older figure', gold: 'Gold', brent: 'Brent spot', released: 'released', pause: 'Pause', resume: 'Resume', note: 'FX: local currency per US$1. Dates shown are observation dates, not live prices.', failed: 'Some feeds could not be refreshed; saved quotes retain their original dates.', noData: 'Market data unavailable.', sources: 'Sources', loading: 'Loading reference data…' },
     ar: { reference: 'بيانات مرجعية', unavailable: 'غير متاح', stale: 'بيانات قديمة', gold: 'الذهب', brent: 'برنت الفوري', released: 'نُشر', pause: 'إيقاف', resume: 'تشغيل', note: 'الصرف: العملة المحلية لكل دولار أمريكي. التواريخ للمشاهدات وليست أسعاراً لحظية.', failed: 'تعذر تحديث بعض المصادر؛ تحتفظ البيانات المحفوظة بتواريخها الأصلية.', noData: 'بيانات السوق غير متاحة.', sources: 'المصادر', loading: 'تحميل البيانات المرجعية…' },
     ur: { reference: 'حوالہ جاتی اعداد', unavailable: 'دستیاب نہیں', stale: 'پرانے اعداد', gold: 'سونا', brent: 'برینٹ اسپاٹ', released: 'اجرا', pause: 'روکیں', resume: 'چلائیں', note: 'شرحِ مبادلہ: ایک امریکی ڈالر کے بدلے مقامی کرنسی۔ تاریخیں مشاہدات کی ہیں، قیمتیں براہِ راست نہیں۔', failed: 'بعض ذرائع تازہ نہیں ہو سکے؛ محفوظ اعداد کی اصل تاریخیں برقرار ہیں۔', noData: 'مارکیٹ کے اعداد دستیاب نہیں۔', sources: 'ذرائع', loading: 'حوالہ جاتی اعداد لوڈ ہو رہے ہیں…' },
     tr: { reference: 'Referans veriler', unavailable: 'Mevcut değil', stale: 'Eski veri', gold: 'Altın', brent: 'Brent spot', released: 'yayın', pause: 'Duraklat', resume: 'Sürdür', note: 'Döviz: 1 ABD doları başına yerel para. Tarihler gözlem tarihleridir; anlık fiyat değildir.', failed: 'Bazı kaynaklar yenilenemedi; kayıtlı veriler özgün tarihleriyle gösteriliyor.', noData: 'Piyasa verileri mevcut değil.', sources: 'Kaynaklar', loading: 'Referans veriler yükleniyor…' }
@@ -103,14 +103,16 @@
       if (text !== undefined) el.textContent = text;
       return el;
     }
-    function dateLabel(value) {
-      return new Date(value + 'T00:00:00Z').toLocaleDateString(language, { day: 'numeric', month: 'short', year: 'numeric', timeZone: 'UTC' });
+    function dateLabel(value, short) {
+      const options = { day: 'numeric', month: 'short', timeZone: 'UTC' };
+      if (!short) options.year = 'numeric';
+      return new Date(value + 'T00:00:00Z').toLocaleDateString(language === 'en' ? 'en-GB' : language, options);
     }
     function renderBrief() {
       const heading = element('div', 'tj-market-brief-heading');
       heading.appendChild(element('h2', '', briefWords.title));
       if (snapshotCheckedAt && Number.isFinite(Date.parse(snapshotCheckedAt)) && Date.parse(snapshotCheckedAt) <= Date.now()) {
-        const checked = element('time', '', briefWords.checked + ': ' + new Date(snapshotCheckedAt).toLocaleString(language, { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' }) + ' UTC');
+        const checked = element('time', '', briefWords.checked + ': ' + new Date(snapshotCheckedAt).toLocaleString(language === 'en' ? 'en-GB' : language, { dateStyle: 'medium', timeStyle: 'short', timeZone: 'UTC' }) + ' UTC');
         checked.dateTime = snapshotCheckedAt;
         heading.appendChild(checked);
       }
@@ -152,9 +154,7 @@
         const label = item.id === 'BRENT' ? words.brent : item.id === 'GOLD' ? words.gold : 'USD/' + item.id;
         quote.appendChild(element('span', 'tj-ticker-label', label));
         quote.appendChild(element('span', 'tj-ticker-value', formatValue(item, language)));
-        let metadata = dateLabel(item.observedAt) + ' · ' + item.sourceCode;
-        if (item.publishedAt) metadata += ' · ' + words.released + ' ' + dateLabel(item.publishedAt);
-        quote.appendChild(element('span', 'tj-ticker-meta', metadata));
+        quote.appendChild(element('span', 'tj-ticker-meta', dateLabel(item.observedAt, true)));
         if (isStale(item)) quote.appendChild(element('span', 'tj-ticker-stale', words.stale));
         inner.appendChild(quote);
       });

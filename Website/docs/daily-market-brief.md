@@ -2,7 +2,7 @@
 
 Al-Tijarah's ticker and four market cards use dated reference figures. The daily job does not generate articles, opinions, religious interpretations, or investment recommendations.
 
-The previous automatic article-generation schedule is paused; its manual workflow remains available.
+The earlier automatic article generator has been removed. The weekly issue of Al-Tijarah is prepared separately.
 
 ## Run and schedule
 

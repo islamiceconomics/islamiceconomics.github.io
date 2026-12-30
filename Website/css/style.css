@@ -3901,6 +3901,26 @@ blockquote cite,
   }
 }
 
+/* Tablet only: the whole menu fits beside the logo */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .nav-menu {
+    gap: 0.8rem;
+  }
+
+  .nav-link {
+    font-size: 0.875rem;
+    white-space: nowrap;
+  }
+
+  [lang="tr"] .nav-menu {
+    gap: 0.5rem;
+  }
+
+  [lang="tr"] .nav-link {
+    font-size: 0.75rem;
+  }
+}
+
 /* Desktop: 1024px+ */
 @media (min-width: 1024px) {
   body {

@@ -51,8 +51,8 @@ test('a missing, future, or overdue server check cannot appear current', () => {
   assert.equal(ticker.snapshotOverdue('2026-08-30T10:00:00Z', now), false);
 });
 
-test('all language editions and the generator share one ticker, without invented fallbacks', () => {
-  for (const file of ['Website/blog.html', 'Website/ar/blog.html', 'Website/ur/blog.html', 'Website/tr/blog.html', 'scripts/templates/blog_template.html']) {
+test('all language editions share one ticker, without invented fallbacks', () => {
+  for (const file of ['Website/blog.html', 'Website/ar/blog.html', 'Website/ur/blog.html', 'Website/tr/blog.html']) {
     const html = fs.readFileSync(path.join(__dirname, '..', file), 'utf8');
     assert.match(html, /js\/market-ticker\.js/);
     assert.match(html, /css\/market-ticker\.css/);
