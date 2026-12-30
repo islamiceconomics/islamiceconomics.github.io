@@ -15,7 +15,10 @@ permissions:
 
 concurrency:
   group: "pages"
-  cancel-in-progress: false
+  # A new push replaces a run that is still waiting or running (30 December 2026:
+  # a run waited without ever being given a machine and blocked the queue).
+  # The daily refresh does not interrupt anything.
+  cancel-in-progress: ${{ github.event_name == 'push' }}
 
 jobs:
   deploy:
