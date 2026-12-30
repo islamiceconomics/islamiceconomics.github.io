@@ -2,9 +2,9 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Islamic Economics Podcast</title>
-    <link>https://islamiceconomics.github.io/videos.html#podcast</link>
+    <link>https://islamiceconomics.github.io/videos.html</link>
     <language>en</language>
-    <description>The earlier podcast episodes are no longer available. Some of them contained errors, and their subjects are being treated again in films with sources.</description>
+    <description>This show has ended.</description>
     <atom:link href="https://islamiceconomics.github.io/podcast/feed.xml" rel="self" type="application/rss+xml"/>
     <itunes:author>Islamic Economics</itunes:author>
     <itunes:image href="https://islamiceconomics.github.io/images/islamiceconomy.jpeg"/>
