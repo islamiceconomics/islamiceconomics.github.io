@@ -55,6 +55,28 @@ jobs:
           path: .market-data-cache
           key: market-snapshot-v1-${{ github.run_id }}-${{ github.run_attempt }}
 
+      # The dashboard: figures from the World Bank and the IMF. If a source does not answer,
+      # the committed files stay. The central-bank rates are checked by hand (Website/data/policy-rates.json).
+      - name: Refresh dated economic figures
+        id: economy
+        continue-on-error: true
+        timeout-minutes: 5
+        run: python3 scripts/refresh_economic_data.py
+
+      # New figures that do not pass the tests are dropped and the committed files are used again,
+      # so that a change at a source does not hold up the rest of the site.
+      - name: Validate dashboard data handling
+        run: |
+          check() {
+            node --test scripts/test_dashboard_data.cjs && python3 -m unittest scripts.test_refresh_economic_data
+          }
+          node --check Website/js/dashboard.js
+          if ! check; then
+            echo '::warning::The refreshed economic figures did not pass the tests. The committed figures are used.'
+            git checkout -- Website/data/economic-observations.json Website/data/economic-outlook.json
+            check
+          fi
+
       - name: Setup Quarto
         if: github.event_name != 'schedule'
         uses: quarto-dev/quarto-actions/setup@v2
@@ -99,3 +121,8 @@ jobs:
         if: always() && steps.market.outcome == 'failure'
         run: |
           echo '::warning::Some market sources could not be refreshed. Last valid figures were retained with their observation dates. See the refresh step and market-snapshot.json.'
+
+      - name: Report unavailable economic sources
+        if: always() && steps.economy.outcome == 'failure'
+        run: |
+          echo '::warning::Some economic figures could not be refreshed. The committed figures were used for them, with their years. See the refresh step.'

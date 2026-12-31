@@ -1,0 +1,236 @@
+{
+  "reviewedAt": "2026-12-30",
+  "countries": {
+    "saudi-arabia": {
+      "value": 4.75,
+      "instrument": "Repo rate",
+      "decisionDate": "2026-12-09",
+      "effectiveDate": "2026-12-10",
+      "observationDate": "2026-12-13",
+      "sourceName": "Bank for International Settlements (central bank policy rates)",
+      "sourceUrl": "https://data.bis.org/topics/CBPOL/BIS,WS_CBPOL,1.0/D.SA?view=observations",
+      "status": "verified",
+      "note": "The rate rose from 4.50% to 4.75% on 10 December 2026. The figure comes from the Bank for International Settlements, the date of the decision from press reports."
+    },
+    "turkey": {
+      "value": 36,
+      "instrument": "One-week repo auction rate",
+      "decisionDate": "2026-12-10",
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "Central Bank of the Republic of Türkiye",
+      "sourceUrl": "https://www.tcmb.gov.tr/wps/wcm/connect/EN/TCMB+EN/MPC/MPC+Meeting+Decisions/ANO2026-53",
+      "status": "verified",
+      "note": "The meeting of 10 December 2026 kept the one-week repo auction rate at 36% and the overnight lending rate at 39%."
+    },
+    "indonesia": {
+      "value": 6.25,
+      "instrument": "BI-Rate",
+      "decisionDate": "2026-12-16",
+      "effectiveDate": null,
+      "observationDate": "2026-12-21",
+      "sourceName": "Bank for International Settlements (central bank policy rates)",
+      "sourceUrl": "https://data.bis.org/topics/CBPOL/BIS,WS_CBPOL,1.0/D.ID?view=observations",
+      "status": "verified",
+      "note": "The rate rose from 6.00% to 6.25%. The new rate applies from 18 December 2026. The figure comes from the Bank for International Settlements, the date of the decision from press reports."
+    },
+    "malaysia": {
+      "value": 2.75,
+      "instrument": "Overnight Policy Rate (OPR)",
+      "decisionDate": "2026-11-05",
+      "effectiveDate": null,
+      "observationDate": "2026-12-21",
+      "sourceName": "Bank for International Settlements (central bank policy rates)",
+      "sourceUrl": "https://data.bis.org/topics/CBPOL/BIS,WS_CBPOL,1.0/D.MY?view=observations",
+      "status": "verified",
+      "note": "The rate stayed at 2.75%. The figure comes from the Bank for International Settlements, the date of the meeting from press reports."
+    },
+    "pakistan": {
+      "value": 12,
+      "instrument": "SBP policy rate",
+      "decisionDate": "2026-12-14",
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "State Bank of Pakistan",
+      "sourceUrl": "https://www.sbp.org.pk/assets/documents/press-release/PR-14-Dec-2026-Eng.pdf",
+      "status": "verified",
+      "note": "The Monetary Policy Committee kept the policy rate at 12% on 14 December 2026."
+    },
+    "nigeria": {
+      "value": 23,
+      "instrument": "Monetary Policy Rate (MPR)",
+      "decisionDate": "2026-11-24",
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "Central Bank of Nigeria",
+      "sourceUrl": "https://www.cbn.gov.ng/MonetaryPolicy/decisions.html",
+      "status": "verified",
+      "note": "The meeting of 23 and 24 November 2026 kept the rate at 23%, the level set in September 2026."
+    },
+    "uae": {
+      "value": null,
+      "instrument": "Base Rate on the Overnight Deposit Facility",
+      "decisionDate": null,
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "Central Bank of the UAE",
+      "sourceUrl": "https://www.centralbank.ae/en/",
+      "status": "unverified",
+      "note": "The current rate is not yet verified at the central bank."
+    },
+    "egypt": {
+      "value": null,
+      "instrument": "Overnight deposit rate",
+      "decisionDate": null,
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "Central Bank of Egypt",
+      "sourceUrl": "https://www.cbe.org.eg/en/monetary-policy",
+      "status": "unverified",
+      "note": "The current rate is not yet verified at the central bank."
+    },
+    "qatar": {
+      "value": 4.35,
+      "instrument": "QMR deposit rate (overnight)",
+      "decisionDate": null,
+      "effectiveDate": "2026-12-10",
+      "observationDate": "2026-12-30",
+      "sourceName": "Qatar Central Bank",
+      "sourceUrl": "https://www.qcb.gov.qa/en/Pages/default.aspx",
+      "status": "verified",
+      "note": "The bank shows 4.35% for overnight deposits, valid from 10 December 2026. Its lending rate is 4.85% and its repo rate 4.60%."
+    },
+    "kuwait": {
+      "value": 4,
+      "instrument": "Discount rate",
+      "decisionDate": "2026-12-09",
+      "effectiveDate": "2026-12-10",
+      "observationDate": null,
+      "sourceName": "Central Bank of Kuwait",
+      "sourceUrl": "https://www.cbk.gov.kw/en/cbk-news/announcements-and-press-releases/press-releases/2026/12/202612091900-cbk-raises-the-discount-rate-by-50-basis-points-to-400",
+      "status": "verified",
+      "note": "The bank raised the discount rate from 3.50% to 4.00%, effective 10 December 2026."
+    },
+    "bahrain": {
+      "value": 4.75,
+      "instrument": "Overnight deposit rate",
+      "decisionDate": "2026-12-09",
+      "effectiveDate": "2026-12-10",
+      "observationDate": "2026-12-30",
+      "sourceName": "Central Bank of Bahrain",
+      "sourceUrl": "https://www.cbb.gov.bh/media-center/cbb-raises-overnight-deposit-interest-rate-by-25-basis-points-2/",
+      "status": "verified",
+      "note": "The bank raised the overnight deposit rate from 4.50% to 4.75%, effective 10 December 2026."
+    },
+    "oman": {
+      "value": 4.75,
+      "instrument": "CBO repo operations rate",
+      "decisionDate": null,
+      "effectiveDate": null,
+      "observationDate": "2026-12-28",
+      "sourceName": "Central Bank of Oman",
+      "sourceUrl": "https://cbo.gov.om/news/810",
+      "status": "verified",
+      "note": "The bank’s notice of 28 December 2026 gives 4.75% for its lending operations. The notice of 14 December gave the same rate for repo operations."
+    },
+    "morocco": {
+      "value": 2.25,
+      "instrument": "Key interest rate (taux directeur)",
+      "decisionDate": "2026-12-15",
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "Bank Al-Maghrib",
+      "sourceUrl": "https://www.bkam.ma/en/content/download/855615/9217597/EN_CdP_ConseilBAM_Dec2026.pdf",
+      "status": "verified",
+      "note": "The Board meeting of 15 December 2026 kept the key rate at 2.25%."
+    },
+    "jordan": {
+      "value": 6.25,
+      "instrument": "CBJ main interest rate",
+      "decisionDate": null,
+      "effectiveDate": "2026-12-13",
+      "observationDate": null,
+      "sourceName": "Central Bank of Jordan",
+      "sourceUrl": "https://www.cbj.gov.jo/default/en",
+      "status": "verified",
+      "note": "The main rate rose by 0.25 percentage points to 6.25%, effective 13 December 2026."
+    },
+    "iraq": {
+      "value": null,
+      "instrument": "CBI policy rate",
+      "decisionDate": null,
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "Central Bank of Iraq",
+      "sourceUrl": "https://cbi.iq/page/26",
+      "status": "unverified",
+      "note": "The current rate is not yet verified at the central bank."
+    },
+    "algeria": {
+      "value": 2.5,
+      "instrument": "Key rate (taux directeur)",
+      "decisionDate": null,
+      "effectiveDate": null,
+      "observationDate": "2026-11",
+      "sourceName": "Bank of Algeria",
+      "sourceUrl": "https://www.bank-of-algeria.dz/statistiques-associees/",
+      "status": "verified",
+      "note": "The bank’s table for November 2026 shows a key rate of 2.50%. The rediscount rate is 3.75%."
+    },
+    "tunisia": {
+      "value": 7,
+      "instrument": "Key interest rate (taux directeur)",
+      "decisionDate": "2026-12-30",
+      "effectiveDate": null,
+      "observationDate": "2026-12-30",
+      "sourceName": "Central Bank of Tunisia",
+      "sourceUrl": "https://www.bct.gov.tn/bct/siteprod/actualites.jsp?id=1304",
+      "status": "verified",
+      "note": "The Board decided on 30 December 2026 to keep the key rate at 7.00%."
+    },
+    "bangladesh": {
+      "value": null,
+      "instrument": "Policy rate (repo rate)",
+      "decisionDate": null,
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "Bangladesh Bank",
+      "sourceUrl": "https://www.bb.org.bd/en/index.php",
+      "status": "unverified",
+      "note": "The current rate is not yet verified at the central bank."
+    },
+    "iran": {
+      "value": null,
+      "instrument": "Policy rate",
+      "decisionDate": null,
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "Central Bank of the Islamic Republic of Iran",
+      "sourceUrl": "https://www.cbi.ir/",
+      "status": "unverified",
+      "note": "The current rate is not yet verified at the central bank."
+    },
+    "kazakhstan": {
+      "value": 15.75,
+      "instrument": "Base rate",
+      "decisionDate": "2026-12-04",
+      "effectiveDate": null,
+      "observationDate": null,
+      "sourceName": "National Bank of Kazakhstan",
+      "sourceUrl": "https://nationalbank.kz/en/news/press-relizy/20925",
+      "status": "verified",
+      "note": "The meeting of 4 December 2026 kept the base rate at 15.75%, with a corridor of plus or minus 1 percentage point."
+    },
+    "senegal": {
+      "value": 3,
+      "instrument": "BCEAO main liquidity-injection rate",
+      "decisionDate": "2026-12-02",
+      "effectiveDate": "2026-03-16",
+      "observationDate": null,
+      "sourceName": "Central Bank of West African States (BCEAO)",
+      "sourceUrl": "https://www.bceao.int/fr/communique-presse/communique-de-presse-de-la-reunion-ordinaire-du-comite-de-politique-monetaire-20",
+      "status": "verified",
+      "note": "The committee kept the main rate at 3.00% and marginal lending at 5.00%. The rate applies to all members of the West African monetary union, Senegal among them."
+    }
+  }
+}

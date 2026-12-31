@@ -15,14 +15,18 @@ book:
     left:
       - text: "Home"
         href: ../index.html
-      - text: "Videos"
-        href: ../videos.html
-      - text: "Podcast"
-        href: ../podcast.html
       - text: "Foundations"
         href: ../foundations.html
       - text: "Theory"
         href: ../theory.html
+      - text: "Scriptures"
+        href: ../scriptures.html
+      - text: "Dashboard"
+        href: ../dashboard.html
+      - text: "Videos"
+        href: ../videos.html
+      - text: "Podcast"
+        href: ../podcast.html
       - text: "Al-Tijarah"
         href: ../blog.html
       - text: "About"

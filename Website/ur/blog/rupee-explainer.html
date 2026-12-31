@@ -46,18 +46,22 @@
       </button>
       <ul class="nav-menu">
 <li><a class="nav-link" href="../index.html">ہوم</a></li>
-<li><a class="nav-link" href="../videos.html">ویڈیوز</a></li>
-<li><a class="nav-link" href="../podcast.html">پوڈکاسٹ</a></li>
 <li class="nav-dropdown">
 <button class="nav-dropdown-toggle">سیکھیں <span class="nav-dropdown-arrow">▾</span></button>
 <ul class="nav-dropdown-menu">
 <li><a href="../foundations.html">بنیادیں</a></li>
+<li><a href="../scriptures.html">قرآن و حدیث</a></li>
+<li><a href="../history.html">تاریخ</a></li>
 <li><a href="../comparative.html">تقابلی معاشیات</a></li>
+<li><a href="../research.html">تحقیق</a></li>
 <li><a href="../../metaphysics.html">مابعد الطبیعیات (انگریزی)</a></li>
 <li><a href="../../theory.html">نظریہ (انگریزی)</a></li>
 <li><a href="../../library.html">کتابیں (انگریزی)</a></li>
 </ul>
 </li>
+<li><a class="nav-link" href="../dashboard.html">ڈیش بورڈ</a></li>
+<li><a class="nav-link" href="../videos.html">ویڈیوز</a></li>
+<li><a class="nav-link" href="../podcast.html">پوڈکاسٹ</a></li>
 <li><a class="nav-link" href="../blog.html">التجارۃ</a></li>
 <li><a class="nav-link" href="../about.html">تعارف</a></li>
 </ul>
@@ -179,6 +183,10 @@
 <p class="post-excerpt">ویڈیو، پورا متن اور ماخذ۔</p>
 </article>
 <article class="related-post-card">
+<h4><a href="../dashboard.html?country=pakistan">معاشی ڈیش بورڈ: پاکستان</a></h4>
+<p class="post-excerpt">پاکستان کی معیشت کے بنیادی اشاریے، ہر عدد کے ساتھ اُس کا سال اور ماخذ۔</p>
+</article>
+<article class="related-post-card">
 <h4><a href="../videos.html">تمام ویڈیوز</a></h4>
 <p class="post-excerpt">چینل کی تمام فلمیں، مختصر ویڈیوز اور لیکچرز۔</p>
 </article>
@@ -200,12 +208,13 @@
           <h4 class="footer-heading">دریافت کریں</h4>
           <ul class="footer-links">
             <li><a href="../foundations.html">بنیادیں</a></li>
-            <li><a href="../../theory.html">نظریہ (انگریزی)</a></li>
-            
-            
+            <li><a href="../scriptures.html">قرآن و حدیث</a></li>
+            <li><a href="../history.html">تاریخ</a></li>
             <li><a href="../comparative.html">تقابلی معاشیات</a></li>
-<li><a href="../../library.html">لائبریری</a></li>
-            
+            <li><a href="../research.html">تحقیق</a></li>
+            <li><a href="../../theory.html">نظریہ (انگریزی)</a></li>
+            <li><a href="../../library.html">کتابیں (انگریزی)</a></li>
+            <li><a href="../dashboard.html">ڈیش بورڈ</a></li>
           </ul>
         </div>
         <div class="footer-col">
@@ -235,5 +244,14 @@
   <button class="back-to-top" data-back-to-top aria-label="اوپر جائیں">&uarr;</button>
 
   <script src="../../js/main.js"></script>
+<script>
+/* Nav dropdown toggle */
+document.querySelectorAll('.nav-dropdown-toggle').forEach(btn => {
+  btn.addEventListener('click', function(e) {
+    e.preventDefault();
+    this.closest('.nav-dropdown').classList.toggle('open');
+  });
+});
+</script>
 </body>
 </html>
