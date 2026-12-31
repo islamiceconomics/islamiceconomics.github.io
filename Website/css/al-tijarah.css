@@ -1,6 +1,11 @@
 /* Al-Tijarah, the weekly newspaper: blog.html, the issues in al-tijarah/, the short pages in ur/, ar/ and tr/ and 404.html.
    One serif for the news, one sans serif for labels and figures, hairlines between columns, one accent colour. */
-@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..500&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..500&display=swap') (min-width: 700px);
+/* Phones load less: the upright letters, and for the motto under the name, the only line in italics, a small font with its letters alone. */
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400..700&display=swap') not all and (min-width: 700px);
+@import url('https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@1,17,400&display=swap&text=ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789%20.%2C%3A%3B%27%E2%80%99%28%29%26-%C4%B0%C4%B1%C5%9E%C5%9F%C4%9E%C4%9F%C3%87%C3%A7%C3%96%C3%B6%C3%9C%C3%BC%C3%82%C3%A2') not all and (min-width: 700px);
+/* Urdu on phones: see "Own Nastaliq" at the end. */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu:wght@400..700&display=swap') (max-width: 767px);
 
 :root {
   --tj-news: 'Newsreader', 'Playfair Display', Georgia, 'Times New Roman', serif;
@@ -65,6 +70,7 @@ body:has(.tj-paper) { background: var(--tj-paper); }
 .tj-section-header + .tj-story { border-top: 0; padding-top: .9rem; }
 .tj-paper .tj-story h3 { font-size: 1.4375rem; line-height: 1.2; letter-spacing: -.012em; margin-bottom: .45rem; }
 .tj-picture { margin: 0; }
+.tj-picture picture { display: contents; }
 .tj-picture img { display: block; width: 100%; height: auto; }
 .tj-picture figcaption { font-family: var(--font-sans); font-size: .75rem; line-height: 1.5; color: var(--tj-light); margin-top: .45rem; }
 
@@ -174,4 +180,176 @@ body:has(.tj-paper) { background: var(--tj-paper); }
   .tj-long .tj-picture img { height: 100%; min-height: 20rem; object-fit: cover; }
   .tj-long .tj-body { padding: 2rem 2.4rem 1.8rem; align-self: center; }
   .tj-long .tj-text { font-size: 1.125rem; }
+}
+
+
+/* ==========================================================================
+   Phones. Everything above is the laptop and tablet page and does not change here.
+   The aims: the lead headline on the first screen, clear ranks in one column, photographs from edge
+   to edge, no print below 13 px, and about 44 px for the finger on every link and button.
+   ========================================================================== */
+
+/* iPhones and Macs carry Nastaliq and use their own copy; phones without it load the font named at the top. */
+@font-face { font-family: 'Own Nastaliq'; font-weight: 400; src: local('Noto Nastaliq Urdu'), local('NotoNastaliqUrdu'); }
+@font-face { font-family: 'Own Nastaliq'; font-weight: 700; src: local('Noto Nastaliq Urdu Bold'), local('NotoNastaliqUrdu-Bold'); }
+
+/* The bar of the site, up to the width at which its menu folds */
+@media (max-width: 767px) {
+  html[lang="ur"] { --font-urdu: 'Own Nastaliq', 'Noto Nastaliq Urdu', 'Jameel Noori Nastaleeq', 'Urdu Typesetting', var(--font-arabic); }
+  html[lang="ar"] { --font-urdu: var(--font-arabic); }
+  body { --container-padding: 1.25rem; padding-top: 3.5rem; }
+  .nav, .nav.scrolled { background-color: #fff; -webkit-backdrop-filter: none; backdrop-filter: none; }
+  [data-theme="dark"] .nav, [data-theme="dark"] .nav.scrolled { background-color: #111820; }
+  .nav-container { gap: 0; min-height: 3.5rem; padding-block: 0; }
+  .nav-logo { min-height: 2.75rem; margin-inline-end: auto; font-size: clamp(1rem, 4.9vw, 1.1875rem); }
+  .nav .lang-switcher { margin: 0; }
+  .nav .nav-toggle, .nav .theme-toggle, .nav .lang-switcher > .lang-toggle { justify-content: center; min-width: 2.75rem; height: 2.75rem; margin: 0; border: 0; border-radius: .5rem; background: none; }
+  .nav .theme-toggle { font-size: 1.25rem; }
+  .nav .lang-switcher > .lang-toggle { padding: 0 .5rem; font-size: .9375rem; }
+  .nav .nav-toggle { order: 1; align-items: center; gap: 5px; padding: 0; margin-inline-end: -.625rem; }
+  .nav-open .nav-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .nav-open .nav-toggle span:nth-child(2) { opacity: 0; }
+  .nav-open .nav-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+  /* The opened menu starts at the top, so that its first line can always be reached */
+  .nav-menu { top: 100%; max-height: calc(100vh - 3.5rem); max-height: calc(100dvh - 3.5rem); align-items: stretch; justify-content: flex-start; padding: .25rem var(--container-padding) 1.25rem; overscroll-behavior: contain; }
+  .nav-menu li { padding: 0; }
+  .nav-menu > li > :is(.nav-link, .nav-dropdown-toggle) { display: flex; align-items: center; width: 100%; min-height: 3rem; padding: 0; font-size: 1.0625rem; }
+  .nav-menu .nav-link::after { display: none; }
+  .nav-menu .nav-dropdown-arrow { margin-inline-start: auto; font-size: 1.125rem; }
+  .nav-menu .nav-dropdown-menu { padding: 0 0 .5rem; padding-inline-start: 1.125rem; }
+  .nav-menu .nav-dropdown-menu a { display: flex; align-items: center; min-height: 2.75rem; padding: 0; font-size: 1rem; }
+
+  [dir="rtl"] .nav-menu > li > :is(.nav-link, .nav-dropdown-toggle), [dir="rtl"] .nav-menu .nav-dropdown-menu a { min-height: 3.25rem; padding-bottom: .4rem; }
+
+  .nav .lang-menu { top: 100%; gap: 0; min-width: 8.5rem; padding: .35rem; border-radius: .75rem; }
+  .nav .lang-menu .lang-toggle { min-height: 2.75rem; padding: 0 .85rem; border: 0; border-radius: .5rem; font-size: 1rem; font-weight: 500; }
+
+  /* Back to the top: a quiet button at the end of the line instead of a solid one over the text */
+  .back-to-top[data-back-to-top] { inset-inline: auto 1rem; width: 2.75rem; height: 2.75rem; border: 1px solid var(--tj-line); background: var(--tj-paper); color: var(--color-primary); font-size: 1.125rem; box-shadow: 0 1px 6px rgb(0 0 0 / .12); }
+  .back-to-top.visible[data-back-to-top] { bottom: calc(1rem + env(safe-area-inset-bottom, 0px)); }
+}
+
+@media (max-width: 699px) {
+  :root:not([data-theme="dark"]) { --tj-light: #5c574e; }
+
+  /* Name, motto, then date and number between two lines. Name and motto keep their height while the fonts load. */
+  .tj-masthead { padding-top: 1rem; }
+  .tj-masthead h1 { font-size: clamp(2.4rem, 11.4vw, 3rem); line-height: 1.15; margin: 0; white-space: nowrap; }
+  .tj-masthead h1 span { line-height: 0; }
+  .tj-masthead .tj-tagline, .tj-masthead .tj-dateline .tj-tagline { font-size: clamp(.8125rem, 4.1vw, 1.0625rem); line-height: 1.5; margin: 0; white-space: nowrap; }
+  .tj-dateline { gap: 0; border-top: 0; padding: 0; font-size: .8125rem; }
+  .tj-dateline p:not(.tj-tagline) { flex: auto; margin-top: .5rem; padding: .4rem 0; border-top: 1px solid var(--tj-ink); }
+  .tj-dateline p:last-child { flex: none; text-align: end; }
+
+  /* The figures: one low strip from edge to edge, moved with the finger; name and date above, the figure below */
+  .tj-ticker .container { padding-inline: 0; min-height: 3.125rem; background: linear-gradient(var(--tj-line), var(--tj-line)) bottom / calc(100% - 2 * var(--container-padding)) 1px no-repeat; }
+  .tj-ticker .tj-ticker-loading { height: 3.125rem; line-height: 3.125rem; padding: 0 var(--container-padding); border: 0; }
+  .tj-ticker .tj-ticker-inner { padding-inline: var(--container-padding); border: 0; overscroll-behavior-inline: contain; }
+  .tj-ticker .tj-ticker-item { display: grid; grid-template-columns: auto 1fr; gap: 0 .4rem; align-content: center; align-items: baseline; min-height: 3.125rem; padding: 0 .9rem; line-height: 1.3; }
+  .tj-ticker .tj-ticker-item:last-child { padding-inline-end: 0; }
+  .tj-ticker .tj-ticker-label { font-size: .8125rem; color: var(--tj-text); }
+  .tj-ticker .tj-ticker-meta { grid-area: 1 / 2; font-size: .8125rem; }
+  .tj-ticker .tj-ticker-value { grid-area: 2 / 1 / auto / span 2; font-size: 1.0625rem; }
+
+  /* The lead: headline first, then the photograph over the full width of the screen */
+  .tj-front { gap: 2.25rem; padding: 1.1rem 0 0; }
+  .tj-lead { display: flex; flex-direction: column; }
+  .tj-lead .tj-kicker { margin-top: 0; }
+  .tj-lead .tj-picture { order: 1; margin: .5rem calc(-1 * var(--container-padding)) .9rem; }
+  .tj-lead .tj-picture figcaption { padding-inline: var(--container-padding); }
+  .tj-lead .tj-text { order: 2; font-size: 1.1875rem; line-height: 1.5; }
+  .tj-lead .tj-source { order: 3; }
+  .tj-lead .tj-more { order: 4; }
+  .tj-paper .tj-lead h2 { font-size: clamp(2rem, 8.8vw, 2.5rem); line-height: 1.08; margin-bottom: .4rem; }
+  .tj-picture img { max-height: max(26rem, 67vw); object-fit: cover; }
+  .tj-picture figcaption { font-size: .8125rem; margin-top: .55rem; }
+
+  /* Ranks: lead, the story beside it on the laptop, the stories of a section */
+  .tj-kicker, .tj-lead .tj-kicker { font-size: .875rem; }
+  .tj-paper :is(h2, h3) a { display: block; padding-block: .5rem; margin-block: -.5rem; }
+  .tj-paper .tj-story h3 { font-size: 1.4375rem; line-height: 1.18; }
+  .tj-paper .tj-beside .tj-story h3 { font-size: 1.6875rem; line-height: 1.14; letter-spacing: -.016em; }
+  .tj-beside .tj-story { margin-top: 1.75rem; }
+
+  /* Sources and further links: larger, and with room for the finger that is not seen */
+  .tj-source { font-size: .875rem; line-height: 2; margin-top: .45rem; }
+  .tj-source :is(a, time) { white-space: nowrap; }
+  .tj-more { font-size: .9375rem; line-height: 1.45; margin-top: .4rem; }
+  .tj-paper :is(.tj-source, .tj-more) a { padding-block: .85rem; }
+  .tj-paper :is(figcaption, .tj-chart-source) a { padding-block: .45rem; }
+
+  /* Sections: more room above and a larger name */
+  .tj-paper section { overflow: visible; }
+  .tj-issue > section, .tj-two > section { margin-top: 2.75rem; }
+  .tj-two { gap: 0; margin-top: 0; }
+  .tj-paper :is(.tj-section-header, .tj-chart h2) { font-size: 1.25rem; line-height: 1.25; }
+  .tj-flow { margin-top: 0; clip-path: none; }
+  .tj-flow > .tj-story:first-child { border-top: 0; padding-top: .9rem; }
+  .tj-story { padding: 1.35rem 0 1.15rem; }
+
+  .tj-chart-sub { font-size: .9375rem; }
+  .tj-bars { font-size: .875rem; }
+  .tj-bars tbody :is(th, td) { padding: .27rem 0; }
+  .tj-bars i { height: .875rem; }
+  .tj-chart-source { font-size: .8125rem; }
+
+  /* Longer read: photograph and tint from edge to edge */
+  .tj-long .tj-wide { margin: .9rem calc(-1 * var(--container-padding)) 0; }
+  .tj-long .tj-picture figcaption { padding: .55rem var(--container-padding) 0; }
+  .tj-long .tj-body { padding: 1.1rem var(--container-padding) 1.1rem; }
+  .tj-paper .tj-long h3 { font-size: clamp(1.75rem, 7.6vw, 2.125rem); }
+
+  /* Foot */
+  .tj-foot { gap: 2.25rem; margin-top: 1.75rem; font-size: .9375rem; }
+  .tj-paper .tj-foot h2, .tj-paper .tj-earlier h2 { font-size: 1.0625rem; }
+  .tj-earlier { font-size: 1rem; }
+  .tj-earlier a { display: inline-block; padding: .65rem 0; }
+  .tj-paper :is(.tj-market-brief-heading time, .tj-market-brief-note, .tj-market-fact-date, .tj-market-fact-source, .tj-market-brief-warning, .tj-market-fact-warning) { font-size: .875rem; }
+  .tj-paper .tj-market-fact { padding: .55rem 0; }
+  .tj-paper .tj-market-fact-label { font-size: 1rem; }
+  .tj-paper .tj-market-fact-value { font-size: 1.0625rem; }
+  .tj-paper { padding-bottom: 2.75rem; }
+
+  .footer { padding: 2rem 0 1rem; }
+  .footer-top { gap: 1.5rem; margin-bottom: 1.25rem; }
+  .footer-brand-desc, .footer-ayah p { font-size: .9375rem; }
+  .footer-ayah { padding-block: .4rem; }
+  .footer-ayah cite { font-size: .8125rem; }
+  .footer-nav { display: grid; grid-template-columns: 1fr 1fr; gap: 1.25rem; }
+  .footer-nav-group:last-child { grid-column: 1 / -1; }
+  .footer-heading { margin: 0 0 .25rem; }
+  .footer-links li { margin: 0; }
+  .footer-links a { display: flex; align-items: center; min-height: 2.75rem; font-size: .9375rem; }
+  .social-links { margin-top: .5rem; }
+  .social-icon { width: 2.75rem; height: 2.75rem; }
+  .footer-bottom { flex-direction: row; justify-content: flex-start; gap: 1.5rem; padding-top: .75rem; }
+  .footer-bottom-link { padding: .75rem 0; }
+
+  /* The short pages in Urdu, Arabic and Turkish, and the page for missing addresses */
+  .nav + .tj-paper { padding-top: 1rem; }
+  .tj-masthead .container > .tj-tagline { padding-bottom: .55rem; border-bottom: 1px solid var(--tj-ink); }
+  .tj-letter { padding: 1.3rem 0 2.25rem; }
+  .tj-letter .tj-go { margin-top: .5rem; }
+  .tj-letter .tj-go a { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  .tj-grid { gap: 0; margin-top: .25rem; }
+  .tj-card { padding: 1rem 0 1.1rem; border-top: 1px solid var(--tj-line); }
+  .tj-card:first-child { border-top: 0; }
+  [dir="rtl"] .tj-masthead { padding-top: .4rem; }
+  [dir="rtl"] .tj-masthead h1 { font-size: 2.75rem; line-height: 1.35; }
+  [dir="rtl"] .tj-masthead .tj-tagline { font-size: 1.125rem; }
+  [dir="rtl"] .tj-letter .tj-go a { text-decoration-skip-ink: none; }
+  [dir="rtl"] :is(.tj-ticker, .tj-market-fact) { font-family: 'Inter', 'Geeza Pro', 'Noto Naskh Arabic', sans-serif; }
+  [dir="rtl"] .tj-ticker .tj-ticker-track { direction: rtl; }
+  [dir="rtl"] .tj-ticker .tj-ticker-value { direction: ltr; text-align: right; }
+  [dir="rtl"] .tj-paper .tj-section-header { font-size: 1.375rem; }
+  [dir="rtl"] .tj-card .tj-kicker { font-size: 1rem; line-height: 2; margin: 0; }
+  [dir="rtl"] .tj-paper .tj-card h3 { font-size: 1.5rem; line-height: 1.95; margin: .75rem 0 .3rem; }
+  [dir="rtl"] .tj-card p { font-size: 1.125rem; line-height: 2.1; }
+  [dir="rtl"] .tj-byline { font-size: .9375rem; line-height: 2; }
+  [dir="rtl"] .tj-paper .tj-market-fact-value { text-align: left; }
+  [dir="rtl"] .tj-paper :is(.tj-market-brief-heading time, .tj-market-brief-note, .tj-market-brief-warning, .tj-market-fact-warning) { font-family: 'Inter', var(--font-urdu); font-size: 1rem; line-height: 2; }
+  [dir="rtl"] .tj-paper .tj-market-brief-heading time { font-size: .9rem; text-wrap: balance; }
+  [dir="rtl"] .footer-heading { margin-bottom: .75rem; }
+  [dir="rtl"] .footer-ayah p { font-style: normal; font-size: 1rem; line-height: 2.1; }
 }
