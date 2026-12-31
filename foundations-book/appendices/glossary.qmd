@@ -1,6 +1,7 @@
 ---
 title: "Glossary of Key Terms"
-subtitle: "Essential Islamic Economics Terminology"
+description-meta: "Arabic terms of Islamic economics, from adl to zakat, each explained in English."
+subtitle: "Arabic terms and what they mean in English"
 ---
 
 # Glossary of Key Terms {.unnumbered}

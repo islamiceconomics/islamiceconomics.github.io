@@ -23,3 +23,5 @@
 #countryDashboard { scroll-margin-top:90px; }
 @media(max-width:680px){.policy-card{grid-template-columns:1fr;gap:1rem}.kpi-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi-value{font-size:1.25rem}.data-notice{font-size:.8rem}#countryGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.country-gdp{display:none}.country-card{padding:.75rem}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+/* Until the figures are drawn the page keeps its place, so that nothing jumps */
+#countryGrid:empty { min-height:100vh; }

@@ -38,10 +38,10 @@ const getLocaleStrings = () => {
       contactSuccess: 'شكرا لك! تم إرسال رسالتك بنجاح.',
     },
     tr: {
-      invalidEmail: 'Lutfen gecerli bir e-posta adresi girin',
-      genericError: 'Bir sorun olustu. Lutfen tekrar deneyin.',
-      sending: 'Gonderiliyor...',
-      contactSuccess: 'Tesekkurler! Mesajiniz basariyla gonderildi.',
+      invalidEmail: 'Lütfen geçerli bir e-posta adresi girin',
+      genericError: 'Bir sorun oluştu. Lütfen tekrar deneyin.',
+      sending: 'Gönderiliyor...',
+      contactSuccess: 'Teşekkürler! Mesajınız başarıyla gönderildi.',
     },
   };
 
@@ -54,26 +54,63 @@ const getLocaleStrings = () => {
 
 const mobileNavToggle = () => {
   const navToggleBtn = document.querySelector('[data-nav-toggle]');
+  const menu = document.querySelector('.nav-menu');
   const body = document.body;
 
-  if (!navToggleBtn) return;
+  if (navToggleBtn) {
+    const setOpen = (isOpen) => {
+      body.classList.toggle('nav-open', isOpen);
+      navToggleBtn.setAttribute('aria-expanded', String(isOpen));
+    };
 
-  navToggleBtn.addEventListener('click', () => {
-    body.classList.toggle('nav-open');
+    if (menu) {
+      if (!menu.id) menu.id = 'site-menu';
+      navToggleBtn.setAttribute('aria-controls', menu.id);
 
-    // Update aria-expanded for accessibility
-    const isOpen = body.classList.contains('nav-open');
-    navToggleBtn.setAttribute('aria-expanded', isOpen);
-  });
+      // Close the menu when a page is chosen
+      menu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => setOpen(false)));
+    }
 
-  // Close menu when a nav link is clicked
-  const navLinks = document.querySelectorAll('.nav-link');
-  navLinks.forEach(link => {
-    link.addEventListener('click', () => {
-      body.classList.remove('nav-open');
-      navToggleBtn.setAttribute('aria-expanded', 'false');
+    setOpen(false);
+    navToggleBtn.addEventListener('click', () => setOpen(!body.classList.contains('nav-open')));
+
+    // ... with a touch beside the menu, and with the Escape key
+    document.addEventListener('pointerdown', (event) => {
+      if (body.classList.contains('nav-open') && !event.target.closest('.nav')) setOpen(false);
     });
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && body.classList.contains('nav-open')) {
+        setOpen(false);
+        navToggleBtn.focus();
+      }
+    });
+  }
+
+  // The list under "Learn". Most pages open it with a script of their own, so
+  // this step only acts where the state has not changed by the end of the click.
+  const lists = Array.from(document.querySelectorAll('.nav-dropdown'));
+  const toggleOf = (event) => event.target.closest('.nav-dropdown-toggle');
+  const showStates = () => lists.forEach(list => {
+    list.querySelector('.nav-dropdown-toggle')?.setAttribute('aria-expanded', String(list.classList.contains('open')));
   });
+  let wasOpen = false;
+
+  document.addEventListener('click', (event) => {
+    wasOpen = Boolean(toggleOf(event)?.closest('.nav-dropdown.open'));
+  }, true);
+  document.addEventListener('click', (event) => {
+    const list = toggleOf(event)?.closest('.nav-dropdown');
+    if (!list) return;
+    if (list.classList.contains('open') === wasOpen) list.classList.toggle('open');
+    showStates();
+  });
+  // Where the menu is a row, a touch elsewhere closes the list
+  document.addEventListener('pointerdown', (event) => {
+    if (event.target.closest('.nav-dropdown') || !navToggleBtn || getComputedStyle(navToggleBtn).display !== 'none') return;
+    lists.forEach(list => list.classList.remove('open'));
+    showStates();
+  });
+  showStates();
 };
 
 // ============================================================================
@@ -154,13 +191,13 @@ const fadeInOnScroll = () => {
 
 const activeNavigation = () => {
   const navLinks = document.querySelectorAll('.nav-link, a[data-nav-link]');
-  const currentPath = window.location.pathname;
+  // An address that ends in "/" is the index page of its folder
+  const pageOf = path => path.replace(/\/$/, '/index.html');
+  const currentPath = pageOf(window.location.pathname);
 
   navLinks.forEach(link => {
-    const href = link.getAttribute('href');
-
-    // Check if the link matches the current page
-    if (href && currentPath.includes(href.replace(/^\//, ''))) {
+    // Check if the link leads to the current page
+    if (link.getAttribute('href') && pageOf(link.pathname) === currentPath) {
       link.classList.add('active');
       link.setAttribute('aria-current', 'page');
     } else {
@@ -412,9 +449,15 @@ const backToTopButton = () => {
   if (!backToTopBtn) return;
 
   const scrollThreshold = 500;
+  let lastY = window.scrollY;
 
   // Show/hide button based on scroll position
   window.addEventListener('scroll', () => {
+    // On phones it stays away while the reader moves down, so that it covers no text
+    if (Math.abs(window.scrollY - lastY) > 8) {
+      backToTopBtn.classList.toggle('is-resting', window.scrollY > lastY);
+      lastY = window.scrollY;
+    }
     if (window.scrollY > scrollThreshold) {
       backToTopBtn.classList.add('visible');
     } else {
@@ -536,7 +579,7 @@ const languageSwitcherDropdown = () => {
     });
   });
 
-  document.addEventListener('click', (event) => {
+  document.addEventListener('pointerdown', (event) => {
     if (!event.target.closest('.lang-switcher')) {
       closeAllSwitchers();
     }
@@ -546,6 +589,116 @@ const languageSwitcherDropdown = () => {
     if (event.key === 'Escape') {
       closeAllSwitchers();
     }
+  });
+};
+
+// ============================================================================
+// 13. LONG PAGES ON PHONES: PARTS THAT OPEN AND CLOSE
+// ============================================================================
+
+// The part of the page that the address names after its # mark
+const targetOfAddress = () => {
+  try {
+    return location.hash.length > 1 ? document.getElementById(decodeURIComponent(location.hash.slice(1))) : null;
+  } catch (error) {
+    return null;
+  }
+};
+
+// The letters arrive a moment after the page, and lines may break anew. A reader who came by a
+// link to one part is brought to that part once more, unless the page has been moved by hand.
+const followAddress = () => {
+  if (!targetOfAddress()) return;
+  let touched = false;
+  ['wheel', 'touchstart', 'pointerdown', 'keydown'].forEach(type => {
+    window.addEventListener(type, () => { touched = true; }, { once: true, passive: true });
+  });
+  const bringBack = () => document.fonts.ready.then(() => {
+    if (!touched) targetOfAddress()?.scrollIntoView({ behavior: 'instant' });
+  });
+  if (document.readyState === 'complete') bringBack();
+  else window.addEventListener('load', bringBack, { once: true });
+};
+
+// Which part is open at first is written in css/style.css (section 28), so that
+// the page has its final height before this script runs. Wide screens show all.
+const foldedParts = () => {
+  const phone = window.matchMedia('(max-width: 767px)');
+  const kinds = [
+    { part: '.media-tab', head: '.curriculum-part' },
+    { part: '.review-section', head: '.review-section-title' },
+    { part: '.book-category', head: '.book-category-title' },
+    { part: '.chapters-grid > .chapter-card', head: '.chapter-title' },
+  ];
+
+  kinds.forEach(kind => document.querySelectorAll(kind.part).forEach(part => {
+    const head = part.querySelector(kind.head);
+    if (!head || part.children.length < 2) return;
+
+    let button = null;
+    const isOpen = () => part.classList.contains('is-open') ||
+      (!part.classList.contains('is-closed') && getComputedStyle(part).getPropertyValue('--fold').trim() !== 'closed');
+    const setOpen = (open) => {
+      part.classList.toggle('is-open', open);
+      part.classList.toggle('is-closed', !open);
+      button?.setAttribute('aria-expanded', String(open));
+    };
+    const arrange = () => {
+      if (phone.matches && !button) {
+        button = document.createElement('button');
+        button.type = 'button';
+        button.className = 'fold-button';
+        button.append(...head.childNodes);
+        head.append(button);
+        setOpen(isOpen());
+        button.addEventListener('click', () => setOpen(!part.classList.contains('is-open')));
+      } else if (!phone.matches && button) {
+        button.replaceWith(...button.childNodes);
+        button = null;
+      }
+    };
+
+    arrange();
+    phone.addEventListener('change', arrange);
+
+    // An address or a link that points into a closed part opens it
+    const openForAddress = () => {
+      const target = targetOfAddress();
+      if (!phone.matches || !target || !part.contains(target)) return;
+      setOpen(true);
+      target.scrollIntoView();
+    };
+    openForAddress();
+    window.addEventListener('hashchange', openForAddress);
+  }));
+};
+
+// ============================================================================
+// 14. PODCAST EPISODES
+// ============================================================================
+
+// Each episode row opens its player. The recording is asked for only then.
+const episodeRows = () => {
+  document.querySelectorAll('.episode-row[data-episode]').forEach(row => {
+    const details = document.getElementById(`ep-${row.dataset.episode}`);
+    if (!details) return;
+
+    row.setAttribute('role', 'button');
+    row.setAttribute('aria-controls', details.id);
+    row.tabIndex = 0;
+    row.addEventListener('keydown', (event) => {
+      if (event.key !== 'Enter' && event.key !== ' ') return;
+      event.preventDefault();
+      row.click();
+    });
+
+    const showState = () => {
+      const isOpen = details.classList.contains('open');
+      row.setAttribute('aria-expanded', String(isOpen));
+      if (isOpen) details.querySelectorAll('audio[preload="none"]').forEach(audio => { audio.preload = 'metadata'; });
+    };
+    new MutationObserver(showState).observe(details, { attributes: true, attributeFilter: ['class'] });
+    showState();
   });
 };
 
@@ -582,6 +735,9 @@ const initModules = () => {
   searchFilter();
   backToTopButton();
   languageSwitcherDropdown();
+  foldedParts();
+  episodeRows();
+  followAddress();
 
   console.log('All features initialized successfully.');
 };

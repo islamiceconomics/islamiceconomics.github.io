@@ -6,6 +6,9 @@ on:
   schedule:
     # Check the latest published figures daily after European reference rates.
     - cron: '17 18 * * *'
+    # Lectures come out at 14:00 UTC (7 p.m. in Pakistan), some at 02:00 UTC. Soon afterwards their lists are written.
+    - cron: '17 14 * * *'
+    - cron: '17 2 * * *'
   workflow_dispatch:
 
 permissions:
@@ -90,6 +93,19 @@ jobs:
           cd foundations-book
           quarto render
 
+      # The lists of films and lectures, written from Website/data/videos.json. A scheduled lecture appears with
+      # the first run after its hour; until then it is taken out of the copy that goes online. If something is
+      # wrong, the pages go online as they were committed, and the last step reports it.
+      - name: Write the lists of films and lectures
+        id: videos
+        continue-on-error: true
+        run: python3 scripts/build_videos.py --publish
+
+      # The latest film, issue and lecture on the two home pages (Website/data/videos.json). If something is missing, the pages stay as they are.
+      - name: Write "New this week" on the home pages
+        continue-on-error: true
+        run: python3 scripts/build_home_news.py
+
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
@@ -126,3 +142,9 @@ jobs:
         if: always() && steps.economy.outcome == 'failure'
         run: |
           echo '::warning::Some economic figures could not be refreshed. The committed figures were used for them, with their years. See the refresh step.'
+
+      - name: Report a fault in the lists of films and lectures
+        if: always() && steps.videos.outcome == 'failure'
+        run: |
+          echo '::error::The lists of films and lectures were not written. The site is online with the lists as committed. See the step "Write the lists of films and lectures".'
+          exit 1

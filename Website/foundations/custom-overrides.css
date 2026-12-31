@@ -180,3 +180,52 @@
   line-height: inherit;
   letter-spacing: normal;
 }
+
+/* ============================================================================
+   PHONES (31 December 2026): letters of at least 16 px in the text, and links,
+   buttons and lines of the menus high enough for a finger
+   ============================================================================ */
+
+/* The names of the next and the previous page were slightly too pale */
+.page-navigation a, .page-navigation .nav-page-text { color: #5c636a; }
+
+@media (max-width: 991px) {
+  #quarto-header .navbar-brand { display: inline-flex; align-items: center; min-height: 2.75rem; }
+  #quarto-header .navbar { min-height: 3.5rem; padding-block: 0; }
+  #quarto-header .navbar-title { color: #1a5c3a; font-family: 'Playfair Display', Georgia, serif; font-size: 1.1875rem; font-weight: 700; }
+  #quarto-header :is(.navbar-toggler, #quarto-search button, .aa-DetachedSearchButton, .quarto-btn-toggle) { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; padding: 0; }
+  #quarto-header .navbar-nav .nav-link { display: flex; align-items: center; min-height: 2.75rem; padding: 0 .25rem; font-size: 1.0625rem; }
+  #quarto-header .quarto-secondary-nav .container-fluid { align-items: center; min-height: 2.75rem; }
+  /* The path stays on one line; a long chapter name ends in dots */
+  #quarto-header .quarto-page-breadcrumbs { min-width: 0; }
+  #quarto-header .breadcrumb { flex-wrap: nowrap; min-width: 0; margin: 0; }
+  #quarto-header .breadcrumb-item { flex: none; font-size: .9375rem; line-height: 2.75rem; white-space: nowrap; }
+  #quarto-header .breadcrumb-item a { display: inline-block; min-height: 2.75rem; }
+  #quarto-header .breadcrumb-item:last-child { display: flex; flex: 0 1 auto; min-width: 0; overflow: hidden; }
+  #quarto-header .breadcrumb-item:last-child a { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+
+  /* The list of chapters */
+  #quarto-sidebar :is(a, span, li, .menu-text, .sidebar-item-text, .sidebar-item-container, .chapter-number, .chapter-title) { font-size: 1rem !important; line-height: 1.4 !important; }
+  #quarto-sidebar .sidebar-item-container { display: flex; align-items: center; }
+  #quarto-sidebar .sidebar-item-container > a.sidebar-item-text { display: flex; flex: 1; align-items: center; min-height: 2.75rem; }
+  #quarto-sidebar .sidebar-item-toggle { display: inline-flex; align-items: center; justify-content: center; min-width: 2.75rem; min-height: 2.75rem; }
+}
+
+@media (max-width: 767px) {
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; scroll-padding-top: 7rem; }
+  main.content, #quarto-document-content { padding: .75rem .5rem 2rem !important; }
+  main.content :is(p, li, dd, dt, .callout p, .callout li, .callout-body, .callout-title, .abstract p) { font-size: 1rem; line-height: 1.6; }
+  #quarto-content main.content p, #quarto-content #title-block-header .abstract p { font-size: 1rem; line-height: 1.65; }
+  main.content .subtitle { font-size: 1.0625rem; }
+  main.content h1.title, main.content .title { font-size: 1.75rem; }
+  main.content h2 { margin-top: 1.75rem; font-size: 1.375rem; }
+  main.content h3 { font-size: 1.1875rem; }
+  main.content :is(th, td, figcaption, .quarto-title-meta-heading, .quarto-title-meta-contents p) { font-size: .9375rem; }
+  main.content table { display: block; overflow-x: auto; }
+  main.content dl dt { margin-top: 1rem; }
+  main.content dl dd { margin: .15rem 0 0; }
+  main.content .callout { padding: 1rem 1.1rem; }
+  main.content :is(li, .callout p) > a:only-child, main.content li > a:first-child, main.content li > strong:first-child > a { display: inline-block; padding-block: .6rem; }
+  .page-navigation { gap: .5rem; padding: .5rem 0; }
+  .page-navigation a { display: flex; align-items: center; min-height: 2.75rem; font-size: 1rem; }
+}

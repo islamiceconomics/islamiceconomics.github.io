@@ -9,7 +9,7 @@ const ECON_DATA = {
       "currency": "SAR",
       "dsge": {
         "status": "available",
-        "modelType": "Open-economy NK with oil sector",
+        "modelType": "A model with oil income, foreign workers and zakat",
         "linkPath": "theory/dsge_saudi_arabia.html",
         "calibrationDate": "2025-Q3"
       }
@@ -22,7 +22,7 @@ const ECON_DATA = {
       "currency": "TRY",
       "dsge": {
         "status": "available",
-        "modelType": "Open-economy NK with currency regime change",
+        "modelType": "A model with the exchange rate, inflation and debt in dollars",
         "linkPath": "theory/dsge_turkey.html",
         "calibrationDate": "2025-Q4"
       }
@@ -35,7 +35,7 @@ const ECON_DATA = {
       "currency": "IDR",
       "dsge": {
         "status": "available",
-        "modelType": "Open-economy NK with commodity sector",
+        "modelType": "A model with exports of raw materials, currency reserves and public building works",
         "linkPath": "theory/dsge_indonesia.html",
         "calibrationDate": "2025-Q4"
       }
@@ -48,7 +48,7 @@ const ECON_DATA = {
       "currency": "MYR",
       "dsge": {
         "status": "available",
-        "modelType": "Open-economy NK with financial sector",
+        "modelType": "A model with Islamic and conventional banks, and exports of electronics",
         "linkPath": "theory/dsge_malaysia.html",
         "calibrationDate": "2025-Q4"
       }
@@ -67,12 +67,12 @@ const ECON_DATA = {
       ],
       "dsge": {
         "status": "available",
-        "modelType": "Open-economy NK with development constraints",
+        "modelType": "A model with IMF programmes, public debt, foreign loans and farming",
         "linkPath": "theory/dsge_pakistan.html",
         "calibrationDate": "2025-Q4",
         "transitionAnalysis": {
           "status": "available",
-          "title": "Pakistan's Islamic Economic Transition: An Empirical and Analytical Framework",
+          "title": "Pakistan's Islamic Economic Transition: what an economy without interest would require",
           "scenarios": [
             "Gradual (15-year)",
             "Accelerated (7-year)",
@@ -90,7 +90,7 @@ const ECON_DATA = {
       "currency": "NGN",
       "dsge": {
         "status": "available",
-        "modelType": "Open-economy NK with oil and commodity dependence",
+        "modelType": "A model with oil income, the exchange rate and food prices",
         "linkPath": "theory/dsge_nigeria.html",
         "calibrationDate": "2025-Q4"
       }
@@ -103,7 +103,7 @@ const ECON_DATA = {
       "currency": "AED",
       "dsge": {
         "status": "available",
-        "modelType": "Open-economy NK with diversified economy",
+        "modelType": "A model with trade through its ports, a currency tied to the dollar, and Islamic banks",
         "linkPath": "theory/dsge_uae.html",
         "calibrationDate": "2025-Q4"
       }
@@ -116,7 +116,7 @@ const ECON_DATA = {
       "currency": "EGP",
       "dsge": {
         "status": "available",
-        "modelType": "Open-economy NK with development and exchange rate dynamics",
+        "modelType": "A model with the exchange rate, public debt and income from the Suez Canal",
         "linkPath": "theory/dsge_egypt.html",
         "calibrationDate": "2025-Q4"
       }

@@ -9,7 +9,7 @@ const ECON_DATA = {
       "currency": "SAR",
       "dsge": {
         "status": "available",
-        "modelType": "تیل کے شعبے کے ساتھ کھلی معیشت NK",
+        "modelType": "ایسا ماڈل جس میں تیل کی آمدنی، غیر ملکی کارکن اور زکوٰۃ شامل ہیں",
         "linkPath": "theory/dsge_saudi_arabia.html",
         "calibrationDate": "2025-Q3"
       }
@@ -22,7 +22,7 @@ const ECON_DATA = {
       "currency": "TRY",
       "dsge": {
         "status": "available",
-        "modelType": "کرنسی کے نظام میں تبدیلی کے ساتھ اوپن اکانومی NK",
+        "modelType": "ایسا ماڈل جس میں شرحِ مبادلہ، مہنگائی اور ڈالر کا قرض شامل ہیں",
         "linkPath": "theory/dsge_turkey.html",
         "calibrationDate": "2025-Q4"
       }
@@ -35,7 +35,7 @@ const ECON_DATA = {
       "currency": "IDR",
       "dsge": {
         "status": "available",
-        "modelType": "کموڈٹی سیکٹر کے ساتھ اوپن اکانومی NK",
+        "modelType": "ایسا ماڈل جس میں خام مال کی برآمدات، زرِ مبادلہ کے ذخائر اور سرکاری تعمیرات شامل ہیں",
         "linkPath": "theory/dsge_indonesia.html",
         "calibrationDate": "2025-Q4"
       }
@@ -48,7 +48,7 @@ const ECON_DATA = {
       "currency": "MYR",
       "dsge": {
         "status": "available",
-        "modelType": "مالیاتی شعبے کے ساتھ کھلی معیشت NK",
+        "modelType": "ایسا ماڈل جس میں اسلامی اور عام بینک اور الیکٹرانکس کی برآمدات شامل ہیں",
         "linkPath": "theory/dsge_malaysia.html",
         "calibrationDate": "2025-Q4"
       }
@@ -67,12 +67,12 @@ const ECON_DATA = {
       ],
       "dsge": {
         "status": "available",
-        "modelType": "ترقی کی رکاوٹوں کے ساتھ کھلی معیشت NK",
+        "modelType": "ایسا ماڈل جس میں آئی ایم ایف کے پروگرام، سرکاری قرض، غیر ملکی قرضے اور زراعت شامل ہیں",
         "linkPath": "theory/dsge_pakistan.html",
         "calibrationDate": "2025-Q4",
         "transitionAnalysis": {
           "status": "available",
-          "title": "پاکستان کی اسلامی اقتصادی تبدیلی: ایک تجرباتی اور تجزیاتی فریم ورک",
+          "title": "پاکستان میں سود کے بغیر معیشت کے لیے کیا کچھ درکار ہو گا: ایک مسودہ",
           "scenarios": [
             "بتدریج (15 سال)",
             "تیز رفتار (7 سال)",
@@ -90,7 +90,7 @@ const ECON_DATA = {
       "currency": "NGN",
       "dsge": {
         "status": "available",
-        "modelType": "تیل اور اجناس پر انحصار کے ساتھ کھلی معیشت NK",
+        "modelType": "ایسا ماڈل جس میں تیل کی آمدنی، شرحِ مبادلہ اور خوراک کی قیمتیں شامل ہیں",
         "linkPath": "theory/dsge_nigeria.html",
         "calibrationDate": "2025-Q4"
       }
@@ -103,7 +103,7 @@ const ECON_DATA = {
       "currency": "AED",
       "dsge": {
         "status": "available",
-        "modelType": "متنوع معیشت کے ساتھ کھلی معیشت NK",
+        "modelType": "ایسا ماڈل جس میں بندرگاہوں کی تجارت، ڈالر سے بندھی کرنسی اور اسلامی بینک شامل ہیں",
         "linkPath": "theory/dsge_uae.html",
         "calibrationDate": "2025-Q4"
       }
@@ -116,7 +116,7 @@ const ECON_DATA = {
       "currency": "EGP",
       "dsge": {
         "status": "available",
-        "modelType": "ترقی اور شرح مبادلہ کی حرکیات کے ساتھ کھلی معیشت NK",
+        "modelType": "ایسا ماڈل جس میں شرحِ مبادلہ، سرکاری قرض اور نہرِ سویز کی آمدنی شامل ہیں",
         "linkPath": "theory/dsge_egypt.html",
         "calibrationDate": "2025-Q4"
       }

@@ -12,6 +12,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Chapter 5: The Prohibition of Interest - Comparative Religious Economics</title>
+<!-- sharing:start -->
+<meta content="article" property="og:type"/>
+<meta content="Islamic Economics" property="og:site_name"/>
+<meta content="en_GB" property="og:locale"/>
+<meta content="Chapter 5: The Prohibition of Interest - Comparative Religious Economics" property="og:title"/>
+<meta content="A comparative analysis of how Islam, Christianity, and Judaism have addressed the prohibition of lending at interest: from shared origins through divergent paths to modern convergence." property="og:description"/>
+<meta content="https://islamiceconomics.github.io/comparative/ch5-prohibition-of-interest.html" property="og:url"/>
+<meta content="https://islamiceconomics.github.io/images/share/site.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Islamic Economics: films, lectures, a podcast and a weekly newspaper" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<!-- sharing:end -->
   <meta name="description" content="A comparative analysis of how Islam, Christianity, and Judaism have addressed the prohibition of lending at interest: from shared origins through divergent paths to modern convergence.">
 
   <link rel="canonical" href="https://islamiceconomics.github.io/comparative/ch5-prohibition-of-interest.html">
@@ -1028,7 +1041,7 @@
       <div class="footer-top">
         <div class="footer-brand">
           <a href="../index.html" class="footer-logo">Islamic Economics</a>
-          <p class="footer-brand-desc">Exploring the theological foundations, formal theory, historical evolution, and modern practice of Islamic economic thought, from the earliest markets of Medina to today's global Islamic finance industry.</p>
+          <p class="footer-brand-desc">The ideas, history and everyday practice of Islamic economics, from the markets of early Medina to today's world economy.</p>
           <blockquote class="footer-ayah">
             <p>"And do not consume one another's wealth unjustly, nor use it to bribe those in authority, so that you may knowingly consume a portion of others' wealth sinfully."</p>
             <cite>-- Al-Baqarah 2:188</cite>
@@ -1065,7 +1078,8 @@
         </nav>
       </div>
       <div class="footer-bottom">
-        <span>&copy; 2025 Islamic Economics. All rights reserved.</span>
+        <span>&copy; 2026 Islamic Economics. All rights reserved.</span>
+<a class="footer-bottom-link" href="../privacy.html">Privacy</a>
       </div>
     </div>
   </footer>
@@ -1275,6 +1289,7 @@
         dot.className = 'tl-event ' + ev.tradition;
         dot.style.left = ev.x + 'px';
         dot.style.top = ev.yOffset + 'px';
+        dot.style.order = ev.x;
         dot.setAttribute('aria-label', ev.label + ' (' + ev.year + ')');
         dot.setAttribute('data-id', ev.id);
 
@@ -1289,6 +1304,13 @@
         dot.appendChild(yr);
 
         dot.addEventListener('click', function() {
+          var detail = document.getElementById('tlDetail');
+          if (window.matchMedia('(max-width: 767px)').matches) {
+            detail.style.order = ev.x;
+            dot.after(detail);
+          } else if (track.contains(detail)) {
+            track.parentNode.parentNode.append(detail);
+          }
           showTlDetail(ev);
           document.querySelectorAll('.tl-event').forEach(function(d) { d.classList.remove('active'); });
           dot.classList.add('active');

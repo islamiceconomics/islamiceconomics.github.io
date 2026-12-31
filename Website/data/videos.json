@@ -1,0 +1,517 @@
+{
+  "home": [
+    "_gtyJ1rKDJs",
+    "VapKudAjKo8",
+    "BG3D8HVHfho"
+  ],
+  "groups": [
+    {
+      "id": "prices",
+      "title": "Prices, pay and the rupee",
+      "title_ur": "قیمتیں، تنخواہ اور روپیہ"
+    },
+    {
+      "id": "energy",
+      "title": "Energy and minerals",
+      "title_ur": "توانائی اور معدنیات"
+    },
+    {
+      "id": "debt",
+      "title": "Debt and the IMF",
+      "title_ur": "قرض اور آئی ایم ایف"
+    },
+    {
+      "id": "islamic",
+      "title": "Islamic economics",
+      "title_ur": "اسلامی معاشیات"
+    },
+    {
+      "id": "history",
+      "title": "History and trade",
+      "title_ur": "تاریخ اور تجارت"
+    }
+  ],
+  "videos": [
+    {
+      "id": "NcrIFn_TTqI",
+      "kind": "film",
+      "group": "long",
+      "title": "What Did Pakistan Gain from CPEC?",
+      "title_ur": "سی پیک سے پاکستان کو کیا ملا؟",
+      "length": "32:23",
+      "page": null,
+      "public_from": "2026-12-26T21:00:00-05:00"
+    },
+    {
+      "id": "VapKudAjKo8",
+      "kind": "film",
+      "group": "long",
+      "title": "How Does the Stock Market Affect Ordinary Jobs?",
+      "title_ur": "اسٹاک مارکیٹ کا عام آدمی کی نوکری سے کیا تعلق ہے؟",
+      "length": "10:55",
+      "page": null,
+      "public_from": "2026-12-24"
+    },
+    {
+      "id": "1Fr3S0bP7dY",
+      "kind": "film",
+      "group": "long",
+      "title": "Why Is Food So Expensive in Pakistan?",
+      "title_ur": "پاکستان میں کھانا اتنا مہنگا کیوں ہے؟",
+      "length": "22:12",
+      "page": null,
+      "public_from": "2026-12-21"
+    },
+    {
+      "id": "_ExYauMr2fc",
+      "kind": "film",
+      "group": "long",
+      "title": "Why Does Pakistan Pay for Saudi Oil in Dollars?",
+      "title_ur": "پاکستان سعودی تیل کی قیمت ڈالر میں کیوں دیتا ہے؟",
+      "length": "34:35",
+      "page": "ur/films/dollar.html",
+      "public_from": "2026-12-19"
+    },
+    {
+      "id": "_gtyJ1rKDJs",
+      "kind": "film",
+      "group": "long",
+      "title": "The Ottoman Debt",
+      "title_ur": "قرض حکمرانوں نے کھایا، ہم کیوں بھریں؟",
+      "length": "18:42",
+      "page": "ur/films/ottoman-debt.html",
+      "public_from": "2026-12-16",
+      "home_title": "The Ottoman Debt, and Pakistan"
+    },
+    {
+      "id": "BG3D8HVHfho",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 0: Course Outline",
+      "title_ur": "لیکچر 0: اسلامی معاشیات: کورس کا نقشہ",
+      "length": "7:44",
+      "page": null,
+      "public_from": "2026-12-28T19:00:00-05:00",
+      "lecture": 0,
+      "chapter": null,
+      "text": "The map of the whole course, drawn around a farmer who needs money four months before his harvest.",
+      "text_ur": "پورے کورس کا نقشہ، ایک کسان کی مثال سے جسے کٹائی سے چار مہینے پہلے پیسے چاہییں۔",
+      "home_title": "Lecture 0: An Outline of the Course",
+      "home_title_ur": "اسلامی معاشیات: کورس کا نقشہ"
+    },
+    {
+      "id": "yI8x57Gwoig",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 1: What Is Islamic Economics?",
+      "title_ur": "لیکچر 1: اسلامی معاشیات کیا ہے؟",
+      "length": "14:20",
+      "page": null,
+      "public_from": "2026-12-14",
+      "lecture": 1,
+      "chapter": 1,
+      "text": "Why we have to choose, what a choice costs, and a first simple model of choice with biryani and tea.",
+      "text_ur": "چیزیں محدود ہوں تو چُننا کیوں پڑتا ہے، ہر چُناؤ میں کیا چھوڑنا پڑتا ہے، اور بریانی اور چائے سے چُننے کا ایک سادہ ماڈل۔"
+    },
+    {
+      "id": "SoXSsIFKoeM",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 2: Is More Always Better?",
+      "title_ur": "لیکچر 2: کیا زیادہ ہمیشہ بہتر ہے؟",
+      "length": "15:18",
+      "page": null,
+      "public_from": "2026-12-17",
+      "lecture": 2,
+      "chapter": 1,
+      "text": "The guidance of the Quran and the Sunnah changes the model from Lecture 1 in three places. The lecture ends with a definition of Islamic economics.",
+      "text_ur": "قرآن و سنت کی رہنمائی پہلے لیکچر کے ماڈل کو تین جگہوں پر بدلتی ہے۔ آخر میں اسلامی معاشیات کی ایک تعریف۔"
+    },
+    {
+      "id": "DaVyJf-goJI",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 3: Owner or Trustee?",
+      "title_ur": "لیکچر 3: آم کا درخت کون لگائے گا؟",
+      "length": "14:56",
+      "page": null,
+      "public_from": "2026-12-18T09:00:00-05:00",
+      "lecture": 3,
+      "chapter": 1,
+      "text": "One farmer owns his field, the other has it on a one-year lease. Which of them will plant a mango tree? On property rights, incentives and trusteeship.",
+      "text_ur": "ایک کسان کھیت کا مالک ہے، دوسرے کے پاس کھیت ایک سال کے ٹھیکے پر ہے۔ ملکیت کے حقوق، مشترکہ چیزیں، اور یہ سوال کہ انسان اپنے مال کا مالک ہے یا امین۔"
+    },
+    {
+      "id": "EuTwcA4wmU8",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 4: Where Do the Rules Come From?",
+      "title_ur": "لیکچر 4: کاغذ کے نوٹ پر سونے کا حکم کیوں؟",
+      "length": "17:53",
+      "page": null,
+      "public_from": "2026-12-19T09:00:00-05:00",
+      "lecture": 4,
+      "chapter": 1,
+      "text": "The hadith names gold and silver. How did their rules come to apply to paper money? On the four sources, and on the difference between a ruling and economic analysis.",
+      "text_ur": "حدیث میں سونے چاندی کا ذکر ہے، پھر کاغذ کے نوٹ پر اُن کے احکام کیسے لگے؟ قرآن، سنت، اجماع اور قیاس، اور حکم اور معاشی تجزیے کا فرق۔"
+    },
+    {
+      "id": "I-hNzbku2IA",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 5: The Production Frontier",
+      "title_ur": "لیکچر 5: دو فصلوں سے پوری معیشت کیسے سمجھیں؟",
+      "length": "15:22",
+      "page": null,
+      "public_from": "2026-12-21T09:00:00-05:00",
+      "lecture": 5,
+      "chapter": 2,
+      "text": "What a model is, and what a drawing with rice and cotton shows about scarcity, efficiency and growth.",
+      "text_ur": "ماڈل کیا ہوتا ہے، اور چاول اور کپاس کی ایک ڈرائنگ سے معیشت کے بارے میں کیا پتا چلتا ہے۔"
+    },
+    {
+      "id": "iyVJw0CVUDY",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 6: Circular Flow, Zakat and Waqf",
+      "title_ur": "لیکچر 6: چائے کے سو روپے کہاں جاتے ہیں؟",
+      "length": "15:44",
+      "page": null,
+      "public_from": "2026-12-21T09:30:00-05:00",
+      "lecture": 6,
+      "chapter": 2,
+      "text": "We follow a hundred rupees through households, firms, the state, banks and the world, and then through zakat, sadaqah and waqf.",
+      "text_ur": "سو روپے کا ایک نوٹ کہاں کہاں جاتا ہے: گھرانے، کاروبار، حکومت، بینک اور باقی دنیا، پھر زکوٰۃ، صدقہ اور وقف۔"
+    },
+    {
+      "id": "QpsyaQvmnnQ",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 7: What Causes What?",
+      "title_ur": "لیکچر 7: برانچیں زیادہ، آمدنی زیادہ: کیا وجہ یہی ہے؟",
+      "length": "15:19",
+      "page": null,
+      "public_from": "2026-12-22T09:00:00-05:00",
+      "lecture": 7,
+      "chapter": 2,
+      "text": "How to read economic data, and three traps when two things rise together.",
+      "text_ur": "معاشی ڈیٹا کیسے پڑھتے ہیں، اور دو چیزیں ساتھ ساتھ بڑھیں تو وجہ سمجھنے میں کون سی تین غلطیاں ہوتی ہیں۔"
+    },
+    {
+      "id": "DLwCELWgxUE",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 8: The Division of Labour",
+      "title_ur": "لیکچر 8: ایک روٹی کے پیچھے کتنے لوگ ہیں؟",
+      "length": "15:41",
+      "page": null,
+      "public_from": "2026-12-29T21:00:00-05:00",
+      "lecture": 8,
+      "chapter": 3,
+      "text": "Everyone who works for one roti, and why dividing the work raises output. With Adam Smith’s pin workshop, al-Ghazali and Ibn Khaldun.",
+      "text_ur": "ایک روٹی آپ تک کتنے لوگوں کی محنت سے پہنچتی ہے، اور کام بانٹنے سے پیداوار کیوں بڑھتی ہے۔ ایڈم اسمتھ، امام غزالی اور ابنِ خلدون نے اِس پر کیا لکھا۔"
+    },
+    {
+      "id": "Py67i9h--P0",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 9: Comparative Advantage",
+      "title_ur": "لیکچر 9: جو شہر ہر چیز میں پیچھے ہے، وہ کیا بیچے؟",
+      "length": "15:01",
+      "page": null,
+      "public_from": "2026-12-31T21:00:00-05:00",
+      "lecture": 9,
+      "chapter": 3,
+      "text": "Two cities, footballs and cloth: why trade can help both of them even if one is better at everything, and what the limits of this result are.",
+      "text_ur": "سیالکوٹ اور فیصل آباد، فٹبال اور کپڑا: ایک شہر ہر چیز بنانے میں بہتر ہو، تب بھی تجارت سے دونوں کا فائدہ کیسے ہوتا ہے، اور اِس کی حدیں کیا ہیں۔"
+    },
+    {
+      "id": "7lNTg5y8Dfk",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 10: A Valid Exchange",
+      "title_ur": "لیکچر 10: خراب بیٹری والا فون: سودے میں کیا کمی تھی؟",
+      "length": "15:02",
+      "page": null,
+      "public_from": "2027-01-03T09:00:00-05:00",
+      "lecture": 10,
+      "chapter": 3,
+      "text": "A used phone with a hidden fault: what a deal needs so that both sides gain, and an outline of the conditions of sale in fiqh, with references.",
+      "text_ur": "پرانا فون اور چھپی ہوئی خرابی: ایک سودے میں دونوں کا فائدہ کن باتوں سے ہوتا ہے، اور فقہ میں بیع کی شرطوں کا خاکہ، حوالوں کے ساتھ۔"
+    },
+    {
+      "id": "zJGTLYW7YX4",
+      "kind": "lecture",
+      "group": "lectures",
+      "title": "Lecture 11: Part I in One Story",
+      "title_ur": "لیکچر 11: دس لیکچرز ایک کہانی میں کیسے جُڑتے ہیں؟",
+      "length": "10:05",
+      "page": null,
+      "public_from": "2027-01-05T09:00:00-05:00",
+      "lecture": 11,
+      "chapter": 3,
+      "text": "The first ten lectures as one story, with a short test of five questions and the answers.",
+      "text_ur": "پہلے دس لیکچرز ایک کہانی میں، اور آخر میں پانچ سوالوں کا چھوٹا سا ٹیسٹ، جوابوں کے ساتھ۔"
+    },
+    {
+      "id": "LjIB8VunR_0",
+      "kind": "short",
+      "group": "prices",
+      "title": "Why Prices Didn't Fall",
+      "title_ur": "مہنگائی کم، چیزیں سستی کیوں نہیں؟",
+      "length": "2:57",
+      "page": "ur/blog/cycle-structure-explainer.html",
+      "public_from": "2026-12-06T02:29:00-05:00"
+    },
+    {
+      "id": "v8E6MKmsFg0",
+      "kind": "short",
+      "group": "prices",
+      "title": "When Will Petrol Get Cheaper?",
+      "title_ur": "پٹرول کب سستا ہو گا؟",
+      "length": "3:00",
+      "page": null,
+      "public_from": "2026-12-09T21:05:00-05:00"
+    },
+    {
+      "id": "SpMb5jkkoCA",
+      "kind": "short",
+      "group": "prices",
+      "title": "How Inflation Raised Income Tax on Salaries in Pakistan",
+      "title_ur": "مہنگائی نے انکم ٹیکس کیسے بڑھا دیا؟",
+      "length": "2:47",
+      "page": null,
+      "public_from": "2026-12-23T01:55:00-05:00"
+    },
+    {
+      "id": "DvyIpEUYYVU",
+      "kind": "short",
+      "group": "prices",
+      "title": "Is a Strong Rupee Good?",
+      "title_ur": "روپیہ مضبوط تو معیشت مضبوط؟",
+      "length": "2:55",
+      "page": "ur/blog/rupee-explainer.html",
+      "public_from": "2026-12-07T23:39:00-05:00"
+    },
+    {
+      "id": "ACqUvENUscw",
+      "kind": "short",
+      "group": "prices",
+      "title": "Why Is the Afghani Stronger Than the Rupee?",
+      "title_ur": "افغانی روپے سے مضبوط کیوں ہے؟",
+      "length": "3:00",
+      "page": "ur/films/afghani.html",
+      "public_from": "2026-12-17T03:00:00-05:00"
+    },
+    {
+      "id": "TUc7Ik1uhhs",
+      "kind": "short",
+      "group": "prices",
+      "title": "What Is Productivity?",
+      "title_ur": "زیادہ گھنٹے، کم پیداوار؟",
+      "length": "2:59",
+      "page": "ur/blog/productivity-explainer.html",
+      "public_from": "2026-12-08T18:30:00-05:00"
+    },
+    {
+      "id": "_U8zs1AN2K0",
+      "kind": "short",
+      "group": "prices",
+      "title": "Butterfly Effect in Pakistan's Economy",
+      "title_ur": "گارڈ کی کم تنخواہ اور ہماری بچت: کیا تعلق ہے؟",
+      "length": "2:45",
+      "page": null,
+      "public_from": "2026-12-19"
+    },
+    {
+      "id": "oBNSsJNQgO8",
+      "kind": "short",
+      "group": "prices",
+      "title": "How Roads Raise a City's Income",
+      "title_ur": "سڑک سے شہر کی کمائی کیسے بڑھتی ہے؟",
+      "length": "3:00",
+      "page": "ur/films/roads.html",
+      "public_from": "2026-12-20"
+    },
+    {
+      "id": "Jk2FRknkgVc",
+      "kind": "short",
+      "group": "energy",
+      "title": "Why a Locked House Still Gets an Electricity Bill",
+      "title_ur": "گھر بند تھا، بجلی کا بل پھر بھی آیا",
+      "length": "3:00",
+      "page": "ur/films/electricity-bill.html",
+      "public_from": "2026-12-13T00:30:00-05:00"
+    },
+    {
+      "id": "axfnCQsyJ_E",
+      "kind": "short",
+      "group": "energy",
+      "title": "Pakistan's Solar Revolution",
+      "title_ur": "پاکستان کا سولر انقلاب: فائدہ کس کا، خطرہ کس کا؟",
+      "length": "2:57",
+      "page": "ur/blog/solar-explainer.html",
+      "public_from": "2026-12-05T17:22:00-05:00"
+    },
+    {
+      "id": "BuZZzlrlP68",
+      "kind": "short",
+      "group": "energy",
+      "title": "Sui Gas Explained",
+      "title_ur": "سوئی گیس سے پاکستان کو کیا ملا؟ اور ڈیرہ بگٹی کو؟",
+      "length": "2:47",
+      "page": "ur/blog/sui-gas-explainer.html",
+      "public_from": "2026-12-04T16:22:00-05:00"
+    },
+    {
+      "id": "kSu8n86uM5k",
+      "kind": "short",
+      "group": "energy",
+      "title": "Reko Diq Explained",
+      "title_ur": "ریکوڈک: پوری قوم کی امانت، اور اسے کیا خطرہ ہے؟",
+      "length": "2:56",
+      "page": "ur/blog/reko-diq-explainer.html",
+      "public_from": "2026-12-05T00:43:00-05:00"
+    },
+    {
+      "id": "2J__7S5t8dQ",
+      "kind": "short",
+      "group": "debt",
+      "title": "Why Does Pakistan Keep Going Back to the IMF?",
+      "title_ur": "پاکستان بار بار آئی ایم ایف کے پاس کیوں جاتا ہے؟",
+      "length": "3:00",
+      "page": "ur/films/imf.html",
+      "public_from": "2026-12-11T20:49:00-05:00"
+    },
+    {
+      "id": "L5MqZ5-yuNs",
+      "kind": "short",
+      "group": "debt",
+      "title": "Does the IMF Force Loans on Pakistan?",
+      "title_ur": "کیا آئی ایم ایف ہمیں زبردستی قرض دیتا ہے؟",
+      "length": "2:55",
+      "page": null,
+      "public_from": "2026-12-22T03:00:00-05:00"
+    },
+    {
+      "id": "euxvyya0By0",
+      "kind": "short",
+      "group": "debt",
+      "title": "Compound Interest",
+      "title_ur": "ایک لاکھ کا اُدھار تیس لاکھ کیسے بن گیا؟",
+      "length": "2:59",
+      "page": null,
+      "public_from": "2026-12-16T03:00:00-05:00"
+    },
+    {
+      "id": "0matGq7wshc",
+      "kind": "short",
+      "group": "islamic",
+      "title": "What Is Islamic Economics?",
+      "title_ur": "اسلامی معاشیات کیا ہے؟",
+      "length": "2:59",
+      "page": null,
+      "public_from": "2026-12-10"
+    },
+    {
+      "id": "Ip1Oyo9s_b0",
+      "kind": "short",
+      "group": "islamic",
+      "title": "If Provision Is Written, Why Work?",
+      "title_ur": "رزق لکھا ہوا ہے، تو محنت کیوں کریں؟",
+      "length": "3:00",
+      "page": null,
+      "public_from": "2026-12-31T01:05:00-05:00"
+    },
+    {
+      "id": "R5cu2JkCjYQ",
+      "kind": "short",
+      "group": "islamic",
+      "title": "Why Islam Forbids Interest and Speculation",
+      "title_ur": "سود حرام کیوں ہے؟ اور سٹہ کیوں؟",
+      "length": "2:52",
+      "page": "ur/films/risk-sharing.html",
+      "public_from": "2026-12-14T03:00:00-05:00"
+    },
+    {
+      "id": "VVAqHjpb_R0",
+      "kind": "short",
+      "group": "islamic",
+      "title": "How the Dust of Riba Reaches Every Home",
+      "title_ur": "سود کا غبار ہر گھر تک کیسے پہنچتا ہے؟",
+      "length": "3:00",
+      "page": "ur/films/riba-dust.html",
+      "public_from": "2026-12-20"
+    },
+    {
+      "id": "7QVOVCmClFs",
+      "kind": "short",
+      "group": "islamic",
+      "title": "What Is Speculation, and Who Pays for It?",
+      "title_ur": "سپیکولیشن کیا ہے، اور اِس کا نقصان کس کو ہوتا ہے؟",
+      "length": "2:59",
+      "page": "ur/films/speculation.html",
+      "public_from": "2026-12-24"
+    },
+    {
+      "id": "yS5j20hJ5jQ",
+      "kind": "short",
+      "group": "islamic",
+      "title": "Why Doesn't Charity Reduce Wealth?",
+      "title_ur": "صدقے سے مال کم کیوں نہیں ہوتا؟",
+      "length": "2:50",
+      "page": null,
+      "public_from": "2026-12-10"
+    },
+    {
+      "id": "Wm-vGnzGLvg",
+      "kind": "short",
+      "group": "islamic",
+      "title": "Makers and Takers",
+      "title_ur": "پلاٹ یا محنت: دولت کون بناتا ہے؟",
+      "length": "2:59",
+      "page": "ur/blog/rent-seeking-explainer.html",
+      "public_from": "2026-12-06T23:56:00-05:00"
+    },
+    {
+      "id": "P9RwyQvEvCo",
+      "kind": "short",
+      "group": "history",
+      "title": "When Rulers Go into Business",
+      "title_ur": "حکمران کاروبار کرے تو نقصان کس کا؟",
+      "length": "2:57",
+      "page": "ur/films/ibn-khaldun.html",
+      "public_from": "2026-12-18T05:00:00-05:00"
+    },
+    {
+      "id": "_wGhBah_6uA",
+      "kind": "short",
+      "group": "history",
+      "title": "How Many Hands Behind One Loaf? Al-Ghazali and Adam Smith",
+      "title_ur": "ایک روٹی کے پیچھے کتنے ہاتھ؟",
+      "length": "2:52",
+      "page": null,
+      "public_from": "2026-12-13T02:21:00-05:00"
+    },
+    {
+      "id": "Mxe_CzDiBpU",
+      "kind": "short",
+      "group": "history",
+      "title": "Where Does the Word Tariff Come From?",
+      "title_ur": "ٹیرف کا لفظ کہاں سے آیا؟",
+      "length": "2:59",
+      "page": null,
+      "public_from": "2026-12-12"
+    },
+    {
+      "id": "IBgvLaiVHQE",
+      "kind": "short",
+      "group": "history",
+      "title": "175 kg of Gold on One Sheet",
+      "title_ur": "175 کلو سونا، ایک ورق: چیک کی کہانی",
+      "length": "2:54",
+      "page": null,
+      "public_from": "2026-12-15T03:00:00-05:00"
+    }
+  ]
+}

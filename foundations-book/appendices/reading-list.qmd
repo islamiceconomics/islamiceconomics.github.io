@@ -1,5 +1,6 @@
 ---
 title: "Recommended Reading"
+description-meta: "Books and articles on Islamic economics in English, listed by subject."
 subtitle: "Works on Islamic Economics"
 ---
 

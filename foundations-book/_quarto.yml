@@ -6,6 +6,13 @@ book:
   title: "Principles of Islamic Economics"
   author: "Islamic Economics"
   date: last-modified
+  open-graph:
+    description: "A textbook on Islamic economics in preparation. The preface, a glossary and a reading list are online; most chapters are outlines."
+    image: https://islamiceconomics.github.io/images/share/site.jpg
+  twitter-card:
+    card-style: summary_large_image
+    description: "A textbook on Islamic economics in preparation. The preface, a glossary and a reading list are online; most chapters are outlines."
+    image: https://islamiceconomics.github.io/images/share/site.jpg
   search: true
   reader-mode: false
 
@@ -80,6 +87,7 @@ book:
 
 format:
   html:
+    description-meta: "A textbook on Islamic economics in preparation. The preface, a glossary and a reading list are online; most chapters are outlines."
     theme:
       - cosmo
       - custom-theme.scss

@@ -17,7 +17,7 @@ This book presents Islamic economics as a **coherent alternative framework** for
 
 ## What Is Online
 
-Chapters 1 and 2 and the appendix of Quranic and hadith references are being revised. Chapters 3 to 20 are outlines for now; their full text is still to come. A glossary and a reading list belong to the book. A [course of lectures in Urdu](../videos.html#lectures) already covers the subject step by step.
+Chapters 1 and 2 and the appendix of Quranic and hadith references are being revised. Chapters 3 to 20 are outlines for now; their full text is still to come. A glossary and a reading list belong to the book. A [course of lectures in Urdu](../course.html) already covers the subject step by step.
 
 ::: {.callout-tip title="Key Concept"}
 You don't need any prior background in Islamic studies *or* economics to follow this book. Each concept is built from first principles.

@@ -1,0 +1,174 @@
+{
+  "areas": [
+    {
+      "title": "The basics",
+      "title_ur": "بنیادی باتیں",
+      "parts": [
+        {
+          "number": 1,
+          "title": "Economics and Islamic economics: the starting points",
+          "title_ur": "معاشیات اور اسلامی معاشیات: شروع کی باتیں",
+          "chapters": [
+            {"number": 1, "title": "What is Islamic economics?", "title_ur": "اسلامی معاشیات کیا ہے؟"},
+            {"number": 2, "title": "Thinking like an Islamic economist", "title_ur": "ایک اسلامی ماہرِ معاشیات کیسے سوچتا ہے؟"},
+            {"number": 3, "title": "Exchange and the gains from trade", "title_ur": "لین دین اور تجارت کے فائدے"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Markets",
+      "title_ur": "مارکیٹ",
+      "parts": [
+        {
+          "number": 2,
+          "title": "How markets work",
+          "title_ur": "مارکیٹ کیسے چلتی ہے",
+          "chapters": [
+            {"number": 4, "title": "Demand and supply", "title_ur": "ڈیمانڈ اور سپلائی"},
+            {"number": 5, "title": "Elasticity", "title_ur": "لچک: قیمت بدلنے سے خرید و فروخت کتنی بدلتی ہے"},
+            {"number": 6, "title": "Prices set by authority, and the rules of the market", "title_ur": "سرکاری نرخ، اور مارکیٹ کے قاعدے"}
+          ]
+        },
+        {
+          "number": 3,
+          "title": "Markets, welfare and trade",
+          "title_ur": "مارکیٹ کا فائدہ اور بین الاقوامی تجارت",
+          "chapters": [
+            {"number": 7, "title": "Efficiency and equity", "title_ur": "مارکیٹ کی کارکردگی اور انصاف"},
+            {"number": 8, "title": "International trade", "title_ur": "بین الاقوامی تجارت"}
+          ]
+        },
+        {
+          "number": 4,
+          "title": "Households",
+          "title_ur": "گھرانے",
+          "chapters": [
+            {"number": 9, "title": "Consumer choice", "title_ur": "خریدار کا انتخاب"},
+            {"number": 10, "title": "The consumer in Islamic economics", "title_ur": "اسلامی معاشیات میں خریدار"}
+          ]
+        },
+        {
+          "number": 5,
+          "title": "Firms and market structure",
+          "title_ur": "کاروبار اور مقابلہ",
+          "chapters": [
+            {"number": 11, "title": "The firm and its costs", "title_ur": "کاروبار اور اُس کی لاگت"},
+            {"number": 12, "title": "Competitive markets", "title_ur": "مقابلے والی مارکیٹ"},
+            {"number": 13, "title": "Monopoly and market power", "title_ur": "اجارہ داری"},
+            {"number": 14, "title": "Between monopoly and competition", "title_ur": "اجارہ داری اور مقابلے کے درمیان"}
+          ]
+        },
+        {
+          "number": 6,
+          "title": "Incomes: work, land and capital",
+          "title_ur": "آمدنی: محنت، زمین اور سرمایہ",
+          "chapters": [
+            {"number": 15, "title": "Markets for the factors of production", "title_ur": "محنت، زمین اور سرمائے کی مارکیٹ"},
+            {"number": 16, "title": "Work and wages", "title_ur": "کام اور اُجرت"}
+          ]
+        },
+        {
+          "number": 7,
+          "title": "Market failure, the state and the voluntary sector",
+          "title_ur": "جہاں مارکیٹ اکیلی کافی نہیں: حکومت، زکوٰۃ اور وقف",
+          "chapters": [
+            {"number": 17, "title": "Externalities", "title_ur": "جب ایک کے کام کا اثر دوسروں پر پڑے"},
+            {"number": 18, "title": "Public goods, common resources and waqf", "title_ur": "عوامی سہولتیں، مشترکہ وسائل اور وقف"},
+            {"number": 19, "title": "Information: hidden facts, hidden actions and gharar", "title_ur": "معلومات: چھپی ہوئی باتیں اور غرر"},
+            {"number": 20, "title": "Taxes, zakat and public finance", "title_ur": "ٹیکس، زکوٰۃ اور سرکاری خزانہ"},
+            {"number": 21, "title": "Inequality, poverty and redistribution", "title_ur": "عدم مساوات، غربت اور دولت کی تقسیم"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "The whole economy",
+      "title_ur": "پورے ملک کی معیشت",
+      "parts": [
+        {
+          "number": 8,
+          "title": "Measuring the economy",
+          "title_ur": "معیشت کو ناپنا",
+          "chapters": [
+            {"number": 22, "title": "National income", "title_ur": "ملک کی آمدنی"},
+            {"number": 23, "title": "The cost of living", "title_ur": "مہنگائی کا حساب"},
+            {"number": 24, "title": "Unemployment", "title_ur": "بے روزگاری"},
+            {"number": 25, "title": "Beyond GDP", "title_ur": "جی ڈی پی سے آگے"}
+          ]
+        },
+        {
+          "number": 9,
+          "title": "Long-run growth and development",
+          "title_ur": "لمبے عرصے کی ترقی",
+          "chapters": [
+            {"number": 26, "title": "Economic growth", "title_ur": "گروتھ: ملک وقت کے ساتھ امیر کیسے ہوتے ہیں"},
+            {"number": 27, "title": "Development", "title_ur": "ترقی: تعلیم، صحت اور سرمایہ"}
+          ]
+        },
+        {
+          "number": 10,
+          "title": "Money and prices",
+          "title_ur": "پیسہ اور مہنگائی",
+          "chapters": [
+            {"number": 28, "title": "Money", "title_ur": "پیسہ"},
+            {"number": 29, "title": "Banks and the money supply", "title_ur": "بینک، اور پیسہ کیسے بنتا ہے"},
+            {"number": 30, "title": "Inflation", "title_ur": "مہنگائی"}
+          ]
+        },
+        {
+          "number": 11,
+          "title": "Saving, finance and the prohibition of riba",
+          "title_ur": "بچت، فائنانس اور رِبا کی ممانعت",
+          "chapters": [
+            {"number": 31, "title": "Saving, investment and the financial system", "title_ur": "بچت، سرمایہ کاری اور مالی نظام"},
+            {"number": 32, "title": "Time and risk", "title_ur": "وقت اور رسک"},
+            {"number": 33, "title": "Riba", "title_ur": "رِبا"},
+            {"number": 34, "title": "Sharing contracts: mudarabah and musharakah", "title_ur": "شراکت کے معاہدے: مضاربہ اور مشارکہ"},
+            {"number": 35, "title": "Sale- and lease-based contracts", "title_ur": "خرید و فروخت اور کرائے کے معاہدے"},
+            {"number": 36, "title": "Islamic banks and capital markets", "title_ur": "اسلامی بینک اور سرمائے کی مارکیٹ"},
+            {"number": 37, "title": "Takaful", "title_ur": "تکافل"}
+          ]
+        },
+        {
+          "number": 12,
+          "title": "The open economy",
+          "title_ur": "باہر کی دنیا سے لین دین",
+          "chapters": [
+            {"number": 38, "title": "The balance of payments and the exchange rate", "title_ur": "بیرونی ادائیگیاں اور ڈالر کا ریٹ"},
+            {"number": 39, "title": "External debt, crises and the IMF", "title_ur": "بیرونی قرض، بحران اور آئی ایم ایف"}
+          ]
+        },
+        {
+          "number": 13,
+          "title": "Short-run fluctuations and policy",
+          "title_ur": "اچھے اور بُرے سال، اور حکومت کی پالیسی",
+          "chapters": [
+            {"number": 40, "title": "Business cycles, aggregate demand and aggregate supply", "title_ur": "معیشت کے اُتار چڑھاؤ"},
+            {"number": 41, "title": "Monetary policy", "title_ur": "مانیٹری پالیسی"},
+            {"number": 42, "title": "Fiscal policy and public debt", "title_ur": "حکومت کا بجٹ اور سرکاری قرض"},
+            {"number": 43, "title": "Inflation and unemployment", "title_ur": "مہنگائی اور بے روزگاری"},
+            {"number": 44, "title": "Financial crises and stability", "title_ur": "مالی بحران، اور اُن سے بچاؤ"}
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Looking back",
+      "title_ur": "پیچھے مُڑ کر",
+      "parts": [
+        {
+          "number": 14,
+          "title": "The tradition, the systems and the debates",
+          "title_ur": "مسلمان اہلِ علم کی تحریریں، معاشی نظام اور بحثیں",
+          "chapters": [
+            {"number": 45, "title": "Economic thought in Muslim societies", "title_ur": "مسلم معاشروں میں معاشی فکر"},
+            {"number": 46, "title": "Modern economics and modern Islamic economics", "title_ur": "جدید معاشیات اور جدید اسلامی معاشیات"},
+            {"number": 47, "title": "Economic systems", "title_ur": "معاشی نظام"},
+            {"number": 48, "title": "Critiques, open questions and the road ahead", "title_ur": "اعتراضات، وہ سوال جو ابھی باقی ہیں، اور آگے کا راستہ"}
+          ]
+        }
+      ]
+    }
+  ]
+}

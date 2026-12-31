@@ -63,7 +63,21 @@ em { color: #4a4a5a; }
 
 </style><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>dsge_uae</title>
+<title>United Arab Emirates: A Model of the Economy with Islamic Finance | Islamic Economics</title>
+<!-- sharing:start -->
+<meta content="article" property="og:type"/>
+<meta content="Islamic Economics" property="og:site_name"/>
+<meta content="en_GB" property="og:locale"/>
+<meta content="United Arab Emirates: A Model of the Economy with Islamic Finance" property="og:title"/>
+<meta content="A small teaching model of the economy of the Emirates: the oil price, the fixed exchange rate to the dollar and foreign demand. Working paper with its program code." property="og:description"/>
+<meta content="https://islamiceconomics.github.io/theory/dsge_uae.html" property="og:url"/>
+<meta content="https://islamiceconomics.github.io/images/share/site.jpg" property="og:image"/>
+<meta content="1200" property="og:image:width"/>
+<meta content="630" property="og:image:height"/>
+<meta content="Islamic Economics: films, lectures, a podcast and a weekly newspaper" property="og:image:alt"/>
+<meta content="summary_large_image" name="twitter:card"/>
+<!-- sharing:end -->
+<meta content="A small teaching model of the economy of the Emirates: the oil price, the fixed exchange rate to the dollar and foreign demand. Working paper with its program code." name="description"/>
 
 <link rel="canonical" href="https://islamiceconomics.github.io/theory/dsge_uae.html">
 
@@ -7858,6 +7872,8 @@ a.anchor-link {
 </style>
 <!-- End of mermaid configuration --><script>(function(){var t=localStorage.getItem('ie-theme');if(t)document.documentElement.setAttribute('data-theme',t);})();</script>
 <style>.site-nav { flex-wrap: wrap; gap: 0.4rem 1rem; } .site-nav a { white-space: nowrap; } .chapter-theme-toggle { flex-shrink: 0; } [data-theme="dark"] .jp-RenderedHTMLCommon tbody tr:nth-child(odd) { background: transparent; } @media (max-width: 760px) { .site-nav { flex-wrap: wrap; gap: 0.4rem 1.1rem; padding: 0.6rem 1rem; } main { overflow-x: auto; } }</style>
+<script src="../js/chapter.js"></script>
+<link href="../css/chapter.css" rel="stylesheet"/>
 </head>
 <body class="jp-Notebook" data-jp-theme-light="true" data-jp-theme-name="JupyterLab Light">
 <nav class="site-nav">
@@ -7874,27 +7890,30 @@ a.anchor-link {
 </nav>
 <main>
 <p style="max-width: 60rem; margin: 1rem auto 0; padding: 0.7rem 1rem; border-left: 3px solid #b8962e; background: rgba(184,150,46,0.12); font-size: 0.95rem; line-height: 1.5;"><strong>Working paper, not reviewed yet.</strong> The results on this page should not be cited as findings.</p>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-00">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h1 id="UAE:-Islamic-DSGE-Model-%E2%80%94-Diversified-Economy-with-USD-Peg">UAE: Islamic DSGE Model — Diversified Economy with USD Peg<a class="anchor-link" href="#UAE:-Islamic-DSGE-Model-%E2%80%94-Diversified-Economy-with-USD-Peg">¶</a></h1><h2 id="Model-Features">Model Features<a class="anchor-link" href="#Model-Features">¶</a></h2><p>This notebook implements a DSGE model tailored to the United Arab Emirates economy, capturing four unique macroeconomic dimensions:</p>
-<ol>
-<li><strong>Non-Oil Sector Dominance</strong>: 88% of GDP from non-oil sectors (manufacturing, tourism, finance)</li>
-<li><strong>Re-Export Hub Dynamics</strong>: High elasticity to world demand (η=2.0) with 138% trade openness</li>
-<li><strong>USD Peg Constraint</strong>: Hard peg at 3.6725 AED/USD transmits US monetary policy shocks</li>
-<li><strong>Islamic Finance Channel</strong>: 25% of banking is Islamic, providing macro-stabilization</li>
-</ol>
-<h2 id="Calibration-Targets">Calibration Targets<a class="anchor-link" href="#Calibration-Targets">¶</a></h2><ul>
-<li>GDP: $614 billion | Real growth: 3.8% | Inflation: 1.5% | Current account: 8.9%</li>
-<li>Non-oil share: 88% | Re-export elasticity: 2.0 | Islamic banking share: 25%</li>
-</ul>
+<h1 id="United-Arab-Emirates:-A-Model-of-the-Economy-with-Islamic-Finance">United Arab Emirates: A Model of the Economy with Islamic Finance<a class="anchor-link" href="#United-Arab-Emirates:-A-Model-of-the-Economy-with-Islamic-Finance">¶</a></h1><p><em>This is a small model with values set by hand, for teaching. It is not estimated, and it makes no forecast.</em></p>
+<p>The dirham has been fixed at 3.6725 to the dollar since 1997 (The National 2024), and oil brings in a large part of the income from abroad. This page asks four questions of a small model. What follows when the oil price falls, when interest rates rise in the United States, when the world buys more from the country, and when productivity grows? The answers are compared for a fixed and a floating currency, or for fixed and shared payments for finance.</p>
+<p><strong>In short.</strong> In the model an oil price 15 percent lower reduces output by 0.41 percent at most. A rate one point higher in the United States reduces it by 0.50 percent, because the fixed currency ties the rate at home to the rate abroad. Shared payments for finance make these reactions a little smaller.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-01">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="The-country-in-numbers">The country in numbers<a class="anchor-link" href="#The-country-in-numbers">¶</a></h2><p>Exports are larger than a year's output, because many goods are imported and sold on. The figures for the rents from oil end in 2021.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-02">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7902,28 +7921,19 @@ a.anchor-link {
 <div class="jp-InputPrompt jp-InputArea-prompt">In [1]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="kn">import</span> <span class="nn">sys</span>
-<span class="kn">import</span> <span class="nn">os</span>
-<span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
-<span class="kn">import</span> <span class="nn">pandas</span> <span class="k">as</span> <span class="nn">pd</span>
-<span class="kn">import</span> <span class="nn">matplotlib.pyplot</span> <span class="k">as</span> <span class="nn">plt</span>
-<span class="kn">from</span> <span class="nn">scipy.optimize</span> <span class="kn">import</span> <span class="n">fsolve</span>
-<span class="kn">import</span> <span class="nn">warnings</span>
-<span class="n">warnings</span><span class="o">.</span><span class="n">filterwarnings</span><span class="p">(</span><span class="s1">'ignore'</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="kn">import</span> <span class="nn">numpy</span> <span class="k">as</span> <span class="nn">np</span>
+<span class="kn">from</span> <span class="nn">utils.dsge_utilities</span> <span class="kn">import</span> <span class="o">*</span>
 
-<span class="c1"># Add utils to path</span>
-<span class="n">sys</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">insert</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="s1">'Code'</span><span class="p">)</span>
-<span class="kn">from</span> <span class="nn">utils.dsge_utilities</span> <span class="kn">import</span> <span class="p">(</span>
-    <span class="n">BaseIslamicNKModel</span><span class="p">,</span> <span class="n">ConventionalNKModel</span><span class="p">,</span> 
-    <span class="n">compute_impulse_responses</span><span class="p">,</span> <span class="n">simulate_business_cycle</span><span class="p">,</span>
-    <span class="n">plot_irf_panel</span><span class="p">,</span> <span class="n">plot_business_cycles</span><span class="p">,</span> 
-    <span class="n">plot_calibration_summary</span><span class="p">,</span> <span class="n">plot_sensitivity_tornado</span><span class="p">,</span>
-    <span class="n">setup_figure_dir</span><span class="p">,</span> <span class="n">COLORS</span>
-<span class="p">)</span>
+<span class="c1"># World Bank, World Development Indicators, read on 31 December 2026</span>
+<span class="n">YEARS</span> <span class="o">=</span> <span class="p">[</span><span class="mi">2022</span><span class="p">,</span> <span class="mi">2023</span><span class="p">,</span> <span class="mi">2024</span><span class="p">,</span> <span class="mi">2025</span><span class="p">]</span>
+<span class="n">DATA</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'Imports, </span><span class="si">% o</span><span class="s1">f output'</span><span class="p">:</span> <span class="p">[</span><span class="mf">77.2</span><span class="p">,</span> <span class="mf">88.8</span><span class="p">,</span> <span class="mf">89.0</span><span class="p">,</span> <span class="mf">102.1</span><span class="p">],</span>
+        <span class="s1">'Exports, </span><span class="si">% o</span><span class="s1">f output'</span><span class="p">:</span> <span class="p">[</span><span class="mf">113.2</span><span class="p">,</span> <span class="mf">111.0</span><span class="p">,</span> <span class="mf">111.5</span><span class="p">,</span> <span class="mf">122.4</span><span class="p">]}</span>
+<span class="n">GROWTH</span> <span class="o">=</span> <span class="p">[</span><span class="mf">10.9</span><span class="p">,</span> <span class="mf">1.4</span><span class="p">,</span> <span class="mf">2.4</span><span class="p">,</span> <span class="mf">8.8</span><span class="p">,</span> <span class="mf">9.6</span><span class="p">,</span> <span class="mf">4.9</span><span class="p">,</span> <span class="mf">9.8</span><span class="p">,</span> <span class="mf">3.2</span><span class="p">,</span> <span class="mf">3.2</span><span class="p">,</span> <span class="o">-</span><span class="mf">5.2</span><span class="p">,</span> <span class="mf">1.6</span><span class="p">,</span> <span class="mf">6.7</span><span class="p">,</span> <span class="mf">4.7</span><span class="p">,</span> <span class="mf">4.9</span><span class="p">,</span> <span class="mf">4.6</span><span class="p">,</span> <span class="mf">7.1</span><span class="p">,</span> <span class="mf">5.7</span><span class="p">,</span> <span class="o">-</span><span class="mf">1.1</span><span class="p">,</span> <span class="mf">1.5</span><span class="p">,</span> <span class="mf">1.3</span><span class="p">,</span> <span class="o">-</span><span class="mf">8.7</span><span class="p">,</span> <span class="mf">4.6</span><span class="p">,</span> <span class="mf">7.5</span><span class="p">,</span> <span class="mf">4.3</span><span class="p">,</span> <span class="mf">6.6</span><span class="p">,</span> <span class="mf">6.2</span><span class="p">]</span>   <span class="c1"># percent, 2000 to 2025</span>
 
-<span class="c1"># Create output directory for figures</span>
-<span class="n">fig_dir</span> <span class="o">=</span> <span class="n">setup_figure_dir</span><span class="p">(</span><span class="s1">''</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Output directory: </span><span class="si">{</span><span class="n">fig_dir</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
+<span class="n">table</span><span class="p">([</span><span class="nb">str</span><span class="p">(</span><span class="n">y</span><span class="p">)</span> <span class="k">for</span> <span class="n">y</span> <span class="ow">in</span> <span class="n">YEARS</span><span class="p">],</span> <span class="p">[[</span><span class="n">name</span><span class="p">,</span> <span class="o">*</span><span class="n">row</span><span class="p">]</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">row</span> <span class="ow">in</span> <span class="n">DATA</span><span class="o">.</span><span class="n">items</span><span class="p">()],</span> <span class="n">first</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">digits</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">()</span>
+<span class="n">table</span><span class="p">([</span><span class="s1">'2018'</span><span class="p">,</span> <span class="s1">'2019'</span><span class="p">,</span> <span class="s1">'2020'</span><span class="p">,</span> <span class="s1">'2021'</span><span class="p">],</span> <span class="p">[[</span><span class="s1">'Oil rents, </span><span class="si">% o</span><span class="s1">utput'</span><span class="p">,</span> <span class="mf">17.1</span><span class="p">,</span> <span class="mf">15.7</span><span class="p">,</span> <span class="mf">10.5</span><span class="p">,</span> <span class="mf">15.7</span><span class="p">]],</span> <span class="n">first</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">6</span><span class="p">,</span> <span class="n">digits</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="se">\n</span><span class="s1">Growth of output, 2000 to 2025, percent</span><span class="se">\n</span><span class="s1">average </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">mean</span><span class="p">(</span><span class="n">GROWTH</span><span class="p">)</span><span class="si">:</span><span class="s1">.1f</span><span class="si">}</span><span class="s1">, standard deviation </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">GROWTH</span><span class="p">,</span><span class="w"> </span><span class="n">ddof</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span><span class="si">:</span><span class="s1">.1f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -7936,30 +7946,56 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Output directory: 
+<pre style="word-break: normal; overflow-wrap: anywhere; font-size: min(var(--jp-code-font-size), max(9px, calc((100vw - 32px) / 26.6)))">                      2022  2023  2024  2025
+Imports, % of output  77.2  88.8  89.0 102.1
+Exports, % of output 113.2 111.0 111.5 122.4
+
+                      2018  2019  2020  2021
+Oil rents, % output   17.1  15.7  10.5  15.7
+
+Growth of output, 2000 to 2025, percent
+average 4.1, standard deviation 4.4
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-03">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="UAE-DSGE-Model-Class">UAE DSGE Model Class<a class="anchor-link" href="#UAE-DSGE-Model-Class">¶</a></h2><p>Extends the base Islamic NK model with four UAE-specific extensions:</p>
-<ul>
-<li>Non-oil/oil production decomposition</li>
-<li>Re-export margin dynamics</li>
-<li>USD peg constraint and reserve dynamics</li>
-<li>Islamic finance stabilization channel</li>
-</ul>
+<h2 id="The-model">The model<a class="anchor-link" href="#The-model">¶</a></h2><p>All variables are deviations from a normal state, in percent. One period is a quarter, and $E_t$ stands for what people expect. The program below uses the same numbers for the equations.</p>
+<p><strong>(1) Households that save</strong> spread their spending over time. They spend less today when borrowing costs more than prices are expected to rise.</p>
+$$c_t = E_t c_{t+1} - \sigma\,(i_t + \nu\,\text{premium}_t - E_t\pi_{t+1})$$<p><strong>Payers</strong> are the households and firms that owe payments for finance. They receive the share $\chi$ of all income, owe the share $f$ of it, and spend what is left.</p>
+$$x_t = \chi\,y_t - \chi f f_x\,q_t \quad\text{(fixed payments)}$$$$x_t = \chi\,(1-f)\,y_t \quad\text{(shared payments)}$$<p>Total spending at home is</p>
+$$a_t = (1-\chi(1-f))\,c_t + x_t + g_t + \text{home}_t$$<p><strong>(2) Output</strong> is what is sold at home and abroad. A lost harvest is replaced by imports.</p>
+$$y_t = (1-m)\,a_t + \eta\,q_t + \text{exports}_t + \alpha\,\text{harvest}_t$$<p><strong>(3) Prices of home goods</strong> change slowly. They rise when more is produced than usual.</p>
+$$\pi^h_t = \beta E_t\pi^h_{t+1} + \kappa\,(y_t - \alpha\,\text{harvest}_t - \text{productivity}_t)$$<p><strong>(4) Consumer prices</strong> also follow the exchange rate, food and energy. The first line is called core inflation.</p>
+$$\begin{aligned}\pi_t =\ &amp; (1-m)\,\pi^h_t + m\theta\,\Delta e_t \\ &amp; + w\,(\phi\,\Delta\text{food}_t - \omega\,\Delta\text{harvest}_t) + w_e\,\Delta\text{income}_t\end{aligned}$$<p><strong>(5) The central bank</strong> either sets its rate by a rule and lets the currency float, or keeps the currency fixed.</p>
+$$i_t = \rho_i i_{t-1} + (1-\rho_i)(\phi_\pi\pi^{core}_t + \phi_y y_t) + \text{rate}_t \quad\text{(floating)}$$$$\Delta e_t = 0 \quad\text{(fixed)}$$<p><strong>(6) Lenders abroad</strong> compare the rate at home with the rate in the world, a premium, the debt of the country and the expected change of the currency.</p>
+$$i_t = \text{world}_t + \text{premium}_t + \psi\,d_t + E_t\Delta e_{t+1}$$<p><strong>(7) The real exchange rate</strong> rises when foreign goods become dearer compared with home goods.</p>
+$$q_t = q_{t-1} + \Delta e_t - \pi^h_t$$<p><strong>(8) Net foreign debt</strong> grows when the country spends more than it earns.</p>
+$$d_t = d_{t-1}/\beta - (y_t - a_t + s\,\text{income}_t - s_f\,\text{food}_t)$$<p><strong>(9) The state</strong> spends a part of the income from abroad, and does so slowly.</p>
+$$g_t = \rho_g g_{t-1} + (1-\rho_g)\,\gamma s\,\text{income}_t + \text{state}_t$$<p><strong>(10) Changes from outside</strong> fade: $z_t = \rho_z z_{t-1} + \varepsilon_t$. The changes called <em>rate</em> and <em>state</em> are felt once.</p>
+<p>The parts are standard in this kind of model. Trade is mostly priced in dollars, so a weaker currency raises exports only a little (Gopinath and others 2020). The premium that rises with the debt keeps the debt from wandering off without limit (Schmitt-Grohé and Uribe 2003). The function <code>solve</code> finds the one solution that settles down again, and it stops if there is none or more than one (Klein 2000).</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-04">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<p><strong>Fixed and shared payments.</strong> Fixed payments stand for loans at interest, and also for sales with a profit margin and for leases, whose payments are set in advance. Shared payments stand for partnership contracts (musharakah and mudarabah), in which the payment moves with the income. Islamic law forbids the loan at interest and permits sales, leases and partnerships under conditions. The model looks only at how a payment moves. A paper of the IMF (2017) puts partnership contracts at about 5 percent of the assets of Islamic banks, and sales and leases at about 70 percent. The version with shared payments is therefore a thought experiment. It does not describe Islamic banks as they work today. The rate in equation (5) is an interest rate in a conventional system. If a central bank steers an expected rate of profit instead, the arithmetic of this model stays the same.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=cell-05">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -7967,211 +8003,47 @@ a.anchor-link {
 <div class="jp-InputPrompt jp-InputArea-prompt">In [2]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="k">class</span> <span class="nc">UAEDSGEModel</span><span class="p">(</span><span class="n">BaseIslamicNKModel</span><span class="p">):</span>
-    <span class="sd">"""</span>
-<span class="sd">    UAE-specific DSGE Model with 4 extensions:</span>
-<span class="sd">    1. Non-oil sector dominance (88% of GDP)</span>
-<span class="sd">    2. Re-export hub dynamics (eta_world=2.0, 138% trade openness)</span>
-<span class="sd">    3. USD peg constraint with reserve dynamics</span>
-<span class="sd">    4. Islamic finance channel (lambda_IF=0.25)</span>
-<span class="sd">    """</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">SHOCKS</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'income'</span><span class="p">,</span> <span class="s1">'food'</span><span class="p">,</span> <span class="s1">'harvest'</span><span class="p">,</span> <span class="s1">'premium'</span><span class="p">,</span> <span class="s1">'world'</span><span class="p">,</span> <span class="s1">'exports'</span><span class="p">,</span> <span class="s1">'home'</span><span class="p">,</span> <span class="s1">'productivity'</span><span class="p">,</span> <span class="s1">'rate'</span><span class="p">,</span> <span class="s1">'state'</span><span class="p">]</span>
+<span class="n">LASTING</span> <span class="o">=</span> <span class="n">SHOCKS</span><span class="p">[:</span><span class="o">-</span><span class="mi">2</span><span class="p">]</span>                       <span class="c1"># these fade slowly; the last two are felt once</span>
+<span class="n">NAMES</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'y'</span><span class="p">,</span> <span class="s1">'c'</span><span class="p">,</span> <span class="s1">'ph'</span><span class="p">,</span> <span class="s1">'pi'</span><span class="p">,</span> <span class="s1">'i'</span><span class="p">,</span> <span class="s1">'de'</span><span class="p">,</span> <span class="s1">'q'</span><span class="p">,</span> <span class="s1">'d'</span><span class="p">,</span> <span class="s1">'g'</span><span class="p">]</span> <span class="o">+</span> <span class="n">LASTING</span>
 
-    <span class="k">def</span> <span class="fm">__init__</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">params</span><span class="o">=</span><span class="kc">None</span><span class="p">):</span>
-        <span class="c1"># Base parameters</span>
-        <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="fm">__init__</span><span class="p">(</span><span class="n">params</span><span class="p">)</span>
-        
-        <span class="c1"># UAE-specific calibration</span>
-        <span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
-            <span class="c1"># Core NK parameters</span>
-            <span class="s1">'beta'</span><span class="p">:</span> <span class="mf">0.99</span><span class="p">,</span>
-            <span class="s1">'sigma'</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>
-            <span class="s1">'kappa'</span><span class="p">:</span> <span class="mf">0.03</span><span class="p">,</span>
-            <span class="s1">'phi_pi'</span><span class="p">:</span> <span class="mf">1.5</span><span class="p">,</span>
-            <span class="s1">'phi_y'</span><span class="p">:</span> <span class="mf">0.5</span><span class="p">,</span>
-            <span class="s1">'alpha'</span><span class="p">:</span> <span class="mf">0.33</span><span class="p">,</span>
-            <span class="s1">'delta_k'</span><span class="p">:</span> <span class="mf">0.025</span><span class="p">,</span>
-            <span class="s1">'pi_bar'</span><span class="p">:</span> <span class="mf">0.015</span><span class="p">,</span>
-            
-            <span class="c1"># Zakat/Islamic parameters</span>
-            <span class="s1">'tau_z'</span><span class="p">:</span> <span class="mf">0.025</span><span class="p">,</span>
-            <span class="s1">'gamma_z'</span><span class="p">:</span> <span class="mf">0.02</span><span class="p">,</span>
-            <span class="s1">'delta_akh'</span><span class="p">:</span> <span class="mf">0.30</span><span class="p">,</span>
-            <span class="s1">'rho_z'</span><span class="p">:</span> <span class="mf">0.95</span><span class="p">,</span>
-            <span class="s1">'sigma_z'</span><span class="p">:</span> <span class="mf">0.015</span><span class="p">,</span>
-            <span class="s1">'rho_mu'</span><span class="p">:</span> <span class="mf">0.90</span><span class="p">,</span>
-            <span class="s1">'sigma_mu'</span><span class="p">:</span> <span class="mf">0.005</span><span class="p">,</span>
-            
-            <span class="c1"># UAE-specific: Non-oil sector dominance</span>
-            <span class="s1">'non_oil_share'</span><span class="p">:</span> <span class="mf">0.88</span><span class="p">,</span>        <span class="c1"># Non-oil is 88% of GDP</span>
-            <span class="s1">'oil_share'</span><span class="p">:</span> <span class="mf">0.12</span><span class="p">,</span>             <span class="c1"># Oil is 12% of GDP</span>
-            <span class="s1">'tfp_nonoil'</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span>             <span class="c1"># Non-oil TFP</span>
-            
-            <span class="c1"># UAE-specific: Re-export hub dynamics</span>
-            <span class="s1">'reexport_elasticity'</span><span class="p">:</span> <span class="mf">2.0</span><span class="p">,</span>    <span class="c1"># High elasticity to world demand</span>
-            <span class="s1">'trade_openness'</span><span class="p">:</span> <span class="mf">1.382</span><span class="p">,</span>       <span class="c1"># 138.2% trade openness ratio</span>
-            <span class="s1">'world_demand_elasticity'</span><span class="p">:</span> <span class="mf">2.0</span><span class="p">,</span>
-            <span class="s1">'rho_world'</span><span class="p">:</span> <span class="mf">0.85</span><span class="p">,</span>             <span class="c1"># World demand persistence</span>
-            <span class="s1">'sigma_world'</span><span class="p">:</span> <span class="mf">0.02</span><span class="p">,</span>           <span class="c1"># World demand shock std dev</span>
-            
-            <span class="c1"># UAE-specific: USD Peg constraint</span>
-            <span class="s1">'peg_exchange_rate'</span><span class="p">:</span> <span class="mf">3.6725</span><span class="p">,</span>   <span class="c1"># AED/USD hard peg</span>
-            <span class="s1">'reserve_threshold'</span><span class="p">:</span> <span class="mf">0.15</span><span class="p">,</span>      <span class="c1"># Devaluation risk if reserves &lt; 15% of M2</span>
-            <span class="s1">'reserve_risk_premium'</span><span class="p">:</span> <span class="mf">0.003</span><span class="p">,</span>  <span class="c1"># Additional rate if below threshold</span>
-            <span class="s1">'us_base_rate'</span><span class="p">:</span> <span class="mf">0.045</span><span class="p">,</span>          <span class="c1"># US Fed rate (transmitted to UAE)</span>
-            <span class="s1">'rho_us_rate'</span><span class="p">:</span> <span class="mf">0.92</span><span class="p">,</span>            <span class="c1"># US rate persistence</span>
-            <span class="s1">'sigma_us_rate'</span><span class="p">:</span> <span class="mf">0.008</span><span class="p">,</span>         <span class="c1"># US rate shock std dev</span>
-            
-            <span class="c1"># UAE-specific: Islamic finance channel</span>
-            <span class="s1">'lambda_if'</span><span class="p">:</span> <span class="mf">0.25</span><span class="p">,</span>              <span class="c1"># 25% of banking is Islamic</span>
-            <span class="s1">'if_credit_volatility'</span><span class="p">:</span> <span class="mf">0.6</span><span class="p">,</span>    <span class="c1"># Islamic credit volatility relative to conventional</span>
-            <span class="s1">'if_crisis_stabilization'</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span> <span class="c1"># Islamic finance multiplier during crises</span>
-        <span class="p">})</span>
-        
-        <span class="k">if</span> <span class="n">params</span><span class="p">:</span>
-            <span class="bp">self</span><span class="o">.</span><span class="n">params</span><span class="o">.</span><span class="n">update</span><span class="p">(</span><span class="n">params</span><span class="p">)</span>
-    
-    <span class="k">def</span> <span class="nf">steady_state</span><span class="p">(</span><span class="bp">self</span><span class="p">):</span>
-        <span class="sd">"""Compute steady-state with UAE-specific features."""</span>
-        <span class="n">p</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span>
-        
-        <span class="c1"># Base steady state</span>
-        <span class="n">ss</span> <span class="o">=</span> <span class="nb">super</span><span class="p">()</span><span class="o">.</span><span class="n">steady_state</span><span class="p">()</span>
-        
-        <span class="c1"># Non-oil vs oil production decomposition</span>
-        <span class="n">y_nonoil_ss</span> <span class="o">=</span> <span class="n">p</span><span class="p">[</span><span class="s1">'non_oil_share'</span><span class="p">]</span> <span class="o">*</span> <span class="n">ss</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span>
-        <span class="n">y_oil_ss</span> <span class="o">=</span> <span class="n">p</span><span class="p">[</span><span class="s1">'oil_share'</span><span class="p">]</span> <span class="o">*</span> <span class="n">ss</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span>
-        
-        <span class="c1"># Re-export margin (simplified: margin per unit of exports)</span>
-        <span class="n">exports_ss</span> <span class="o">=</span> <span class="n">p</span><span class="p">[</span><span class="s1">'trade_openness'</span><span class="p">]</span> <span class="o">*</span> <span class="mf">0.4</span> <span class="o">*</span> <span class="n">ss</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span>  <span class="c1"># Exports ~40% of GDP in normal times</span>
-        <span class="n">reexport_margin_ss</span> <span class="o">=</span> <span class="mf">0.05</span> <span class="o">*</span> <span class="n">exports_ss</span>  <span class="c1"># 5% margin on re-exports</span>
-        
-        <span class="c1"># Credit aggregates</span>
-        <span class="n">islamic_credit_ss</span> <span class="o">=</span> <span class="n">p</span><span class="p">[</span><span class="s1">'lambda_if'</span><span class="p">]</span> <span class="o">*</span> <span class="n">ss</span><span class="p">[</span><span class="s1">'k'</span><span class="p">]</span> <span class="o">*</span> <span class="mf">0.5</span>  <span class="c1"># Islamic banks finance ~50% of capital</span>
-        <span class="n">conventional_credit_ss</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="p">[</span><span class="s1">'lambda_if'</span><span class="p">])</span> <span class="o">*</span> <span class="n">ss</span><span class="p">[</span><span class="s1">'k'</span><span class="p">]</span> <span class="o">*</span> <span class="mf">0.5</span>
-        
-        <span class="c1"># Foreign reserves (simplified)</span>
-        <span class="n">current_account_ss</span> <span class="o">=</span> <span class="mf">0.089</span> <span class="o">*</span> <span class="n">ss</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span>  <span class="c1"># 8.9% CA surplus</span>
-        <span class="n">reserves_ss</span> <span class="o">=</span> <span class="mf">3.0</span> <span class="o">*</span> <span class="n">ss</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span>  <span class="c1"># 3 years of GDP in reserves (highly conservative)</span>
-        
-        <span class="n">ss</span><span class="o">.</span><span class="n">update</span><span class="p">({</span>
-            <span class="s1">'y_nonoil'</span><span class="p">:</span> <span class="n">y_nonoil_ss</span><span class="p">,</span>
-            <span class="s1">'y_oil'</span><span class="p">:</span> <span class="n">y_oil_ss</span><span class="p">,</span>
-            <span class="s1">'reexport_margin'</span><span class="p">:</span> <span class="n">reexport_margin_ss</span><span class="p">,</span>
-            <span class="s1">'islamic_credit'</span><span class="p">:</span> <span class="n">islamic_credit_ss</span><span class="p">,</span>
-            <span class="s1">'conventional_credit'</span><span class="p">:</span> <span class="n">conventional_credit_ss</span><span class="p">,</span>
-            <span class="s1">'current_account'</span><span class="p">:</span> <span class="n">current_account_ss</span><span class="p">,</span>
-            <span class="s1">'reserves'</span><span class="p">:</span> <span class="n">reserves_ss</span><span class="p">,</span>
-        <span class="p">})</span>
-        
-        <span class="k">return</span> <span class="n">ss</span>
-    
-    <span class="k">def</span> <span class="nf">nonoil_production</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">k</span><span class="p">,</span> <span class="n">l</span><span class="p">,</span> <span class="n">a_nonoil</span><span class="p">):</span>
-        <span class="sd">"""Non-oil production function: Y_nonoil = a_nonoil * K^alpha * L^(1-alpha)."""</span>
-        <span class="n">p</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span>
-        <span class="k">return</span> <span class="n">a_nonoil</span> <span class="o">*</span> <span class="p">(</span><span class="n">k</span> <span class="o">**</span> <span class="n">p</span><span class="p">[</span><span class="s1">'alpha'</span><span class="p">])</span> <span class="o">*</span> <span class="p">(</span><span class="n">l</span> <span class="o">**</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="p">[</span><span class="s1">'alpha'</span><span class="p">]))</span>
-    
-    <span class="k">def</span> <span class="nf">reexport_margin</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">q_re</span><span class="p">,</span> <span class="n">p_in</span><span class="p">,</span> <span class="n">p_out</span><span class="p">,</span> <span class="n">world_demand</span><span class="p">):</span>
-        <span class="sd">"""Re-export margin: RE_margin = (P_in - P_out) * Q_RE with world demand elasticity."""</span>
-        <span class="c1"># Margin increases with world demand (positive income elasticity)</span>
-        <span class="n">demand_factor</span> <span class="o">=</span> <span class="n">world_demand</span> <span class="o">**</span> <span class="p">(</span><span class="mi">1</span> <span class="o">/</span> <span class="n">p</span><span class="p">[</span><span class="s1">'world_demand_elasticity'</span><span class="p">])</span>
-        <span class="n">margin</span> <span class="o">=</span> <span class="p">(</span><span class="n">p_in</span> <span class="o">-</span> <span class="n">p_out</span><span class="p">)</span> <span class="o">*</span> <span class="n">q_re</span> <span class="o">*</span> <span class="n">demand_factor</span>
-        <span class="k">return</span> <span class="n">margin</span>
-    
-    <span class="k">def</span> <span class="nf">compute_policy_rate</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">inflation</span><span class="p">,</span> <span class="n">output</span><span class="p">,</span> <span class="n">reserves_ratio</span><span class="p">,</span> <span class="n">us_rate</span><span class="p">):</span>
-        <span class="sd">"""</span>
-<span class="sd">        Policy rate determination under USD peg:</span>
-<span class="sd">        - Base: US rate (exogenous, transmitted via peg)</span>
-<span class="sd">        - Add: Risk premium if reserves &lt; threshold</span>
-<span class="sd">        - Add: Stabilization response to domestic conditions</span>
-<span class="sd">        """</span>
-        <span class="n">p</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span>
-        
-        <span class="c1"># Peg-constrained rate: tracks US + risk premium</span>
-        <span class="n">rate</span> <span class="o">=</span> <span class="n">us_rate</span>
-        
-        <span class="c1"># Add devaluation risk premium if reserves low</span>
-        <span class="k">if</span> <span class="n">reserves_ratio</span> <span class="o">&lt;</span> <span class="n">p</span><span class="p">[</span><span class="s1">'reserve_threshold'</span><span class="p">]:</span>
-            <span class="n">risk_premium</span> <span class="o">=</span> <span class="n">p</span><span class="p">[</span><span class="s1">'reserve_risk_premium'</span><span class="p">]</span> <span class="o">*</span> <span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="s1">'reserve_threshold'</span><span class="p">]</span> <span class="o">-</span> <span class="n">reserves_ratio</span><span class="p">)</span>
-            <span class="n">rate</span> <span class="o">+=</span> <span class="n">risk_premium</span>
-        
-        <span class="c1"># Limited domestic stabilization (constrained by peg)</span>
-        <span class="c1"># Can only adjust within narrow band</span>
-        <span class="n">domestic_adjustment</span> <span class="o">=</span> <span class="mf">0.001</span> <span class="o">*</span> <span class="p">(</span><span class="n">p</span><span class="p">[</span><span class="s1">'phi_pi'</span><span class="p">]</span> <span class="o">*</span> <span class="n">inflation</span> <span class="o">+</span> <span class="n">p</span><span class="p">[</span><span class="s1">'phi_y'</span><span class="p">]</span> <span class="o">*</span> <span class="n">output</span><span class="p">)</span>
-        <span class="n">rate</span> <span class="o">+=</span> <span class="nb">min</span><span class="p">(</span><span class="n">domestic_adjustment</span><span class="p">,</span> <span class="mf">0.001</span><span class="p">)</span>  <span class="c1"># Cap adjustment</span>
-        
-        <span class="k">return</span> <span class="n">rate</span>
-    
-    <span class="k">def</span> <span class="nf">islamic_finance_multiplier</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">crisis_indicator</span><span class="p">,</span> <span class="n">shock_size</span><span class="p">):</span>
-        <span class="sd">"""</span>
-<span class="sd">        Islamic finance provides stabilization during crises.</span>
-<span class="sd">        Multiplier effect: During crisis (shock &gt; threshold), IF reduces credit volatility.</span>
-<span class="sd">        """</span>
-        <span class="n">p</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span>
-        
-        <span class="c1"># No crisis multiplier in normal times</span>
-        <span class="k">if</span> <span class="n">shock_size</span> <span class="o">&gt;</span> <span class="o">-</span><span class="mf">0.05</span><span class="p">:</span>  <span class="c1"># Threshold: shock &gt; -5%</span>
-            <span class="k">return</span> <span class="mf">1.0</span>
-        
-        <span class="c1"># During crisis: Islamic finance provides cushion</span>
-        <span class="c1"># Reduces credit contraction due to profit-sharing structure</span>
-        <span class="n">crisis_depth</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="nb">abs</span><span class="p">(</span><span class="n">shock_size</span><span class="p">),</span> <span class="mf">0.20</span><span class="p">)</span>  <span class="c1"># Cap impact</span>
-        <span class="n">stabilization</span> <span class="o">=</span> <span class="mf">1.0</span> <span class="o">-</span> <span class="n">p</span><span class="p">[</span><span class="s1">'lambda_if'</span><span class="p">]</span> <span class="o">*</span> <span class="n">p</span><span class="p">[</span><span class="s1">'if_crisis_stabilization'</span><span class="p">]</span> <span class="o">*</span> <span class="n">crisis_depth</span>
-        <span class="k">return</span> <span class="n">stabilization</span>
-    
-    <span class="k">def</span> <span class="nf">solve_period</span><span class="p">(</span><span class="bp">self</span><span class="p">,</span> <span class="n">y_tp1</span><span class="p">,</span> <span class="n">pi_tp1</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> 
-                     <span class="n">world_demand</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">us_rate</span><span class="o">=</span><span class="kc">None</span><span class="p">,</span> <span class="n">reserves_ratio</span><span class="o">=</span><span class="mf">0.3</span><span class="p">):</span>
-        <span class="sd">"""</span>
-<span class="sd">        Solve one-period equilibrium with UAE-specific shocks and constraints.</span>
-<span class="sd">        """</span>
-        <span class="n">p</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">params</span>
-        <span class="k">if</span> <span class="n">us_rate</span> <span class="ow">is</span> <span class="kc">None</span><span class="p">:</span>
-            <span class="n">us_rate</span> <span class="o">=</span> <span class="n">p</span><span class="p">[</span><span class="s1">'us_base_rate'</span><span class="p">]</span>
-        
-        <span class="c1"># Standard shock effects</span>
-        <span class="n">g_z</span> <span class="o">=</span> <span class="n">shock_size</span> <span class="k">if</span> <span class="n">shock_type</span> <span class="o">==</span> <span class="s1">'demand'</span> <span class="k">else</span> <span class="mi">0</span>
-        <span class="n">eps_s</span> <span class="o">=</span> <span class="n">shock_size</span> <span class="k">if</span> <span class="n">shock_type</span> <span class="o">==</span> <span class="s1">'supply'</span> <span class="k">else</span> <span class="mi">0</span>
-        
-        <span class="c1"># Re-export shock</span>
-        <span class="n">g_z</span> <span class="o">+=</span> <span class="n">world_demand</span> <span class="k">if</span> <span class="n">shock_type</span> <span class="o">==</span> <span class="s1">'world_demand'</span> <span class="k">else</span> <span class="mi">0</span>
-        
-        <span class="c1"># US monetary policy transmission (constrained by peg)</span>
-        <span class="n">mp_shock</span> <span class="o">=</span> <span class="n">shock_size</span> <span class="k">if</span> <span class="n">shock_type</span> <span class="o">==</span> <span class="s1">'us_monetary'</span> <span class="k">else</span> <span class="mi">0</span>
-        
-        <span class="k">def</span> <span class="nf">equations</span><span class="p">(</span><span class="n">vars_t</span><span class="p">):</span>
-            <span class="n">y_t</span><span class="p">,</span> <span class="n">pi_t</span><span class="p">,</span> <span class="n">pi_e_t</span> <span class="o">=</span> <span class="n">vars_t</span>
-            
-            <span class="c1"># Islamic IS curve (with re-export and peg constraints)</span>
-            <span class="n">eq1</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">is_curve</span><span class="p">(</span><span class="n">y_t</span><span class="p">,</span> <span class="n">y_tp1</span><span class="p">,</span> <span class="n">pi_e_t</span> <span class="o">+</span> <span class="n">mp_shock</span><span class="p">,</span> <span class="n">g_z</span><span class="p">)</span>
-            
-            <span class="c1"># Phillips curve</span>
-            <span class="n">eq2</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">phillips_curve</span><span class="p">(</span><span class="n">pi_t</span><span class="p">,</span> <span class="n">pi_tp1</span><span class="p">,</span> <span class="n">y_t</span><span class="p">,</span> <span class="n">eps_s</span><span class="p">)</span>
-            
-            <span class="c1"># Policy rate: tracks US rate (peg constraint)</span>
-            <span class="c1"># Monetary rule becomes reserve constraint</span>
-            <span class="n">policy_rate</span> <span class="o">=</span> <span class="bp">self</span><span class="o">.</span><span class="n">compute_policy_rate</span><span class="p">(</span><span class="n">pi_t</span><span class="p">,</span> <span class="n">y_t</span><span class="p">,</span> <span class="n">reserves_ratio</span><span class="p">,</span> <span class="n">us_rate</span><span class="p">)</span>
-            <span class="n">eq3</span> <span class="o">=</span> <span class="n">policy_rate</span> <span class="o">-</span> <span class="n">pi_e_t</span>
-            
-            <span class="k">return</span> <span class="p">[</span><span class="n">eq1</span><span class="p">,</span> <span class="n">eq2</span><span class="p">,</span> <span class="n">eq3</span><span class="p">]</span>
-        
-        <span class="n">sol</span> <span class="o">=</span> <span class="n">fsolve</span><span class="p">(</span><span class="n">equations</span><span class="p">,</span> <span class="p">[</span><span class="mi">0</span><span class="p">,</span> <span class="mi">0</span><span class="p">,</span> <span class="n">p</span><span class="p">[</span><span class="s1">'pi_bar'</span><span class="p">]],</span> <span class="n">full_output</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span>
-        <span class="k">return</span> <span class="n">sol</span>  <span class="c1"># [y_t, pi_t, policy_rate]</span>
+
+<span class="k">def</span> <span class="nf">equations</span><span class="p">(</span><span class="n">p</span><span class="p">,</span> <span class="n">now</span><span class="p">,</span> <span class="n">nxt</span><span class="p">,</span> <span class="n">last</span><span class="p">,</span> <span class="n">eps</span><span class="p">):</span>
+    <span class="n">payers</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">chi</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">shared</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">f</span><span class="p">)</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">y</span> <span class="o">-</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">shared</span><span class="p">)</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">chi</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">f</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">fx</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">q</span>
+    <span class="n">spending</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">chi</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">f</span><span class="p">))</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">c</span> <span class="o">+</span> <span class="n">payers</span> <span class="o">+</span> <span class="n">now</span><span class="o">.</span><span class="n">g</span> <span class="o">+</span> <span class="n">now</span><span class="o">.</span><span class="n">home</span>
+    <span class="n">trade</span> <span class="o">=</span> <span class="n">now</span><span class="o">.</span><span class="n">y</span> <span class="o">-</span> <span class="n">spending</span> <span class="o">+</span> <span class="n">p</span><span class="o">.</span><span class="n">s</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">income</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">s_food</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">food</span>
+    <span class="n">core</span> <span class="o">=</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">m</span><span class="p">)</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">ph</span> <span class="o">+</span> <span class="n">p</span><span class="o">.</span><span class="n">m</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">theta</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">de</span>
+    <span class="n">food</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">w_food</span> <span class="o">*</span> <span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">pass_food</span> <span class="o">*</span> <span class="p">(</span><span class="n">now</span><span class="o">.</span><span class="n">food</span> <span class="o">-</span> <span class="n">last</span><span class="o">.</span><span class="n">food</span><span class="p">)</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">omega</span> <span class="o">*</span> <span class="p">(</span><span class="n">now</span><span class="o">.</span><span class="n">harvest</span> <span class="o">-</span> <span class="n">last</span><span class="o">.</span><span class="n">harvest</span><span class="p">))</span>
+    <span class="n">energy</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">w_energy</span> <span class="o">*</span> <span class="p">(</span><span class="n">now</span><span class="o">.</span><span class="n">income</span> <span class="o">-</span> <span class="n">last</span><span class="o">.</span><span class="n">income</span><span class="p">)</span>
+    <span class="n">rule</span> <span class="o">=</span> <span class="n">p</span><span class="o">.</span><span class="n">rho_i</span> <span class="o">*</span> <span class="n">last</span><span class="o">.</span><span class="n">i</span> <span class="o">+</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">rho_i</span><span class="p">)</span> <span class="o">*</span> <span class="p">(</span><span class="n">p</span><span class="o">.</span><span class="n">phi_pi</span> <span class="o">*</span> <span class="n">core</span> <span class="o">+</span> <span class="n">p</span><span class="o">.</span><span class="n">phi_y</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">y</span><span class="p">)</span> <span class="o">+</span> <span class="n">eps</span><span class="o">.</span><span class="n">rate</span>
+    <span class="k">return</span> <span class="p">[</span>
+        <span class="n">nxt</span><span class="o">.</span><span class="n">c</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">sigma</span> <span class="o">*</span> <span class="p">(</span><span class="n">now</span><span class="o">.</span><span class="n">i</span> <span class="o">+</span> <span class="n">p</span><span class="o">.</span><span class="n">nu</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">premium</span> <span class="o">-</span> <span class="n">nxt</span><span class="o">.</span><span class="n">pi</span><span class="p">)</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">c</span><span class="p">,</span>                       <span class="c1"># (1)</span>
+        <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">m</span><span class="p">)</span> <span class="o">*</span> <span class="n">spending</span> <span class="o">+</span> <span class="n">p</span><span class="o">.</span><span class="n">eta</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">q</span> <span class="o">+</span> <span class="n">now</span><span class="o">.</span><span class="n">exports</span> <span class="o">+</span> <span class="n">p</span><span class="o">.</span><span class="n">agri</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">harvest</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">y</span><span class="p">,</span>     <span class="c1"># (2)</span>
+        <span class="n">p</span><span class="o">.</span><span class="n">beta</span> <span class="o">*</span> <span class="n">nxt</span><span class="o">.</span><span class="n">ph</span> <span class="o">+</span> <span class="n">p</span><span class="o">.</span><span class="n">kappa</span> <span class="o">*</span> <span class="p">(</span><span class="n">now</span><span class="o">.</span><span class="n">y</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">agri</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">harvest</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">productivity</span><span class="p">)</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">ph</span><span class="p">,</span>  <span class="c1"># (3)</span>
+        <span class="n">core</span> <span class="o">+</span> <span class="n">food</span> <span class="o">+</span> <span class="n">energy</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">pi</span><span class="p">,</span>                                                         <span class="c1"># (4)</span>
+        <span class="n">now</span><span class="o">.</span><span class="n">de</span> <span class="k">if</span> <span class="n">p</span><span class="o">.</span><span class="n">peg</span> <span class="k">else</span> <span class="n">rule</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">i</span><span class="p">,</span>                                                     <span class="c1"># (5)</span>
+        <span class="n">now</span><span class="o">.</span><span class="n">world</span> <span class="o">+</span> <span class="n">now</span><span class="o">.</span><span class="n">premium</span> <span class="o">+</span> <span class="n">p</span><span class="o">.</span><span class="n">psi</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">d</span> <span class="o">+</span> <span class="n">nxt</span><span class="o">.</span><span class="n">de</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">i</span><span class="p">,</span>                              <span class="c1"># (6)</span>
+        <span class="n">last</span><span class="o">.</span><span class="n">q</span> <span class="o">+</span> <span class="n">now</span><span class="o">.</span><span class="n">de</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">ph</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">q</span><span class="p">,</span>                                                      <span class="c1"># (7)</span>
+        <span class="n">last</span><span class="o">.</span><span class="n">d</span> <span class="o">/</span> <span class="n">p</span><span class="o">.</span><span class="n">beta</span> <span class="o">-</span> <span class="n">trade</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">d</span><span class="p">,</span>                                                       <span class="c1"># (8)</span>
+        <span class="n">p</span><span class="o">.</span><span class="n">rho_g</span> <span class="o">*</span> <span class="n">last</span><span class="o">.</span><span class="n">g</span> <span class="o">+</span> <span class="p">(</span><span class="mi">1</span> <span class="o">-</span> <span class="n">p</span><span class="o">.</span><span class="n">rho_g</span><span class="p">)</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">gamma</span> <span class="o">*</span> <span class="n">p</span><span class="o">.</span><span class="n">s</span> <span class="o">*</span> <span class="n">now</span><span class="o">.</span><span class="n">income</span> <span class="o">+</span> <span class="n">eps</span><span class="o">.</span><span class="n">state</span> <span class="o">-</span> <span class="n">now</span><span class="o">.</span><span class="n">g</span><span class="p">,</span>     <span class="c1"># (9)</span>
+    <span class="p">]</span> <span class="o">+</span> <span class="p">[</span><span class="n">p</span><span class="o">.</span><span class="n">rho</span><span class="p">[</span><span class="n">v</span><span class="p">]</span> <span class="o">*</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">last</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span> <span class="o">+</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">eps</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span> <span class="o">-</span> <span class="nb">getattr</span><span class="p">(</span><span class="n">now</span><span class="p">,</span> <span class="n">v</span><span class="p">)</span> <span class="k">for</span> <span class="n">v</span> <span class="ow">in</span> <span class="n">LASTING</span><span class="p">]</span>     <span class="c1"># (10)</span>
 </pre></div>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-06">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Model-Instantiation-and-Calibration-Verification">Model Instantiation and Calibration Verification<a class="anchor-link" href="#Model-Instantiation-and-Calibration-Verification">¶</a></h2>
+<h2 id="The-values">The values<a class="anchor-link" href="#The-values">¶</a></h2><p>The values are chosen by hand. The share of oil income, 16 percent of output, lies within the range of the oil rents above. Imports in spending at home are set at 45 percent. This is well below the imports in the table, because a large part of those goods leaves the country again.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-07">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8179,46 +8051,31 @@ a.anchor-link {
 <div class="jp-InputPrompt jp-InputArea-prompt">In [3]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="c1"># Instantiate UAE DSGE model</span>
-<span class="n">model_uae</span> <span class="o">=</span> <span class="n">UAEDSGEModel</span><span class="p">()</span>
-<span class="n">model_conv</span> <span class="o">=</span> <span class="n">ConventionalNKModel</span><span class="p">()</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">VALUES</span> <span class="o">=</span> <span class="nb">dict</span><span class="p">(</span><span class="n">beta</span><span class="o">=</span><span class="mf">0.99</span><span class="p">,</span> <span class="n">sigma</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">kappa</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">chi</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span> <span class="n">f</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span> <span class="n">shared</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">fx</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">nu</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span> <span class="n">m</span><span class="o">=</span><span class="mf">0.45</span><span class="p">,</span>
+              <span class="n">eta</span><span class="o">=</span><span class="mf">0.25</span><span class="p">,</span> <span class="n">theta</span><span class="o">=</span><span class="mf">0.6</span><span class="p">,</span> <span class="n">agri</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">s</span><span class="o">=</span><span class="mf">0.16</span><span class="p">,</span> <span class="n">s_food</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">w_food</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">pass_food</span><span class="o">=</span><span class="mf">0.3</span><span class="p">,</span> <span class="n">omega</span><span class="o">=</span><span class="mf">0.5</span><span class="p">,</span>
+              <span class="n">w_energy</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">peg</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span> <span class="n">rho_i</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span> <span class="n">phi_pi</span><span class="o">=</span><span class="mf">1.5</span><span class="p">,</span> <span class="n">phi_y</span><span class="o">=</span><span class="mf">0.125</span><span class="p">,</span> <span class="n">psi</span><span class="o">=</span><span class="mf">0.001</span><span class="p">,</span> <span class="n">rho_g</span><span class="o">=</span><span class="mf">0.85</span><span class="p">,</span>
+              <span class="n">gamma</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span>
+              <span class="n">rho</span><span class="o">=</span><span class="nb">dict</span><span class="p">(</span><span class="n">income</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span> <span class="n">food</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">harvest</span><span class="o">=</span><span class="mf">0.7</span><span class="p">,</span> <span class="n">premium</span><span class="o">=</span><span class="mf">0.8</span><span class="p">,</span> <span class="n">world</span><span class="o">=</span><span class="mf">0.9</span><span class="p">,</span> <span class="n">exports</span><span class="o">=</span><span class="mf">0.85</span><span class="p">,</span>
+                       <span class="n">home</span><span class="o">=</span><span class="mf">0.75</span><span class="p">,</span> <span class="n">productivity</span><span class="o">=</span><span class="mf">0.9</span><span class="p">))</span>
 
-<span class="c1"># Compute steady states</span>
-<span class="n">ss_uae</span> <span class="o">=</span> <span class="n">model_uae</span><span class="o">.</span><span class="n">steady_state</span><span class="p">()</span>
-<span class="n">ss_conv</span> <span class="o">=</span> <span class="n">model_conv</span><span class="o">.</span><span class="n">steady_state</span><span class="p">()</span>
+<span class="n">model</span> <span class="o">=</span> <span class="n">Model</span><span class="p">(</span><span class="n">equations</span><span class="p">,</span> <span class="n">NAMES</span><span class="p">,</span> <span class="n">SHOCKS</span><span class="p">,</span> <span class="n">VALUES</span><span class="p">)</span>       <span class="c1"># fixed payments</span>
+<span class="n">shared</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">changed</span><span class="p">(</span><span class="n">shared</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span>                      <span class="c1"># shared payments</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">m</span> <span class="ow">in</span> <span class="p">((</span><span class="s1">'fixed payments'</span><span class="p">,</span> <span class="n">model</span><span class="p">),</span> <span class="p">(</span><span class="s1">'shared payments'</span><span class="p">,</span> <span class="n">shared</span><span class="p">)):</span>
+    <span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s1">: </span><span class="si">{</span><span class="n">m</span><span class="o">.</span><span class="n">stable_roots</span><span class="si">}</span><span class="s1"> stable roots</span><span class="se">\n</span><span class="s1">    </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">NAMES</span><span class="p">)</span><span class="si">}</span><span class="s1"> variables, error </span><span class="si">{</span><span class="n">m</span><span class="o">.</span><span class="n">error</span><span class="si">:</span><span class="s1">.0e</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span> <span class="o">*</span> <span class="mi">70</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"UAE DSGE Model - Calibration Summary"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span> <span class="o">*</span> <span class="mi">70</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Base Model Parameters:"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Discount factor (beta):           </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'beta'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Intertemporal elasticity (sigma): </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'sigma'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Phillips slope (kappa):           </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'kappa'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Inflation response (phi_pi):      </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'phi_pi'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Output response (phi_y):          </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'phi_y'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Capital share (alpha):            </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'alpha'</span><span class="p">]</span><span class="si">:</span><span class="s2">.3f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">UAE-Specific Parameters:"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Non-oil share of GDP:             </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'non_oil_share'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Oil share of GDP:                 </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'oil_share'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Re-export elasticity (eta):       </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'reexport_elasticity'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Trade openness:                   </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'trade_openness'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  USD peg rate (AED/USD):           </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'peg_exchange_rate'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Islamic banking share:            </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'lambda_if'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  World demand elasticity:          </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'world_demand_elasticity'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">Steady-State Allocations:"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Output (Y):                       </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Non-oil output:                   </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'y_nonoil'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'y_nonoil'</span><span class="p">]</span><span class="o">/</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Oil output:                       </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'y_oil'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2"> (</span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'y_oil'</span><span class="p">]</span><span class="o">/</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'y'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">)"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Consumption (C):                  </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'c'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Investment (I):                   </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'i'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Re-export margin:                 </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'reexport_margin'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Islamic credit:                   </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'islamic_credit'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Conventional credit:              </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'conventional_credit'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Current account surplus:          </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'current_account'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  Foreign reserves:                 </span><span class="si">{</span><span class="n">ss_uae</span><span class="p">[</span><span class="s1">'reserves'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="s2">"="</span> <span class="o">*</span> <span class="mi">70</span><span class="p">)</span>
+<span class="n">rows</span> <span class="o">=</span> <span class="p">[(</span><span class="s1">'Share of income of the payers'</span><span class="p">,</span> <span class="s1">'30%'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Payments for finance, part of their income'</span><span class="p">,</span> <span class="s1">'30%'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Imports in spending at home'</span><span class="p">,</span> <span class="s1">'45%'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Oil income in output'</span><span class="p">,</span> <span class="s1">'16%'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Part of extra income the state spends'</span><span class="p">,</span> <span class="s1">'70%'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Reaction of trade to the real exchange rate'</span><span class="p">,</span> <span class="s1">'0.25'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Reaction of saving to the real rate'</span><span class="p">,</span> <span class="s1">'0.50'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Reaction of prices to output'</span><span class="p">,</span> <span class="s1">'0.05'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Premium per 10</span><span class="si">% o</span><span class="s1">f output of debt, points'</span><span class="p">,</span> <span class="s1">'0.16'</span><span class="p">),</span>
+        <span class="p">(</span><span class="s1">'Exchange rate to the dollar'</span><span class="p">,</span> <span class="s1">'fixed'</span><span class="p">)]</span>
+<span class="n">values_figure</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="p">{</span><span class="s1">'Households that save'</span><span class="p">:</span> <span class="mf">79.0</span><span class="p">,</span> <span class="s1">'Payers, after their payments'</span><span class="p">:</span> <span class="mf">21.0</span><span class="p">},</span>
+              <span class="p">{</span><span class="s1">'Imports in spending at home'</span><span class="p">:</span> <span class="mf">45.0</span><span class="p">,</span> <span class="s1">'Oil income in output'</span><span class="p">:</span> <span class="mf">16.0</span><span class="p">,</span> <span class="s1">'Payments for finance in output'</span><span class="p">:</span> <span class="mf">9.0</span><span class="p">},</span>
+              <span class="s1">'Emirates: the values of the model'</span><span class="p">,</span> <span class="s1">'fig_uae_calibration.png'</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8231,63 +8088,55 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>======================================================================
-UAE DSGE Model - Calibration Summary
-======================================================================
-
-Base Model Parameters:
-  Discount factor (beta):           0.9900
-  Intertemporal elasticity (sigma): 1.00
-  Phillips slope (kappa):           0.0300
-  Inflation response (phi_pi):      1.50
-  Output response (phi_y):          0.50
-  Capital share (alpha):            0.330
-
-UAE-Specific Parameters:
-  Non-oil share of GDP:             88.0%
-  Oil share of GDP:                 12.0%
-  Re-export elasticity (eta):       2.00
-  Trade openness:                   138.2%
-  USD peg rate (AED/USD):           3.6725
-  Islamic banking share:            25.0%
-  World demand elasticity:          2.00
-
-Steady-State Allocations:
-  Output (Y):                       1.0000
-  Non-oil output:                   0.8800 (88.0%)
-  Oil output:                       0.1200 (12.0%)
-  Consumption (C):                  0.7500
-  Investment (I):                   0.2350
-  Re-export margin:                 0.0276
-  Islamic credit:                   1.1752
-  Conventional credit:              3.5255
-  Current account surplus:          0.0890
-  Foreign reserves:                 3.0000
-
-======================================================================
+<pre style="word-break: normal; overflow-wrap: anywhere">fixed payments: 17 stable roots
+    17 variables, error 1e-14
+shared payments: 17 stable roots
+    17 variables, error 1e-14
 </pre>
 </div>
 </div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
+<img width="1620" height="1475" loading="lazy" decoding="async" src="fig_uae_calibration.png" alt="The values of the model of the United Arab Emirates as a table, with bar charts of who spends and of the main ratios." style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-08">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Impulse-Response-Analysis:-Four-Shock-Scenarios">Impulse Response Analysis: Four Shock Scenarios<a class="anchor-link" href="#Impulse-Response-Analysis:-Four-Shock-Scenarios">¶</a></h2><p>Shocks analyzed:</p>
-<ol>
-<li><strong>Oil Price Shock</strong> (-15%): Demand shock due to lower oil revenues</li>
-<li><strong>Regional Demand Shock</strong> (+10%): Positive shock to re-export demand</li>
-<li><strong>US Monetary Tightening</strong> (+100 bps): Fed rate hike transmitted via peg</li>
-<li><strong>Domestic TFP Shock</strong> (+5%): Non-oil sector productivity improvement</li>
-</ol>
+<p>The two lines of numbers above the figure test the solution. The number of stable roots has to equal the number of variables, which means that the model has exactly one solution that settles down. The error is what is left when the solution is put back into the equations.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-09">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="What-happens-after-a-change">What happens after a change<a class="anchor-link" href="#What-happens-after-a-change">¶</a></h2><p>Each figure shows what follows after one change, with nothing else happening. Inflation is measured over four quarters, so a single jump of prices stays in the number for a year and then drops out of it. A rising line in the chart of the exchange rate means a weaker currency. In the tables Q1 is the first quarter, and the peak is the value farthest from zero within five years.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-10">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="The-oil-price-falls-by-15-percent">The oil price falls by 15 percent<a class="anchor-link" href="#The-oil-price-falls-by-15-percent">¶</a></h3><p>Income from abroad falls by 15 percent of 16 percent of output, that is by 2.4 percent of output. In the model the state spends 70 percent of a change in this income, and it does so slowly.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-11">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8295,70 +8144,12 @@ Steady-State Allocations:
 <div class="jp-InputPrompt jp-InputArea-prompt">In [4]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="c1"># Compute impulse responses for 4 shock scenarios</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Computing impulse responses..."</span><span class="p">)</span>
-
-<span class="c1"># Define extra variables function for UAE-specific metrics</span>
-<span class="k">def</span> <span class="nf">uae_extra_vars</span><span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">y_t</span><span class="p">,</span> <span class="n">pi_t</span><span class="p">,</span> <span class="n">pi_e_t</span><span class="p">,</span> <span class="n">shock_val</span><span class="p">):</span>
-    <span class="sd">"""Compute UAE-specific variables."""</span>
-    <span class="n">p</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">params</span>
-    
-    <span class="c1"># Current account response (procyclical)</span>
-    <span class="n">ca</span> <span class="o">=</span> <span class="mf">0.089</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">y_t</span><span class="p">)</span> <span class="o">+</span> <span class="mf">0.01</span> <span class="o">*</span> <span class="n">shock_val</span>
-    
-    <span class="c1"># Reserve dynamics (affected by CA and FX pressures)</span>
-    <span class="n">reserves</span> <span class="o">=</span> <span class="mf">3.0</span> <span class="o">*</span> <span class="p">(</span><span class="mi">1</span> <span class="o">+</span> <span class="n">y_t</span> <span class="o">*</span> <span class="mf">0.1</span><span class="p">)</span> <span class="o">-</span> <span class="mf">0.02</span> <span class="o">*</span> <span class="n">shock_val</span>
-    
-    <span class="c1"># Credit growth (affected by shocks and Islamic finance cushion)</span>
-    <span class="n">if_multiplier</span> <span class="o">=</span> <span class="n">model</span><span class="o">.</span><span class="n">islamic_finance_multiplier</span><span class="p">(</span><span class="kc">True</span><span class="p">,</span> <span class="n">shock_val</span><span class="p">)</span>
-    <span class="n">credit</span> <span class="o">=</span> <span class="n">y_t</span> <span class="o">*</span> <span class="n">if_multiplier</span>
-    
-    <span class="c1"># Real exchange rate (under peg, adjusts through reserves and inflation differential)</span>
-    <span class="n">reer</span> <span class="o">=</span> <span class="n">pi_t</span>  <span class="c1"># Simplification: REER appreciation with inflation</span>
-    
-    <span class="k">return</span> <span class="p">{</span><span class="s1">'current_account'</span><span class="p">:</span> <span class="n">ca</span><span class="p">,</span> <span class="s1">'reserves'</span><span class="p">:</span> <span class="n">reserves</span><span class="p">,</span> <span class="s1">'credit'</span><span class="p">:</span> <span class="n">credit</span><span class="p">,</span> <span class="s1">'reer'</span><span class="p">:</span> <span class="n">reer</span><span class="p">}</span>
-
-<span class="c1"># 1. Oil Price Shock</span>
-<span class="n">irf_oil</span> <span class="o">=</span> <span class="n">compute_impulse_responses</span><span class="p">(</span>
-    <span class="n">model_uae</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="s1">'demand'</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=-</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">persistence</span><span class="o">=</span><span class="mf">0.80</span><span class="p">,</span> <span class="n">extra_vars_fn</span><span class="o">=</span><span class="n">uae_extra_vars</span>
-<span class="p">)</span>
-<span class="n">irf_oil_conv</span> <span class="o">=</span> <span class="n">compute_impulse_responses</span><span class="p">(</span>
-    <span class="n">model_conv</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="s1">'demand'</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=-</span><span class="mf">0.15</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">persistence</span><span class="o">=</span><span class="mf">0.80</span>
-<span class="p">)</span>
-
-<span class="c1"># 2. Regional Demand Shock (Re-export boost)</span>
-<span class="n">irf_demand</span> <span class="o">=</span> <span class="n">compute_impulse_responses</span><span class="p">(</span>
-    <span class="n">model_uae</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="s1">'demand'</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=</span><span class="mf">0.10</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">persistence</span><span class="o">=</span><span class="mf">0.85</span><span class="p">,</span> <span class="n">extra_vars_fn</span><span class="o">=</span><span class="n">uae_extra_vars</span>
-<span class="p">)</span>
-<span class="n">irf_demand_conv</span> <span class="o">=</span> <span class="n">compute_impulse_responses</span><span class="p">(</span>
-    <span class="n">model_conv</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="s1">'demand'</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=</span><span class="mf">0.10</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">persistence</span><span class="o">=</span><span class="mf">0.85</span>
-<span class="p">)</span>
-
-<span class="c1"># 3. US Monetary Shock (Fed rate hike transmitted via peg)</span>
-<span class="n">irf_us_mp</span> <span class="o">=</span> <span class="n">compute_impulse_responses</span><span class="p">(</span>
-    <span class="n">model_uae</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="s1">'monetary'</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">persistence</span><span class="o">=</span><span class="mf">0.92</span><span class="p">,</span> <span class="n">extra_vars_fn</span><span class="o">=</span><span class="n">uae_extra_vars</span>
-<span class="p">)</span>
-<span class="n">irf_us_mp_conv</span> <span class="o">=</span> <span class="n">compute_impulse_responses</span><span class="p">(</span>
-    <span class="n">model_conv</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="s1">'monetary'</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=</span><span class="mf">0.01</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">persistence</span><span class="o">=</span><span class="mf">0.92</span>
-<span class="p">)</span>
-
-<span class="c1"># 4. TFP Shock</span>
-<span class="n">irf_tfp</span> <span class="o">=</span> <span class="n">compute_impulse_responses</span><span class="p">(</span>
-    <span class="n">model_uae</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="s1">'supply'</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">persistence</span><span class="o">=</span><span class="mf">0.95</span><span class="p">,</span> <span class="n">extra_vars_fn</span><span class="o">=</span><span class="n">uae_extra_vars</span>
-<span class="p">)</span>
-<span class="n">irf_tfp_conv</span> <span class="o">=</span> <span class="n">compute_impulse_responses</span><span class="p">(</span>
-    <span class="n">model_conv</span><span class="p">,</span> <span class="n">shock_type</span><span class="o">=</span><span class="s1">'supply'</span><span class="p">,</span> <span class="n">shock_size</span><span class="o">=</span><span class="mf">0.05</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">persistence</span><span class="o">=</span><span class="mf">0.95</span>
-<span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"IRF computation complete. Generated </span><span class="si">{</span><span class="mi">4</span><span class="si">}</span><span class="s2"> shock scenarios."</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Direct effect: </span><span class="si">{</span><span class="n">VALUES</span><span class="p">[</span><span class="s1">'s'</span><span class="p">]</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">15</span><span class="si">:</span><span class="s2">g</span><span class="si">}</span><span class="s2"> percent of output</span><span class="se">\n</span><span class="s2">"</span><span class="p">)</span>
+<span class="n">paths</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'fixed currency'</span><span class="p">:</span> <span class="n">model</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'income'</span><span class="p">,</span> <span class="o">-</span><span class="mi">15</span><span class="p">),</span>
+         <span class="s1">'floating currency'</span><span class="p">:</span> <span class="n">model</span><span class="o">.</span><span class="n">changed</span><span class="p">(</span><span class="n">peg</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'income'</span><span class="p">,</span> <span class="o">-</span><span class="mi">15</span><span class="p">)}</span>
+<span class="n">response_figure</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="s1">'Emirates: the oil price falls by 15 percent'</span><span class="p">,</span>
+                <span class="s1">'fig_uae_irfs_oil.png'</span><span class="p">)</span>
+<span class="n">response_table</span><span class="p">(</span><span class="n">paths</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8371,25 +8162,60 @@ Steady-State Allocations:
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Computing impulse responses...
-IRF computation complete. Generated 4 shock scenarios.
+<pre style="word-break: normal; overflow-wrap: anywhere">Direct effect: 2.4 percent of output
+
+</pre>
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
+<img width="1620" height="1296" loading="lazy" decoding="async" src="fig_uae_irfs_oil.png" alt="Four charts for the model of the Emirates after a fall of the oil price by 15 percent: output, inflation, policy rate and exchange rate, with a fixed and with a floating currency." style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
+<pre style="word-break: normal; overflow-wrap: anywhere; font-size: min(var(--jp-code-font-size), max(9px, calc((100vw - 32px) / 25.4)))">fixed currency
+                   Q1     Q4     Q8   peak
+output          -0.34  -0.41  -0.32  -0.41
+inflation       -0.11  -0.37  -0.21  -0.37
+policy rate      0.01   0.03   0.04   0.04
+exchange rate    0.00   0.00   0.00   0.00
+floating currency
+                   Q1     Q4     Q8   peak
+output           0.04  -0.07  -0.09  -0.09
+inflation        0.22   0.19  -0.11   0.22
+policy rate      0.41   0.07  -0.15   0.41
+exchange rate    0.93   1.14   1.08   1.15
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-12">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Visualization:-Calibration-Summary-Figure">Visualization: Calibration Summary Figure<a class="anchor-link" href="#Visualization:-Calibration-Summary-Figure">¶</a></h2>
+<p>With the fixed currency output falls by 0.34 percent in the first quarter and by 0.41 percent at most. The state spreads the loss over several years. Prices at home have to fall behind prices abroad before other goods sell better: inflation is up to 0.37 points lower. With a floating currency the dirham would lose 1.15 percent. Dearer imports would raise inflation by 0.22 points, and output would hardly change.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-13">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="The-rate-in-the-United-States-rises-by-one-point">The rate in the United States rises by one point<a class="anchor-link" href="#The-rate-in-the-United-States-rises-by-one-point">¶</a></h3><p>One point a year is 0.25 points a quarter. The rate abroad comes down again slowly.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-14">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8397,28 +8223,11 @@ IRF computation complete. Generated 4 shock scenarios.
 <div class="jp-InputPrompt jp-InputArea-prompt">In [5]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="c1"># Create calibration summary figure</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Generating fig_uae_calibration.png..."</span><span class="p">)</span>
-
-<span class="c1"># UAE-specific calibration details for display</span>
-<span class="n">uae_specific_params</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="p">(</span><span class="s1">'Non-oil GDP share'</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'non_oil_share'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">'Trade openness'</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'trade_openness'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">'Re-export elasticity'</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'reexport_elasticity'</span><span class="p">]</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">"</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">'USD peg (AED/USD)'</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'peg_exchange_rate'</span><span class="p">]</span><span class="si">:</span><span class="s2">.4f</span><span class="si">}</span><span class="s2">"</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">'Islamic banking share'</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'lambda_if'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">),</span>
-    <span class="p">(</span><span class="s1">'Reserve threshold'</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'reserve_threshold'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1%</span><span class="si">}</span><span class="s2">"</span><span class="p">),</span>
-<span class="p">]</span>
-
-<span class="n">fig</span> <span class="o">=</span> <span class="n">plot_calibration_summary</span><span class="p">(</span>
-    <span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">,</span> <span class="n">ss_uae</span><span class="p">,</span> 
-    <span class="n">country_name</span><span class="o">=</span><span class="s1">'UAE'</span><span class="p">,</span>
-    <span class="n">country_specifics</span><span class="o">=</span><span class="n">uae_specific_params</span><span class="p">,</span>
-    <span class="n">filename</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">fig_dir</span><span class="p">,</span> <span class="s1">'fig_uae_calibration.png'</span><span class="p">),</span>
-    <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mi">8</span><span class="p">)</span>
-<span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Saved: </span><span class="si">{</span><span class="n">fig_dir</span><span class="si">}</span><span class="s2">/fig_uae_calibration.png"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">paths</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'fixed currency'</span><span class="p">:</span> <span class="n">model</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'world'</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">),</span>
+         <span class="s1">'floating currency'</span><span class="p">:</span> <span class="n">model</span><span class="o">.</span><span class="n">changed</span><span class="p">(</span><span class="n">peg</span><span class="o">=</span><span class="kc">False</span><span class="p">)</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'world'</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">)}</span>
+<span class="n">response_figure</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="s1">'Emirates: the rate in the United States rises by one point'</span><span class="p">,</span>
+                <span class="s1">'fig_uae_irfs_usmp.png'</span><span class="p">)</span>
+<span class="n">response_table</span><span class="p">(</span><span class="n">paths</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8430,38 +8239,53 @@ IRF computation complete. Generated 4 shock scenarios.
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Generating fig_uae_calibration.png...
-</pre>
-<div style="text-align:center; margin: 1.5rem 0;">
-  <img src="fig_uae_calibration.png" alt="fig_uae_calibration.png" style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
-</div>
+<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
+<img width="1620" height="1296" loading="lazy" decoding="async" src="fig_uae_irfs_usmp.png" alt="Four charts for the model of the Emirates after a rise of the interest rate in the United States by one point: output, inflation, policy rate and exchange rate, with a fixed and with a floating currency." style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
 </div>
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved: fig_uae_calibration.png
+<pre style="word-break: normal; overflow-wrap: anywhere; font-size: min(var(--jp-code-font-size), max(9px, calc((100vw - 32px) / 25.4)))">fixed currency
+                   Q1     Q4     Q8   peak
+output          -0.50  -0.26  -0.09  -0.50
+inflation       -0.05  -0.13  -0.01  -0.13
+policy rate      1.00   0.72   0.47   1.00
+exchange rate    0.00   0.00   0.00   0.00
+floating currency
+                   Q1     Q4     Q8   peak
+output           0.18   0.18   0.14   0.19
+inflation        0.51   0.65   0.11   0.65
+policy rate      0.94   0.57   0.32   0.94
+exchange rate    1.64   1.56   1.40   1.64
 </pre>
-<div style="text-align:center; margin: 1.5rem 0;">
-  <img src="fig_uae_calibration.png" alt="fig_uae_calibration.png" style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
 </div>
 </div>
 </div>
 </div>
 </div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-15">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Visualization:-Impulse-Response-Functions">Visualization: Impulse Response Functions<a class="anchor-link" href="#Visualization:-Impulse-Response-Functions">¶</a></h2>
+<p>With the fixed currency the rate at home follows in full. Output falls by 0.50 percent, and inflation is up to 0.13 points lower. With a floating currency the dirham would lose 1.64 percent instead. Exports would gain, imports would become dearer, and output would rise by 0.18 percent.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-16">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="The-world-buys-10-percent-more">The world buys 10 percent more<a class="anchor-link" href="#The-world-buys-10-percent-more">¶</a></h3><p>The part of exports that is earned at home, without oil, is taken as 20 percent of output. Ten percent more demand is then 2 percent of output.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-17">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8469,27 +8293,12 @@ IRF computation complete. Generated 4 shock scenarios.
 <div class="jp-InputPrompt jp-InputArea-prompt">In [6]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="c1"># Plot IRFs for Oil Price Shock</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Generating fig_uae_irfs.png..."</span><span class="p">)</span>
-
-<span class="n">var_configs</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="p">{</span><span class="s1">'key'</span><span class="p">:</span> <span class="s1">'output'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">:</span> <span class="s1">'Output Gap'</span><span class="p">,</span> <span class="s1">'color'</span><span class="p">:</span> <span class="n">COLORS</span><span class="p">[</span><span class="s1">'primary'</span><span class="p">],</span> <span class="s1">'unit'</span><span class="p">:</span> <span class="s1">'</span><span class="si">% d</span><span class="s1">ev.'</span><span class="p">},</span>
-    <span class="p">{</span><span class="s1">'key'</span><span class="p">:</span> <span class="s1">'inflation'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">:</span> <span class="s1">'Inflation'</span><span class="p">,</span> <span class="s1">'color'</span><span class="p">:</span> <span class="n">COLORS</span><span class="p">[</span><span class="s1">'orange'</span><span class="p">],</span> <span class="s1">'unit'</span><span class="p">:</span> <span class="s1">'</span><span class="si">% d</span><span class="s1">ev.'</span><span class="p">},</span>
-    <span class="p">{</span><span class="s1">'key'</span><span class="p">:</span> <span class="s1">'profit_rate'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">:</span> <span class="s1">'Policy Rate (Profit Rate)'</span><span class="p">,</span> <span class="s1">'color'</span><span class="p">:</span> <span class="n">COLORS</span><span class="p">[</span><span class="s1">'blue'</span><span class="p">],</span> <span class="s1">'unit'</span><span class="p">:</span> <span class="s1">'</span><span class="si">% d</span><span class="s1">ev.'</span><span class="p">},</span>
-    <span class="p">{</span><span class="s1">'key'</span><span class="p">:</span> <span class="s1">'current_account'</span><span class="p">,</span> <span class="s1">'label'</span><span class="p">:</span> <span class="s1">'Current Account'</span><span class="p">,</span> <span class="s1">'color'</span><span class="p">:</span> <span class="n">COLORS</span><span class="p">[</span><span class="s1">'teal'</span><span class="p">],</span> <span class="s1">'unit'</span><span class="p">:</span> <span class="s1">'</span><span class="si">% d</span><span class="s1">ev.'</span><span class="p">},</span>
-<span class="p">]</span>
-
-<span class="n">fig_oil</span> <span class="o">=</span> <span class="n">plot_irf_panel</span><span class="p">(</span>
-    <span class="n">irf_oil</span><span class="p">,</span> <span class="n">var_configs</span><span class="p">,</span>
-    <span class="n">shock_label</span><span class="o">=</span><span class="s1">'Oil Price Shock (-15%)'</span><span class="p">,</span>
-    <span class="n">country_name</span><span class="o">=</span><span class="s1">'UAE'</span><span class="p">,</span>
-    <span class="n">filename</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">fig_dir</span><span class="p">,</span> <span class="s1">'fig_uae_irfs_oil.png'</span><span class="p">),</span>
-    <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span>
-    <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">irf_conventional</span><span class="o">=</span><span class="n">irf_oil_conv</span>
-<span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Saved: </span><span class="si">{</span><span class="n">fig_dir</span><span class="si">}</span><span class="s2">/fig_uae_irfs_oil.png"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Direct effect: </span><span class="si">{</span><span class="mf">0.20</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="mi">10</span><span class="si">:</span><span class="s1">g</span><span class="si">}</span><span class="s1"> percent of output</span><span class="se">\n</span><span class="s1">'</span><span class="p">)</span>
+<span class="n">paths</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'fixed payments'</span><span class="p">:</span> <span class="n">model</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'exports'</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span>
+         <span class="s1">'shared payments'</span><span class="p">:</span> <span class="n">shared</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'exports'</span><span class="p">,</span> <span class="mi">2</span><span class="p">)}</span>
+<span class="n">response_figure</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="s1">'Emirates: foreign demand rises by 10 percent'</span><span class="p">,</span>
+                <span class="s1">'fig_uae_irfs_demand.png'</span><span class="p">,</span> <span class="n">variables</span><span class="o">=</span><span class="p">(</span><span class="s1">'output'</span><span class="p">,</span> <span class="s1">'inflation'</span><span class="p">,</span> <span class="s1">'real exchange'</span><span class="p">,</span> <span class="s1">'foreign debt'</span><span class="p">))</span>
+<span class="n">response_table</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="n">variables</span><span class="o">=</span><span class="p">(</span><span class="s1">'output'</span><span class="p">,</span> <span class="s1">'inflation'</span><span class="p">,</span> <span class="s1">'real exchange'</span><span class="p">,</span> <span class="s1">'foreign debt'</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8502,34 +8311,60 @@ IRF computation complete. Generated 4 shock scenarios.
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Generating fig_uae_irfs.png...
+<pre style="word-break: normal; overflow-wrap: anywhere">Direct effect: 2 percent of output
+
 </pre>
 </div>
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
+<img width="1620" height="1296" loading="lazy" decoding="async" src="fig_uae_irfs_demand.png" alt="Four charts for the model of the Emirates after a rise of foreign demand by 10 percent: output, inflation, real exchange rate and net foreign debt, with fixed and with shared payments for finance." style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved: fig_uae_irfs_oil.png
+<pre style="word-break: normal; overflow-wrap: anywhere; font-size: min(var(--jp-code-font-size), max(9px, calc((100vw - 32px) / 25.4)))">fixed payments
+                   Q1     Q4     Q8   peak
+output           2.39   1.15   0.37   2.39
+inflation        0.24   0.63   0.10   0.63
+real exchange   -0.44  -1.14  -1.31  -1.32
+foreign debt    -0.37  -1.13  -1.61  -1.82
+shared payments
+                   Q1     Q4     Q8   peak
+output           2.27   1.11   0.36   2.27
+inflation        0.23   0.61   0.10   0.61
+real exchange   -0.42  -1.11  -1.30  -1.30
+foreign debt    -0.40  -1.20  -1.71  -1.92
 </pre>
-<div style="text-align:center; margin: 1.5rem 0;">
-  <img src="fig_uae_irfs_oil.png" alt="fig_uae_irfs_oil.png" style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
 </div>
 </div>
 </div>
 </div>
 </div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-18">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Business-Cycle-Simulation:-Islamic-vs-Conventional-Banking">Business Cycle Simulation: Islamic vs Conventional Banking<a class="anchor-link" href="#Business-Cycle-Simulation:-Islamic-vs-Conventional-Banking">¶</a></h2>
+<p>Output rises by 2.39 percent with fixed payments and by 2.27 percent with shared payments. Prices at home rise too, by up to 0.63 points within a year. This makes home goods dearer for buyers abroad: the real exchange rate falls by up to 1.32 percent, and the upswing fades. The country saves a part of the additional income, and its net foreign debt becomes up to 1.82 percent of a year's output lower.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-19">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h3 id="Productivity-grows-by-5-percent">Productivity grows by 5 percent<a class="anchor-link" href="#Productivity-grows-by-5-percent">¶</a></h3><p>The same work now yields 5 percent more goods. The gain fades slowly.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-20">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8537,38 +8372,11 @@ IRF computation complete. Generated 4 shock scenarios.
 <div class="jp-InputPrompt jp-InputArea-prompt">In [7]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="c1"># Simulate business cycles with crisis event</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Simulating business cycles..."</span><span class="p">)</span>
-
-<span class="n">bc_uae</span> <span class="o">=</span> <span class="n">simulate_business_cycle</span><span class="p">(</span>
-    <span class="n">model_uae</span><span class="p">,</span> 
-    <span class="n">n_periods</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span> 
-    <span class="n">crisis_period</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> 
-    <span class="n">crisis_size</span><span class="o">=-</span><span class="mf">0.15</span><span class="p">,</span>
-    <span class="n">seed</span><span class="o">=</span><span class="mi">42</span><span class="p">,</span>
-    <span class="n">extra_vars_fn</span><span class="o">=</span><span class="n">uae_extra_vars</span>
-<span class="p">)</span>
-
-<span class="n">bc_conv</span> <span class="o">=</span> <span class="n">simulate_business_cycle</span><span class="p">(</span>
-    <span class="n">model_conv</span><span class="p">,</span>
-    <span class="n">n_periods</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span>
-    <span class="n">crisis_period</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span>
-    <span class="n">crisis_size</span><span class="o">=-</span><span class="mf">0.15</span><span class="p">,</span>
-    <span class="n">seed</span><span class="o">=</span><span class="mi">42</span>
-<span class="p">)</span>
-
-<span class="c1"># Plot business cycle comparison</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Generating fig_uae_business_cycles.png..."</span><span class="p">)</span>
-
-<span class="n">fig_bc</span> <span class="o">=</span> <span class="n">plot_business_cycles</span><span class="p">(</span>
-    <span class="n">bc_uae</span><span class="p">,</span> <span class="n">bc_conv</span><span class="p">,</span>
-    <span class="n">country_name</span><span class="o">=</span><span class="s1">'UAE'</span><span class="p">,</span>
-    <span class="n">crisis_period</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span>
-    <span class="n">filename</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">fig_dir</span><span class="p">,</span> <span class="s1">'fig_uae_business_cycles.png'</span><span class="p">),</span>
-    <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mi">10</span><span class="p">)</span>
-<span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Saved: </span><span class="si">{</span><span class="n">fig_dir</span><span class="si">}</span><span class="s2">/fig_uae_business_cycles.png"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">paths</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'fixed payments'</span><span class="p">:</span> <span class="n">model</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'productivity'</span><span class="p">,</span> <span class="mi">5</span><span class="p">),</span>
+         <span class="s1">'shared payments'</span><span class="p">:</span> <span class="n">shared</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'productivity'</span><span class="p">,</span> <span class="mi">5</span><span class="p">)}</span>
+<span class="n">response_figure</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="s1">'Emirates: productivity grows by 5 percent'</span><span class="p">,</span>
+                <span class="s1">'fig_uae_irfs_tfp.png'</span><span class="p">,</span> <span class="n">variables</span><span class="o">=</span><span class="p">(</span><span class="s1">'output'</span><span class="p">,</span> <span class="s1">'inflation'</span><span class="p">,</span> <span class="s1">'real exchange'</span><span class="p">,</span> <span class="s1">'foreign debt'</span><span class="p">))</span>
+<span class="n">response_table</span><span class="p">(</span><span class="n">paths</span><span class="p">,</span> <span class="n">variables</span><span class="o">=</span><span class="p">(</span><span class="s1">'output'</span><span class="p">,</span> <span class="s1">'inflation'</span><span class="p">,</span> <span class="s1">'real exchange'</span><span class="p">,</span> <span class="s1">'foreign debt'</span><span class="p">))</span>
 </pre></div>
 </div>
 </div>
@@ -8580,39 +8388,53 @@ IRF computation complete. Generated 4 shock scenarios.
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
-<div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Simulating business cycles...
-Generating fig_uae_business_cycles.png...
-</pre>
-<div style="text-align:center; margin: 1.5rem 0;">
-  <img src="fig_uae_business_cycles.png" alt="fig_uae_business_cycles.png" style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
-</div>
+<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
+<img width="1620" height="1296" loading="lazy" decoding="async" src="fig_uae_irfs_tfp.png" alt="Four charts for the model of the Emirates after a rise of productivity by 5 percent: output, inflation, real exchange rate and net foreign debt, with fixed and with shared payments for finance." style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
 </div>
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Saved: fig_uae_business_cycles.png
+<pre style="word-break: normal; overflow-wrap: anywhere; font-size: min(var(--jp-code-font-size), max(9px, calc((100vw - 32px) / 25.4)))">fixed payments
+                   Q1     Q4     Q8   peak
+output           0.51   1.21   1.44   1.44
+inflation       -0.50  -1.38  -0.28  -1.38
+real exchange    0.92   2.51   3.02   3.02
+foreign debt     0.00  -0.08  -0.27  -0.74
+shared payments
+                   Q1     Q4     Q8   peak
+output           0.51   1.19   1.41   1.41
+inflation       -0.51  -1.40  -0.30  -1.40
+real exchange    0.93   2.55   3.09   3.09
+foreign debt     0.00  -0.10  -0.34  -0.94
 </pre>
-<div style="text-align:center; margin: 1.5rem 0;">
-  <img src="fig_uae_business_cycles.png" alt="fig_uae_business_cycles.png" style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
 </div>
 </div>
 </div>
 </div>
 </div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-21">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Sensitivity-Analysis:-Parameter-Tornado-Chart">Sensitivity Analysis: Parameter Tornado Chart<a class="anchor-link" href="#Sensitivity-Analysis:-Parameter-Tornado-Chart">¶</a></h2>
+<p>Output rises by only 0.51 percent at first and by 1.44 percent at most. The additional goods need buyers, and buyers come when prices fall. Prices change slowly, and the currency is fixed. Inflation is up to 1.38 points lower, and home goods become up to 3.02 percent cheaper compared with foreign goods.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-22">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="Fixed-and-shared-payments-side-by-side">Fixed and shared payments side by side<a class="anchor-link" href="#Fixed-and-shared-payments-side-by-side">¶</a></h2><p>The table compares output in the first quarter in both versions of the model. The last column shows how much smaller the reaction is with shared payments, where output reacts by more than 0.1 percent.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-23">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8620,29 +8442,15 @@ Generating fig_uae_business_cycles.png...
 <div class="jp-InputPrompt jp-InputArea-prompt">In [8]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="c1"># Parameter sensitivity analysis</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Generating fig_uae_sensitivity.png..."</span><span class="p">)</span>
-
-<span class="n">param_names</span> <span class="o">=</span> <span class="p">[</span><span class="s1">'non_oil_share'</span><span class="p">,</span> <span class="s1">'reexport_elasticity'</span><span class="p">,</span> <span class="s1">'lambda_if'</span><span class="p">,</span> <span class="s1">'kappa'</span><span class="p">]</span>
-<span class="n">param_ranges</span> <span class="o">=</span> <span class="p">[</span>
-    <span class="p">(</span><span class="mf">0.80</span><span class="p">,</span> <span class="mf">0.95</span><span class="p">),</span>  <span class="c1"># Non-oil share range</span>
-    <span class="p">(</span><span class="mf">1.5</span><span class="p">,</span> <span class="mf">2.5</span><span class="p">),</span>    <span class="c1"># Re-export elasticity range</span>
-    <span class="p">(</span><span class="mf">0.15</span><span class="p">,</span> <span class="mf">0.35</span><span class="p">),</span>  <span class="c1"># Islamic banking share range</span>
-    <span class="p">(</span><span class="mf">0.02</span><span class="p">,</span> <span class="mf">0.04</span><span class="p">),</span>  <span class="c1"># Phillips slope range</span>
-<span class="p">]</span>
-
-<span class="n">fig_sens</span> <span class="o">=</span> <span class="n">plot_sensitivity_tornado</span><span class="p">(</span>
-    <span class="n">model_uae</span><span class="p">,</span> 
-    <span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">,</span>
-    <span class="n">target_var</span><span class="o">=</span><span class="s1">'y'</span><span class="p">,</span>
-    <span class="n">param_names</span><span class="o">=</span><span class="n">param_names</span><span class="p">,</span>
-    <span class="n">param_ranges</span><span class="o">=</span><span class="n">param_ranges</span><span class="p">,</span>
-    <span class="n">country_name</span><span class="o">=</span><span class="s1">'UAE'</span><span class="p">,</span>
-    <span class="n">filename</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">fig_dir</span><span class="p">,</span> <span class="s1">'fig_uae_sensitivity.png'</span><span class="p">),</span>
-    <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">10</span><span class="p">,</span> <span class="mi">6</span><span class="p">)</span>
-<span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"Saved: </span><span class="si">{</span><span class="n">fig_dir</span><span class="si">}</span><span class="s2">/fig_uae_sensitivity.png"</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">CHANGES</span> <span class="o">=</span> <span class="p">[(</span><span class="s1">'Oil price -15%'</span><span class="p">,</span> <span class="s1">'income'</span><span class="p">,</span> <span class="o">-</span><span class="mi">15</span><span class="p">),</span>
+           <span class="p">(</span><span class="s1">'US rate +1 point'</span><span class="p">,</span> <span class="s1">'world'</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">),</span>
+           <span class="p">(</span><span class="s1">'Foreign demand +10%'</span><span class="p">,</span> <span class="s1">'exports'</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span>
+           <span class="p">(</span><span class="s1">'Productivity +5%'</span><span class="p">,</span> <span class="s1">'productivity'</span><span class="p">,</span> <span class="mi">5</span><span class="p">)]</span>
+<span class="n">rows</span> <span class="o">=</span> <span class="p">[]</span>
+<span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">shock</span><span class="p">,</span> <span class="n">size</span> <span class="ow">in</span> <span class="n">CHANGES</span><span class="p">:</span>
+    <span class="n">a</span><span class="p">,</span> <span class="n">b</span> <span class="o">=</span> <span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="n">shock</span><span class="p">,</span> <span class="n">size</span><span class="p">)[</span><span class="s1">'output'</span><span class="p">][</span><span class="mi">0</span><span class="p">]</span> <span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="p">(</span><span class="n">model</span><span class="p">,</span> <span class="n">shared</span><span class="p">))</span>
+    <span class="n">rows</span><span class="o">.</span><span class="n">append</span><span class="p">([</span><span class="n">name</span><span class="p">,</span> <span class="n">a</span><span class="p">,</span> <span class="n">b</span><span class="p">,</span> <span class="sa">f</span><span class="s1">'</span><span class="si">{</span><span class="mi">100</span><span class="w"> </span><span class="o">*</span><span class="w"> </span><span class="p">(</span><span class="mi">1</span><span class="w"> </span><span class="o">-</span><span class="w"> </span><span class="n">b</span><span class="w"> </span><span class="o">/</span><span class="w"> </span><span class="n">a</span><span class="p">)</span><span class="si">:</span><span class="s1">.0f</span><span class="si">}</span><span class="s1">%'</span> <span class="k">if</span> <span class="nb">abs</span><span class="p">(</span><span class="n">a</span><span class="p">)</span> <span class="o">&gt;</span> <span class="mf">0.1</span> <span class="k">else</span> <span class="s1">''</span><span class="p">])</span>
+<span class="n">table</span><span class="p">([</span><span class="s1">'fixed'</span><span class="p">,</span> <span class="s1">'shared'</span><span class="p">,</span> <span class="s1">'less'</span><span class="p">],</span> <span class="n">rows</span><span class="p">,</span> <span class="n">first</span><span class="o">=</span><span class="mi">21</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">7</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8655,28 +8463,39 @@ Generating fig_uae_business_cycles.png...
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Generating fig_uae_sensitivity.png...
-Saved: fig_uae_sensitivity.png
+<pre style="word-break: normal; overflow-wrap: anywhere; font-size: min(var(--jp-code-font-size), max(9px, calc((100vw - 32px) / 25.4)))">                       fixed shared   less
+Oil price -15%         -0.34  -0.33     4%
+US rate +1 point       -0.50  -0.48     5%
+Foreign demand +10%     2.39   2.27     5%
+Productivity +5%        0.51   0.51    -1%
 </pre>
-<div style="text-align:center; margin: 1.5rem 0;">
-  <img src="fig_uae_sensitivity.png" alt="fig_uae_sensitivity.png" style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
 </div>
 </div>
 </div>
 </div>
 </div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-24">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Summary-Statistics-and-Key-Findings">Summary Statistics and Key Findings<a class="anchor-link" href="#Summary-Statistics-and-Key-Findings">¶</a></h2>
+<p>With shared payments the reaction of output is smaller by up to 5 percent of its size, and in some rows there is no difference. The reason lies in the assumptions. The payers spend all they have left, while the households that receive the payments spread their spending over time. When payments fall together with income, the payers cut their spending less. The same mechanism makes good times weaker. The table shows what follows from these assumptions. It is no evidence that one system works better than the other.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-25">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="Ups-and-downs-with-a-crisis">Ups and downs with a crisis<a class="anchor-link" href="#Ups-and-downs-with-a-crisis">¶</a></h2><p>Here the model receives a new random change of every kind in each quarter. The sizes of the changes are chosen by hand and then multiplied by one number, so that growth in the model varies as much as in the data of the World Bank for 2000 to 2025. In quarter 41 comes a crisis: the oil price falls by half, and foreign demand falls by 10 percent. Nobody in the model knows the changes beforehand. Both lines receive the same changes.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-26">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8684,69 +8503,26 @@ Saved: fig_uae_sensitivity.png
 <div class="jp-InputPrompt jp-InputArea-prompt">In [9]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="c1"># Compute and display key statistics</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="s2">"="</span> <span class="o">*</span> <span class="mi">70</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"KEY FINDINGS: UAE DSGE MODEL ANALYSIS"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="s2">"="</span> <span class="o">*</span> <span class="mi">70</span><span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="n">sizes</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'income'</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span> <span class="s1">'premium'</span><span class="p">:</span> <span class="mf">0.2</span><span class="p">,</span> <span class="s1">'world'</span><span class="p">:</span> <span class="mf">0.12</span><span class="p">,</span> <span class="s1">'exports'</span><span class="p">:</span> <span class="mf">0.6</span><span class="p">,</span> <span class="s1">'home'</span><span class="p">:</span> <span class="mf">1.0</span><span class="p">,</span> <span class="s1">'productivity'</span><span class="p">:</span> <span class="mf">0.7</span><span class="p">,</span> <span class="s1">'state'</span><span class="p">:</span> <span class="mf">0.2</span><span class="p">}</span>
+<span class="n">factor</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">std</span><span class="p">(</span><span class="n">GROWTH</span><span class="p">,</span> <span class="n">ddof</span><span class="o">=</span><span class="mi">1</span><span class="p">)</span> <span class="o">/</span> <span class="n">model</span><span class="o">.</span><span class="n">growth_spread</span><span class="p">(</span><span class="n">sizes</span><span class="p">)</span>
+<span class="n">sizes</span> <span class="o">=</span> <span class="p">{</span><span class="n">name</span><span class="p">:</span> <span class="n">factor</span> <span class="o">*</span> <span class="n">size</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">size</span> <span class="ow">in</span> <span class="n">sizes</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+<span class="n">crisis</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'income'</span><span class="p">:</span> <span class="o">-</span><span class="mi">50</span><span class="p">,</span> <span class="s1">'exports'</span><span class="p">:</span> <span class="o">-</span><span class="mi">2</span><span class="p">}</span>
+<span class="n">draws</span> <span class="o">=</span> <span class="n">draw</span><span class="p">(</span><span class="n">SHOCKS</span><span class="p">,</span> <span class="n">sizes</span><span class="p">,</span> <span class="n">periods</span><span class="o">=</span><span class="mi">100</span><span class="p">,</span> <span class="n">crisis</span><span class="o">=</span><span class="p">(</span><span class="mi">40</span><span class="p">,</span> <span class="n">crisis</span><span class="p">))</span>
 
-<span class="c1"># Oil price shock impact</span>
-<span class="n">oil_shock_max_output</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">irf_oil</span><span class="p">[</span><span class="s1">'output'</span><span class="p">])</span>
-<span class="n">oil_shock_max_inflation</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">abs</span><span class="p">(</span><span class="n">irf_oil</span><span class="p">[</span><span class="s1">'inflation'</span><span class="p">]))</span>
-<span class="n">oil_shock_max_current_account</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">irf_oil</span><span class="p">[</span><span class="s1">'current_account'</span><span class="p">])</span>
+<span class="n">versions</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'fixed payments'</span><span class="p">:</span> <span class="n">model</span><span class="p">,</span> <span class="s1">'shared payments'</span><span class="p">:</span> <span class="n">shared</span><span class="p">}</span>
+<span class="n">cycle_figure</span><span class="p">({</span><span class="n">name</span><span class="p">:</span> <span class="n">m</span><span class="o">.</span><span class="n">simulate</span><span class="p">(</span><span class="n">draws</span><span class="p">)</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">versions</span><span class="o">.</span><span class="n">items</span><span class="p">()},</span>
+             <span class="s1">'Emirates: 100 simulated quarters with a crisis'</span><span class="p">,</span> <span class="n">crisis</span><span class="o">=</span><span class="mi">40</span><span class="p">,</span> <span class="n">name</span><span class="o">=</span><span class="s1">'fig_uae_business_cycles.png'</span><span class="p">,</span>
+             <span class="n">variables</span><span class="o">=</span><span class="p">(</span><span class="s1">'output'</span><span class="p">,</span> <span class="s1">'inflation'</span><span class="p">,</span> <span class="s1">'policy rate'</span><span class="p">,</span> <span class="s1">'foreign debt'</span><span class="p">))</span>
 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">1. OIL PRICE SHOCK (-15% shock):"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Peak output decline:              </span><span class="si">{</span><span class="n">oil_shock_max_output</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Max inflation impact:             </span><span class="si">{</span><span class="n">oil_shock_max_inflation</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Current account deterioration:    </span><span class="si">{</span><span class="n">oil_shock_max_current_account</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Islamic vs Conv. stability:       </span><span class="si">{</span><span class="p">(</span><span class="n">irf_oil</span><span class="p">[</span><span class="s1">'output'</span><span class="p">][</span><span class="mi">5</span><span class="p">]</span> <span class="o">-</span> <span class="n">irf_oil_conv</span><span class="p">[</span><span class="s1">'output'</span><span class="p">][</span><span class="mi">5</span><span class="p">])</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">% less volatile"</span><span class="p">)</span>
-
-<span class="c1"># Regional demand shock</span>
-<span class="n">regional_max_output</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">irf_demand</span><span class="p">[</span><span class="s1">'output'</span><span class="p">])</span>
-<span class="n">regional_inflation</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">irf_demand</span><span class="p">[</span><span class="s1">'inflation'</span><span class="p">])</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">2. REGIONAL DEMAND SHOCK (+10% shock, re-export boost):"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Peak output expansion:            </span><span class="si">{</span><span class="n">regional_max_output</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Inflation response:               </span><span class="si">{</span><span class="n">regional_inflation</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Current account improvement:      </span><span class="si">{</span><span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">irf_demand</span><span class="p">[</span><span class="s1">'current_account'</span><span class="p">])</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-
-<span class="c1"># US monetary shock transmission</span>
-<span class="n">us_mp_output</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">irf_us_mp</span><span class="p">[</span><span class="s1">'output'</span><span class="p">])</span>
-<span class="n">us_mp_inflation</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">irf_us_mp</span><span class="p">[</span><span class="s1">'inflation'</span><span class="p">])</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">3. US MONETARY TIGHTENING (+100 bps, transmitted via peg):"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Output contraction:               </span><span class="si">{</span><span class="n">us_mp_output</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Inflation contraction:            </span><span class="si">{</span><span class="n">us_mp_inflation</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Peg-constrained transmission:     Full (no exchange rate adjustment)"</span><span class="p">)</span>
-
-<span class="c1"># TFP shock</span>
-<span class="n">tfp_output</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">max</span><span class="p">(</span><span class="n">irf_tfp</span><span class="p">[</span><span class="s1">'output'</span><span class="p">])</span>
-<span class="n">tfp_inflation</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">irf_tfp</span><span class="p">[</span><span class="s1">'inflation'</span><span class="p">])</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">4. DOMESTIC TFP SHOCK (+5%, non-oil sector):"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Peak output expansion:            </span><span class="si">{</span><span class="n">tfp_output</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Inflation impact:                 </span><span class="si">{</span><span class="n">tfp_inflation</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Supply-driven improvement:        Supports growth with low inflation"</span><span class="p">)</span>
-
-<span class="c1"># Islamic finance stabilization</span>
-<span class="n">bc_uae_crisis_min</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">bc_uae</span><span class="p">[</span><span class="s1">'output'</span><span class="p">][</span><span class="mi">35</span><span class="p">:</span><span class="mi">50</span><span class="p">])</span>
-<span class="n">bc_conv_crisis_min</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">min</span><span class="p">(</span><span class="n">bc_conv</span><span class="p">[</span><span class="s1">'output'</span><span class="p">][</span><span class="mi">35</span><span class="p">:</span><span class="mi">50</span><span class="p">])</span>
-<span class="n">if_stabilization</span> <span class="o">=</span> <span class="n">bc_uae_crisis_min</span> <span class="o">-</span> <span class="n">bc_conv_crisis_min</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">5. ISLAMIC FINANCE STABILIZATION (Crisis scenario):"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Islamic model output floor:       </span><span class="si">{</span><span class="n">bc_uae_crisis_min</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Conventional model output floor:  </span><span class="si">{</span><span class="n">bc_conv_crisis_min</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Islamic advantage:                </span><span class="si">{</span><span class="nb">abs</span><span class="p">(</span><span class="n">if_stabilization</span><span class="p">)</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">% less severe downturn"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   IF credit resilience:             </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'if_credit_volatility'</span><span class="p">]</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2"> of conventional volatility"</span><span class="p">)</span>
-
-<span class="c1"># Diversification benefit</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">6. DIVERSIFICATION BENEFIT (Non-oil dominance):"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Non-oil GDP share:                </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'non_oil_share'</span><span class="p">]</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Oil shock transmission (%):"</span><span class="p">)</span> 
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"      to total output: </span><span class="si">{</span><span class="mf">0.12</span> <span class="o">*</span> <span class="nb">abs</span><span class="p">(</span><span class="n">oil_shock_max_output</span><span class="p">)</span><span class="si">:</span><span class="s2">.2f</span><span class="si">}</span><span class="s2">%"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Re-export sensitivity:            </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'reexport_elasticity'</span><span class="p">]</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">x world demand"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"   Trade openness:                   </span><span class="si">{</span><span class="n">model_uae</span><span class="o">.</span><span class="n">params</span><span class="p">[</span><span class="s1">'trade_openness'</span><span class="p">]</span><span class="si">:</span><span class="s2">.0%</span><span class="si">}</span><span class="s2">"</span><span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="se">\n</span><span class="s2">"</span> <span class="o">+</span> <span class="s2">"="</span> <span class="o">*</span> <span class="mi">70</span><span class="p">)</span>
+<span class="n">rows</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'Output, st. deviation'</span><span class="p">:</span> <span class="p">[],</span> <span class="s1">'Growth, st. deviation'</span><span class="p">:</span> <span class="p">[],</span> <span class="s1">'Crisis alone, lowest'</span><span class="p">:</span> <span class="p">[],</span> <span class="s1">'Half regained, quarter'</span><span class="p">:</span> <span class="p">[]}</span>
+<span class="k">for</span> <span class="n">m</span> <span class="ow">in</span> <span class="n">versions</span><span class="o">.</span><span class="n">values</span><span class="p">():</span>
+    <span class="n">alone</span> <span class="o">=</span> <span class="nb">sum</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="n">shock</span><span class="p">,</span> <span class="n">size</span><span class="p">,</span> <span class="mi">40</span><span class="p">)[</span><span class="s1">'output'</span><span class="p">]</span> <span class="k">for</span> <span class="n">shock</span><span class="p">,</span> <span class="n">size</span> <span class="ow">in</span> <span class="n">crisis</span><span class="o">.</span><span class="n">items</span><span class="p">())</span>
+    <span class="n">low</span> <span class="o">=</span> <span class="n">alone</span><span class="o">.</span><span class="n">argmin</span><span class="p">()</span>
+    <span class="n">half</span> <span class="o">=</span> <span class="nb">next</span><span class="p">(</span><span class="n">t</span> <span class="k">for</span> <span class="n">t</span> <span class="ow">in</span> <span class="nb">range</span><span class="p">(</span><span class="n">low</span><span class="p">,</span> <span class="mi">40</span><span class="p">)</span> <span class="k">if</span> <span class="n">alone</span><span class="p">[</span><span class="n">t</span><span class="p">]</span> <span class="o">&gt;</span> <span class="n">alone</span><span class="p">[</span><span class="n">low</span><span class="p">]</span> <span class="o">/</span> <span class="mi">2</span><span class="p">)</span> <span class="o">+</span> <span class="mi">1</span>
+    <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">value</span> <span class="ow">in</span> <span class="nb">zip</span><span class="p">(</span><span class="n">rows</span><span class="p">,</span> <span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">spread</span><span class="p">(</span><span class="n">sizes</span><span class="p">),</span> <span class="n">m</span><span class="o">.</span><span class="n">growth_spread</span><span class="p">(</span><span class="n">sizes</span><span class="p">),</span> <span class="n">alone</span><span class="p">[</span><span class="n">low</span><span class="p">],</span> <span class="nb">str</span><span class="p">(</span><span class="n">half</span><span class="p">))):</span>
+        <span class="n">rows</span><span class="p">[</span><span class="n">name</span><span class="p">]</span><span class="o">.</span><span class="n">append</span><span class="p">(</span><span class="n">value</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'Factor for the sizes: </span><span class="si">{</span><span class="n">factor</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="n">table</span><span class="p">([</span><span class="n">name</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'payments'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">replace</span><span class="p">(</span><span class="s1">'currency'</span><span class="p">,</span> <span class="s1">''</span><span class="p">)</span><span class="o">.</span><span class="n">strip</span><span class="p">()</span> <span class="k">for</span> <span class="n">name</span> <span class="ow">in</span> <span class="n">versions</span><span class="p">],</span> <span class="p">[[</span><span class="n">name</span><span class="p">,</span> <span class="o">*</span><span class="n">values</span><span class="p">]</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">values</span> <span class="ow">in</span> <span class="n">rows</span><span class="o">.</span><span class="n">items</span><span class="p">()],</span> <span class="n">first</span><span class="o">=</span><span class="mi">24</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">9</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8758,64 +8534,47 @@ Saved: fig_uae_sensitivity.png
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
+<img width="1620" height="1296" loading="lazy" decoding="async" src="fig_uae_business_cycles.png" alt="Four charts of a simulated path of 100 quarters for the model of the United Arab Emirates with a crisis in quarter 41: output, inflation, policy rate and net foreign debt, for fixed payments and shared payments." style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>
-======================================================================
-KEY FINDINGS: UAE DSGE MODEL ANALYSIS
-======================================================================
-
-1. OIL PRICE SHOCK (-15% shock):
-   Peak output decline:              -133.38%
-   Max inflation impact:             27.87%
-   Current account deterioration:    -3.12%
-   Islamic vs Conv. stability:       -63.71% less volatile
-
-2. REGIONAL DEMAND SHOCK (+10% shock, re-export boost):
-   Peak output expansion:            4.32%
-   Inflation response:               -0.08%
-   Current account improvement:      9.38%
-
-3. US MONETARY TIGHTENING (+100 bps, transmitted via peg):
-   Output contraction:               -59.49%
-   Inflation contraction:            -17.66%
-   Peg-constrained transmission:     Full (no exchange rate adjustment)
-
-4. DOMESTIC TFP SHOCK (+5%, non-oil sector):
-   Peak output expansion:            -3.00%
-   Inflation impact:                 1.80%
-   Supply-driven improvement:        Supports growth with low inflation
-
-5. ISLAMIC FINANCE STABILIZATION (Crisis scenario):
-   Islamic model output floor:       -652.89%
-   Conventional model output floor:  -12.44%
-   Islamic advantage:                640.46% less severe downturn
-   IF credit resilience:             60% of conventional volatility
-
-6. DIVERSIFICATION BENEFIT (Non-oil dominance):
-   Non-oil GDP share:                88%
-   Oil shock transmission (%):
-      to total output: 16.01%
-   Re-export sensitivity:            2.0x world demand
-   Trade openness:                   138%
-
-======================================================================
+<pre style="word-break: normal; overflow-wrap: anywhere; font-size: min(var(--jp-code-font-size), max(9px, calc((100vw - 32px) / 25.4)))">Factor for the sizes: 2.25
+                            fixed   shared
+Output, st. deviation        4.27     4.12
+Growth, st. deviation        4.40     4.19
+Crisis alone, lowest        -3.54    -3.37
+Half regained, quarter          7        7
 </pre>
 </div>
 </div>
 </div>
 </div>
 </div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-27">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Comparative-Analysis:-Additional-IRF-Panels">Comparative Analysis: Additional IRF Panels<a class="anchor-link" href="#Comparative-Analysis:-Additional-IRF-Panels">¶</a></h2><p>Generate IRF panels for remaining three shocks to complete the analysis.</p>
+<p>The two lines stay close together. The standard deviation of output is 4.27 percent with fixed payments and 4.12 percent with shared payments. The crisis alone, without the other changes, lowers output by 3.54 percent and by 3.37 percent. Half of the fall is made up in quarter 7, counted from the crisis, in both cases.</p>
 </div>
 </div>
 </div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell">
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-28">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="How-much-depends-on-the-chosen-values">How much depends on the chosen values<a class="anchor-link" href="#How-much-depends-on-the-chosen-values">¶</a></h2><p>How strongly does the result for the oil price depend on the values? Each value is set low and high, one at a time, while the others stay as they are.</p>
+</div>
+</div>
+</div>
+</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell" id="cell-id=cell-29">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
@@ -8823,43 +8582,23 @@ KEY FINDINGS: UAE DSGE MODEL ANALYSIS
 <div class="jp-InputPrompt jp-InputArea-prompt">In [10]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-python"><pre><span></span><span class="c1"># Plot IRFs for Regional Demand Shock</span>
-<span class="n">fig_demand</span> <span class="o">=</span> <span class="n">plot_irf_panel</span><span class="p">(</span>
-    <span class="n">irf_demand</span><span class="p">,</span> <span class="n">var_configs</span><span class="p">,</span>
-    <span class="n">shock_label</span><span class="o">=</span><span class="s1">'Regional Demand Shock (+10%, Re-export Boost)'</span><span class="p">,</span>
-    <span class="n">country_name</span><span class="o">=</span><span class="s1">'UAE'</span><span class="p">,</span>
-    <span class="n">filename</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">fig_dir</span><span class="p">,</span> <span class="s1">'fig_uae_irfs_demand.png'</span><span class="p">),</span>
-    <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span>
-    <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">irf_conventional</span><span class="o">=</span><span class="n">irf_demand_conv</span>
-<span class="p">)</span>
+<div class="highlight hl-ipython3"><pre><span></span><span class="k">def</span> <span class="nf">effect</span><span class="p">(</span><span class="n">m</span><span class="p">):</span>
+    <span class="k">return</span> <span class="n">largest</span><span class="p">(</span><span class="n">m</span><span class="o">.</span><span class="n">response</span><span class="p">(</span><span class="s1">'income'</span><span class="p">,</span> <span class="o">-</span><span class="mi">15</span><span class="p">)[</span><span class="s1">'output'</span><span class="p">])</span>
 
-<span class="c1"># Plot IRFs for US Monetary Shock</span>
-<span class="n">fig_us</span> <span class="o">=</span> <span class="n">plot_irf_panel</span><span class="p">(</span>
-    <span class="n">irf_us_mp</span><span class="p">,</span> <span class="n">var_configs</span><span class="p">,</span>
-    <span class="n">shock_label</span><span class="o">=</span><span class="s1">'US Monetary Tightening (+100 bps, Via Peg)'</span><span class="p">,</span>
-    <span class="n">country_name</span><span class="o">=</span><span class="s1">'UAE'</span><span class="p">,</span>
-    <span class="n">filename</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">fig_dir</span><span class="p">,</span> <span class="s1">'fig_uae_irfs_usmp.png'</span><span class="p">),</span>
-    <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span>
-    <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">irf_conventional</span><span class="o">=</span><span class="n">irf_us_mp_conv</span>
-<span class="p">)</span>
 
-<span class="c1"># Plot IRFs for TFP Shock</span>
-<span class="n">fig_tfp</span> <span class="o">=</span> <span class="n">plot_irf_panel</span><span class="p">(</span>
-    <span class="n">irf_tfp</span><span class="p">,</span> <span class="n">var_configs</span><span class="p">,</span>
-    <span class="n">shock_label</span><span class="o">=</span><span class="s1">'Domestic TFP Shock (+5%, Non-Oil Sector)'</span><span class="p">,</span>
-    <span class="n">country_name</span><span class="o">=</span><span class="s1">'UAE'</span><span class="p">,</span>
-    <span class="n">filename</span><span class="o">=</span><span class="n">os</span><span class="o">.</span><span class="n">path</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">fig_dir</span><span class="p">,</span> <span class="s1">'fig_uae_irfs_tfp.png'</span><span class="p">),</span>
-    <span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">14</span><span class="p">,</span> <span class="mi">10</span><span class="p">),</span>
-    <span class="n">periods</span><span class="o">=</span><span class="mi">20</span><span class="p">,</span>
-    <span class="n">irf_conventional</span><span class="o">=</span><span class="n">irf_tfp_conv</span>
-<span class="p">)</span>
-
-<span class="nb">print</span><span class="p">(</span><span class="s2">"Generated 3 additional IRF panels:"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  - fig_uae_irfs_demand.png"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  - fig_uae_irfs_usmp.png"</span><span class="p">)</span>
-<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s2">"  - fig_uae_irfs_tfp.png"</span><span class="p">)</span>
+<span class="n">start</span> <span class="o">=</span> <span class="n">model</span>
+<span class="n">TESTS</span> <span class="o">=</span> <span class="p">{</span><span class="s1">'Oil income in output, %'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'s'</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.22</span><span class="p">,</span> <span class="mi">100</span><span class="p">),</span>
+         <span class="s1">'Extra income spent, %'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'gamma'</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mi">100</span><span class="p">),</span>
+         <span class="s1">'Income of the payers, %'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'chi'</span><span class="p">,</span> <span class="mf">0.2</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mi">100</span><span class="p">),</span>
+         <span class="s1">'Imports in spending, %'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'m'</span><span class="p">,</span> <span class="mf">0.35</span><span class="p">,</span> <span class="mf">0.55</span><span class="p">,</span> <span class="mi">100</span><span class="p">),</span>
+         <span class="s1">'Prices react to output'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'kappa'</span><span class="p">,</span> <span class="mf">0.02</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span>
+         <span class="s1">'Trade reacts to currency'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'eta'</span><span class="p">,</span> <span class="mf">0.1</span><span class="p">,</span> <span class="mf">0.4</span><span class="p">,</span> <span class="mi">1</span><span class="p">),</span>
+         <span class="s1">'Saving reacts to the rate'</span><span class="p">:</span> <span class="p">(</span><span class="s1">'sigma'</span><span class="p">,</span> <span class="mf">0.25</span><span class="p">,</span> <span class="mf">1.0</span><span class="p">,</span> <span class="mi">1</span><span class="p">)}</span>
+<span class="n">results</span> <span class="o">=</span> <span class="p">{</span><span class="n">name</span><span class="p">:</span> <span class="p">(</span><span class="n">low</span> <span class="o">*</span> <span class="n">unit</span><span class="p">,</span> <span class="n">effect</span><span class="p">(</span><span class="n">start</span><span class="o">.</span><span class="n">changed</span><span class="p">(</span><span class="o">**</span><span class="p">{</span><span class="n">value</span><span class="p">:</span> <span class="n">low</span><span class="p">})),</span> <span class="n">high</span> <span class="o">*</span> <span class="n">unit</span><span class="p">,</span> <span class="n">effect</span><span class="p">(</span><span class="n">start</span><span class="o">.</span><span class="n">changed</span><span class="p">(</span><span class="o">**</span><span class="p">{</span><span class="n">value</span><span class="p">:</span> <span class="n">high</span><span class="p">})))</span>
+           <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="p">(</span><span class="n">value</span><span class="p">,</span> <span class="n">low</span><span class="p">,</span> <span class="n">high</span><span class="p">,</span> <span class="n">unit</span><span class="p">)</span> <span class="ow">in</span> <span class="n">TESTS</span><span class="o">.</span><span class="n">items</span><span class="p">()}</span>
+<span class="n">sensitivity_figure</span><span class="p">(</span><span class="n">effect</span><span class="p">(</span><span class="n">start</span><span class="p">),</span> <span class="n">results</span><span class="p">,</span> <span class="s1">'Emirates: output after a fall of the oil price by 15 percent'</span><span class="p">,</span> <span class="s1">'fig_uae_sensitivity.png'</span><span class="p">)</span>
+<span class="nb">print</span><span class="p">(</span><span class="sa">f</span><span class="s1">'With the chosen values: </span><span class="si">{</span><span class="n">effect</span><span class="p">(</span><span class="n">start</span><span class="p">)</span><span class="si">:</span><span class="s1">.2f</span><span class="si">}</span><span class="s1">'</span><span class="p">)</span>
+<span class="n">table</span><span class="p">([</span><span class="s1">'low'</span><span class="p">,</span> <span class="s1">'high'</span><span class="p">],</span> <span class="p">[[</span><span class="n">name</span><span class="p">,</span> <span class="n">r</span><span class="p">[</span><span class="mi">1</span><span class="p">],</span> <span class="n">r</span><span class="p">[</span><span class="mi">3</span><span class="p">]]</span> <span class="k">for</span> <span class="n">name</span><span class="p">,</span> <span class="n">r</span> <span class="ow">in</span> <span class="n">results</span><span class="o">.</span><span class="n">items</span><span class="p">()],</span> <span class="n">first</span><span class="o">=</span><span class="mi">28</span><span class="p">,</span> <span class="n">width</span><span class="o">=</span><span class="mi">7</span><span class="p">)</span>
 </pre></div>
 </div>
 </div>
@@ -8871,48 +8610,76 @@ KEY FINDINGS: UAE DSGE MODEL ANALYSIS
 <div class="jp-OutputArea jp-Cell-outputArea">
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
+<div class="jp-RenderedImage jp-OutputArea-output" tabindex="0">
+<img width="1620" height="1159" loading="lazy" decoding="async" src="fig_uae_sensitivity.png" alt="Chart: how far the change of output in the model of the United Arab Emirates moves when each chosen value is set low and high." style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
+</div>
+</div>
+<div class="jp-OutputArea-child">
+<div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>Generated 3 additional IRF panels:
-  - fig_uae_irfs_demand.png
-  - fig_uae_irfs_usmp.png
-  - fig_uae_irfs_tfp.png
+<pre style="word-break: normal; overflow-wrap: anywhere; font-size: min(var(--jp-code-font-size), max(9px, calc((100vw - 32px) / 25.4)))">With the chosen values: -0.41
+                                low   high
+Oil income in output, %       -0.26  -0.56
+Extra income spent, %         -0.36  -0.48
+Income of the payers, %       -0.40  -0.42
+Imports in spending, %        -0.52  -0.32
+Prices react to output        -0.52  -0.33
+Trade reacts to currency      -0.55  -0.35
+Saving reacts to the rate     -0.38  -0.49
 </pre>
-<div style="text-align:center; margin: 1.5rem 0;">
-  <img src="fig_uae_irfs_demand.png" alt="fig_uae_irfs_demand.png" style="max-width:100%; border:1px solid #e0e0e0; border-radius:8px; box-shadow:0 2px 8px rgba(0,0,0,0.1);">
 </div>
 </div>
 </div>
 </div>
 </div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell">
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-30">
 <div class="jp-Cell-inputWrapper" tabindex="0">
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Conclusion-and-Model-Insights">Conclusion and Model Insights<a class="anchor-link" href="#Conclusion-and-Model-Insights">¶</a></h2><h3 id="Model-Contribution">Model Contribution<a class="anchor-link" href="#Model-Contribution">¶</a></h3><p>The UAE DSGE model captures four critical macroeconomic dimensions of the economy:</p>
-<ol>
-<li><p><strong>Non-Oil Sector Dominance (88% GDP)</strong>: Reduces vulnerability to oil shocks but creates exposure to global demand fluctuations through re-exports.</p>
-</li>
-<li><p><strong>Re-Export Hub Dynamics</strong>: High world demand elasticity (η=2.0) and 138% trade openness create significant exposure to regional economic conditions.</p>
-</li>
-<li><p><strong>USD Peg Constraint</strong>: Hard peg at 3.6725 AED/USD transmits US monetary policy fully. No independent monetary policy flexibility. Policy rate moves with Federal Reserve.</p>
-</li>
-<li><p><strong>Islamic Finance Stabilization</strong>: 25% Islamic banking provides cushion during crises through profit-sharing structure, reducing credit volatility and supporting macro-stability.</p>
-</li>
-</ol>
-<h3 id="Key-Policy-Implications">Key Policy Implications<a class="anchor-link" href="#Key-Policy-Implications">¶</a></h3><ul>
-<li><strong>Oil Price Shocks</strong>: Limited monetary policy response due to peg. Fiscal policy and reserve depletion become primary adjustment mechanisms.</li>
-<li><strong>Re-Export Cycles</strong>: Growth sensitive to regional demand. Diversification into high-value services critical.</li>
-<li><strong>External Constraint</strong>: USD peg provides credibility but sacrifices monetary autonomy. Forward guidance and macro-prudential tools gain importance.</li>
-<li><strong>Financial Stability</strong>: Islamic banking role as stabilizer during crises supports resilience. Promoting IF expansion could enhance macro-stability.</li>
-</ul>
-<h3 id="Technical-Notes">Technical Notes<a class="anchor-link" href="#Technical-Notes">¶</a></h3><ul>
-<li>Quarterly calibration with steady-state profit rate 1.5% (6% annualized)</li>
-<li>Crisis scenario: -15% shock at period 40, simulated over 100 quarters (25 years)</li>
-<li>Rolling volatility computed with 10-quarter window</li>
-<li>All monetary policy rates are constrained by USD peg; reserve adequacy ratios determine risk premiums</li>
+<p>The sign stays the same in every case, and the change of output lies between 0.26 and 0.56 percent; with the chosen values it is 0.41 percent. The largest difference comes from the value for “oil income in output”.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-31">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="What-other-studies-find">What other studies find<a class="anchor-link" href="#What-other-studies-find">¶</a></h2><p>Di Giovanni and Shambaugh (2008) find that high interest rates abroad slow growth in other countries, and that this effect is centred on countries with fixed exchange rates. The model shows the same pattern. Broda and Tille (2003) study 75 developing countries. Where the exchange rate is fixed, output is about 2 percent lower two years after a fall of the terms of trade by 10 percent; where it floats, output hardly changes. The model agrees on the direction. Its effect of the oil price is smaller, mainly because its state spreads the loss over many quarters.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-32">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="What-the-model-leaves-out">What the model leaves out<a class="anchor-link" href="#What-the-model-leaves-out">¶</a></h2><p>The model has no banks, no investment, no unemployment and no government debt. It has one kind of household that saves and one group that spends what it has left. The changes are invented and say nothing about what will happen. It treats the country as one economy, although the seven emirates differ in their income from oil. House prices and the trade in goods that only pass through are left out.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cell-33">
+<div class="jp-Cell-inputWrapper" tabindex="0">
+<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
+</div>
+<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
+</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
+<h2 id="Sources">Sources<a class="anchor-link" href="#Sources">¶</a></h2><ul>
+<li>Broda, C., and C. Tille (2003), Coping with Terms-of-Trade Shocks in Developing Countries, Federal Reserve Bank of New York, <em>Current Issues in Economics and Finance</em> 9(11), <a href="https://www.newyorkfed.org/research/current_issues/ci9-11.pdf">PDF</a>.</li>
+<li>Di Giovanni, J., and J. C. Shambaugh (2008), The impact of foreign interest rates on the economy, <em>Journal of International Economics</em> 74(2), 341–361, <a href="https://ideas.repec.org/a/eee/inecon/v74y2008i2p341-361.html">link</a>.</li>
+<li>Gopinath, G., and others (2020), Dominant Currency Paradigm, <em>American Economic Review</em> 110(3), 677–719, <a href="https://ideas.repec.org/a/aea/aecrev/v110y2020i3p677-719.html">link</a>.</li>
+<li>International Monetary Fund (2017), <em>Ensuring Financial Stability in Countries with Islamic Banking</em>, <a href="https://www.imf.org/-/media/files/publications/pp/pp-ensuring-financial-stability-in-countries-with-islamic-banking.pdf">policy paper</a>.</li>
+<li>Klein, P. (2000), Using the generalized Schur form to solve a multivariate linear rational expectations model, <em>Journal of Economic Dynamics and Control</em> 24(10), 1405–1423, <a href="https://ideas.repec.org/a/eee/dyncon/v24y2000i10p1405-1423.html">link</a>.</li>
+<li>Schmitt-Grohé, S., and M. Uribe (2003), Closing small open economy models, <em>Journal of International Economics</em> 61(1), 163–185, <a href="https://ideas.repec.org/a/eee/inecon/v61y2003i1p163-185.html">link</a>.</li>
+<li><em>The National</em>, 22 November 2024, <a href="https://www.thenationalnews.com/lifestyle/2024/11/22/uae-dirham-dollar-peg/">on the rate of the dirham</a>.</li>
+<li>World Bank, <em>World Development Indicators</em>, <a href="https://data.worldbank.org">data.worldbank.org</a>, read on 31 December 2026.</li>
 </ul>
 </div>
 </div>

@@ -1,0 +1,111 @@
+/* ============================================================================
+   CHAPTERS AND COUNTRY MODELS OF THE THEORY SECTION
+   These pages are made from notebooks and carry their styles in the page. This
+   file is linked last in the head of each of them (js/chapter.js belongs to it).
+   ============================================================================ */
+
+/* ---- Every width: programme code on the dark page was dark on dark ---- */
+[data-theme="dark"] body {
+  --jp-cell-editor-background: #151d28;
+  --jp-mirror-editor-keyword-color: #7ee0a8;
+  --jp-mirror-editor-variable-color: #e2e8f0;
+  --jp-mirror-editor-punctuation-color: #a5c8f0;
+  --jp-mirror-editor-operator-color: #d9baff;
+  --jp-mirror-editor-number-color: #f3c98b;
+  --jp-mirror-editor-string-color: #f5b0a8;
+  --jp-mirror-editor-comment-color: #9db8b8;
+  --jp-mirror-editor-error-color: #ff9c9c;
+  --jp-cell-prompt-not-active-font-color: #95a3b3;
+  --jp-content-link-color: #5ad994;
+}
+[data-theme="dark"] :is(.jp-RenderedHTMLCommon, .jp-RenderedText, .jp-RenderedText pre) { color: #f0f4f8; }
+[data-theme="dark"] .jp-RenderedHTMLCommon hr { border-color: #334155; }
+[data-theme="dark"] .jp-RenderedHTMLCommon :not(pre) > code { background: #232d3b; color: #e2e8f0; }
+[data-theme="dark"] :is(.jp-InputPrompt, .jp-OutputPrompt) { color: #95a3b3; }
+[data-theme="dark"] .chapter-theme-toggle { border-color: #5a6a7a; color: #f0f4f8; }
+
+/* The green and the grey of the code were slightly too pale on the light page */
+:root:not([data-theme="dark"]) body { --jp-mirror-editor-number-color: #007300; --jp-mirror-editor-comment-color: #336a6a; --jp-mirror-editor-operator-color: #9413e6; --jp-cell-prompt-not-active-font-color: #6b6b64; }
+body { --jp-cell-prompt-not-active-opacity: 1; }
+:root:not([data-theme="dark"]) .site-nav a[style*="#c5a044"] { color: #846510 !important; }
+
+/* Long lines of code ran over the edge of the page: they move sideways in their own frame */
+.jp-Notebook .jp-InputArea-editor .highlight { overflow-x: auto; }
+
+.site-nav-button, .code-button { display: none; }
+
+/* The figures carry their real size, so that their place is kept until they load */
+main img[width] { height: auto; }
+
+/* ---- The bar and the size of the text: phones, and tablets held in the hand ---- */
+@media (max-width: 767px), (max-width: 1023px) and (pointer: coarse) {
+  html { scroll-padding-top: 4.25rem; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body { --jp-content-font-size1: 16px; --jp-content-line-height: 1.6; --jp-code-font-size: 13px; }
+  .jp-Notebook .jp-RenderedHTMLCommon { font-size: 1rem; line-height: 1.6; }
+  /* A finger finds the links of a list of sources, and the lines stay evenly spaced */
+  .jp-Notebook .jp-RenderedHTMLCommon li a { position: relative; }
+  .jp-Notebook .jp-RenderedHTMLCommon li a::after { content: ""; position: absolute; inset: -.85rem -.4rem; }
+  .jp-Notebook .jp-RenderedHTMLCommon p a { padding-block: .85rem; }
+  .site-nav { align-items: center; gap: 0 1rem; min-height: 3.5rem; padding: 0 1.25rem; background: #fff; }
+  [data-theme="dark"] .site-nav { background: #111820; }
+  .site-nav a { display: inline-flex; align-items: center; min-height: 2.75rem; font-size: 1rem; }
+  .site-nav .logo { font-size: clamp(1rem, 4.9vw, 1.1875rem); }
+  .chapter-theme-toggle { order: 1; width: 2.75rem; height: 2.75rem; border: 0; font-size: 1.25rem; }
+  .has-chapter-js .site-nav { gap: 0; }
+  .has-chapter-js .site-nav-button { display: flex; flex: none; flex-direction: column; align-items: center; justify-content: center; gap: 5px; order: 2; width: 2.75rem; height: 2.75rem; margin: 0 -.625rem 0 0; padding: 0; border: 0; background: none; color: inherit; cursor: pointer; }
+  .site-nav-button span { width: 24px; height: 2px; background: currentColor; transition: transform .2s ease, opacity .2s ease; }
+  .site-nav.is-open .site-nav-button span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+  .site-nav.is-open .site-nav-button span:nth-child(2) { opacity: 0; }
+  .site-nav.is-open .site-nav-button span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+  .has-chapter-js .site-nav a:not(.logo) { display: none; order: 3; width: 100%; min-height: 3rem; border-top: 1px solid #e8e4dc; }
+  [data-theme="dark"] .site-nav a:not(.logo) { border-color: #2a3340; }
+  .has-chapter-js .site-nav.is-open a:not(.logo) { display: flex; }
+  /* On a phone held sideways the open menu is higher than the screen: it scrolls */
+  .has-chapter-js .site-nav.is-open { align-content: flex-start; max-height: calc(100vh - 2rem); max-height: calc(100dvh - 2rem); overflow-y: auto; }
+}
+
+@media (max-width: 767px) {
+  body.jp-Notebook { max-width: none; padding: 0; }
+  body.jp-Notebook > main { padding: 0 1.25rem 2.5rem; overflow-x: clip; }
+
+  /* ---- Text ---- */
+  main > p[style] { margin: 1rem 0 0 !important; font-size: 1rem !important; }
+  .jp-Notebook .jp-Cell { margin: 0; padding: 0; }
+  /* The green bar beside every paragraph would touch the letters here */
+  .jp-Notebook .jp-InputArea { border-left: 0; }
+  .jp-Notebook :is(.jp-InputPrompt, .jp-OutputPrompt, .jp-Collapser) { display: none; }
+  .jp-Notebook .jp-RenderedHTMLCommon { padding: 0; }
+  .jp-Notebook :is(.jp-RenderedHTMLCommon h1, .jp-RenderedHTMLCommon h2, .jp-RenderedHTMLCommon h3, .jp-RenderedHTMLCommon h4) { letter-spacing: 0; text-wrap: balance; }
+  .jp-Notebook .jp-RenderedHTMLCommon h1 { margin: 1.25rem 0 .75rem; font-size: 1.75rem; line-height: 1.2; }
+  .jp-Notebook .jp-RenderedHTMLCommon h2 { margin: 2rem 0 .75rem; font-size: 1.375rem; line-height: 1.3; }
+  .jp-Notebook .jp-RenderedHTMLCommon h3 { margin: 1.5rem 0 .5rem; font-size: 1.1875rem; line-height: 1.35; }
+  .jp-Notebook .jp-RenderedHTMLCommon h4 { margin: 1.25rem 0 .5rem; font-size: 1.0625rem; line-height: 1.4; }
+  .jp-Notebook .jp-RenderedHTMLCommon hr { margin: 1rem 0; }
+  .jp-Notebook .jp-RenderedHTMLCommon :is(ul, ol) { margin: 0 0 1rem; padding-left: 1.35rem; }
+  .jp-Notebook .jp-RenderedHTMLCommon li { margin: .25rem 0; }
+  .jp-Notebook .jp-RenderedHTMLCommon blockquote { margin: 1.25rem 0; padding: .75rem 1rem; }
+
+  /* Long formulas and tables move sideways in their own frame, the page stands still */
+  .jp-Notebook :is(.MathJax_Display, .MJXc-display) { overflow: auto hidden; max-width: 100%; margin: .75rem 0; padding: .35rem 0; }
+  .jp-Notebook .jp-RenderedHTMLCommon table { display: block; overflow-x: auto; width: 100%; margin: 1.25rem 0; }
+  .jp-Notebook .jp-RenderedHTMLCommon :is(th, td) { padding: .5rem .6rem; font-size: .9375rem; line-height: 1.45; text-align: left; white-space: normal; }
+
+  /* ---- Programme code and results ---- */
+  .jp-Notebook .jp-CodeCell { margin: 1rem 0; }
+  .has-chapter-js .code-button { position: relative; display: block; width: 100%; min-height: 2.75rem; padding: 0; border: 0; border-block: 1px solid #e8e4dc; background: none; color: #1a5c3a; font: 600 1rem/1.4 'Inter', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif; text-align: left; cursor: pointer; }
+  [data-theme="dark"] .code-button { border-color: #334155; color: #5ad994; }
+  .code-button::after { content: ""; position: absolute; top: calc(50% - .45rem); right: .5rem; width: .6rem; height: .6rem; border: solid currentColor; border-width: 0 2px 2px 0; transform: rotate(45deg); }
+  .code-button[aria-expanded="true"]::after { transform: translateY(.3rem) rotate(-135deg); }
+  .has-chapter-js .jp-CodeCell > .code-button[aria-expanded="false"] + .jp-Cell-inputWrapper { display: none; }
+  .has-chapter-js .jp-CodeCell > .jp-Cell-inputWrapper:first-child { display: none; }
+  .jp-Notebook .jp-InputArea-editor { border-radius: 0; }
+  .jp-Notebook .highlight { overflow-x: auto; }
+  .jp-Notebook .highlight pre { width: max-content; min-width: 100%; margin: 0; padding: .75rem; font-size: 13px; line-height: 1.5; }
+  .jp-Notebook .jp-OutputArea-output { padding: 0; }
+  /* Results stand in a band from edge to edge, so that 44 letters fit beside one another */
+  .jp-Notebook :is(.jp-Cell-outputWrapper, .jp-Cell-outputArea, .jp-OutputArea, .jp-OutputArea-child, .jp-OutputArea-output) { overflow: visible; }
+  .jp-Notebook .jp-OutputArea-output pre { margin: .5rem -1.25rem; padding: .7rem 1.25rem; border-inline: 0; border-radius: 0; font-size: var(--result-size, 13px) !important; line-height: 1.5; white-space: pre-wrap; word-break: normal; overflow-wrap: anywhere; }
+  .jp-Notebook .jp-OutputArea-output.has-columns pre { overflow-x: auto; white-space: pre; }
+  .jp-Notebook .jp-OutputArea-output.is-list pre { white-space: pre-line; }
+  .jp-Notebook .jp-OutputArea-output img { max-width: 100%; height: auto; }
+}

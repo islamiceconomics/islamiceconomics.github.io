@@ -1,0 +1,6 @@
+{
+  "note": "The Urdu headline of the lead story in Al-Tijarah, by the date of the issue. Used by scripts/build_home_news.py on the Urdu home page. Without an entry the English headline is shown.",
+  "al_tijarah_ur": {
+    "2026-12-30": "امریکہ سے صومالیہ رقم بھیجنے پر پابندی لگانے کا منصوبہ"
+  }
+}
