@@ -80,9 +80,16 @@
    ============================================================================ */
 
 @media (max-width: 991px) {
-  #quarto-sidebar {
-    position: relative !important;
-    width: 100% !important;
+  /* The list of chapters opens over the page and scrolls to its last entry */
+  #quarto-sidebar.show {
+    bottom: 0;
+    width: min(20rem, 85vw);
+    min-height: 0;
+  }
+
+  #quarto-sidebar .sidebar-menu-container {
+    padding-bottom: 1.5rem;
+    white-space: normal;
   }
 
   #quarto-content {
@@ -160,4 +167,16 @@
   font-weight: 700;
   color: #1a5c3a;
   line-height: 1.4 !important;
+}
+
+/* ============================================================================
+   PATH LINE AND LINKS TO THE NEXT CHAPTER
+   The chapter name keeps the size of its line; the large size is for the title
+   ============================================================================ */
+
+.quarto-page-breadcrumbs .chapter-title,
+.page-navigation .chapter-title {
+  font-size: inherit;
+  line-height: inherit;
+  letter-spacing: normal;
 }

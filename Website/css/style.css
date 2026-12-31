@@ -6564,3 +6564,7 @@ html[lang="ar"] { --font-urdu: var(--font-arabic); }
 .section-title, .section-title + .section-subtitle { text-align: center; }
 .concepts-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(17rem, 100%), 1fr)); gap: 1.25rem; margin-top: 2rem; }
 .concepts-grid .concept-card { margin: 0; }
+.chapter-part-soon { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.5rem; }
+.chapter-part-soon .deeper-work-stat { letter-spacing: normal; text-transform: none; }
+html[lang="ur"] .chapter-part-label { letter-spacing: normal; font-size: 0.85rem; }
+html[lang="ur"] .chapter-part-list { font-size: 0.95rem; line-height: 2.2; }

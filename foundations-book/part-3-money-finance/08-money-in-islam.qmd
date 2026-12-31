@@ -1,0 +1,38 @@
+---
+title: "Money in Islam"
+subtitle: "Nature, Function, and Prohibitions"
+abstract: |
+  This chapter explores the Islamic conception of money, examining its nature as a medium of exchange rather than a commodity. We discuss the distinction between fiat and commodity money in Islamic jurisprudence, the rationale for the prohibition of riba, and how Islamic economics positions money within a broader ethical framework of economic activity.
+---
+
+# Introduction {.unnumbered}
+
+::: {.callout-note}
+## Coming Soon
+
+This page is an outline of the chapter. The full text is still to come.
+:::
+
+## What This Chapter Will Cover
+
+- The nature and functions of money in economic theory
+- Commodity money versus fiat money in Islamic jurisprudence
+- Money as a medium of exchange, and the debate on money as a store of value or commodity
+- The historical development of monetary systems in Islamic civilization
+- The prohibition of riba and its connection to the nature of money
+- Ribawi goods and the requirements for equal exchange
+- The concept of thaman (monetary value) and its economic implications
+- Cryptocurrency and digital currencies from an Islamic perspective
+
+::: {.callout-tip title="Key Concept"}
+Many Islamic economists see money as a medium of exchange and unit of account rather than a commodity to be traded for profit. The prohibition of riba itself rests on the Quran and the hadith; this view of money is one way of explaining it, and it shapes Islamic approaches to monetary policy and finance.
+:::
+
+## Chapter Outline
+
+1. Defining Money: Functions and Nature
+2. Commodity Money versus Fiat Money in Islamic Law
+3. Historical Development of Monetary Systems in Islam
+4. Money as Medium, Not Commodity
+5. Ribawi Goods and the Shari'ah Conditions for Exchange
+6. Modern Monetary Systems and Islamic Compatibility
